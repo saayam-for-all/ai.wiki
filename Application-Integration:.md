@@ -21,6 +21,8 @@ Leverage hardware accelerators like GPUs, TPUs, or custom AI accelerators for fa
 Deploying a Generative AI model on Kubernetes involves containerizing the model, creating Kubernetes resources, and managing the deployment. 
 
 2.Augment Model
+
+
 The Gen AI task for NER should be integrated with either ChatGPT or Google search.
 Integrating a Gen AI application with ChatGPT involves setting up the Gen AI model, deploying it, and creating a seamless interface to communicate with both the Gen AI model and ChatGPT. By using REST APIs and web frameworks, you can create a robust and interactive LLM application that leverages the strengths of both ChatGPT and your custom Gen AI model.
 
