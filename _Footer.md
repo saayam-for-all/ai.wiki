@@ -1,1 +1,1 @@
-Please follow along the diagram
+Please follow along the diagram of Generative AI Life Cycle
