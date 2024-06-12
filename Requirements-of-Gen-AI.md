@@ -5,7 +5,7 @@
 
 **Category Assignment**: Based on the analysis, the AI classifies request into predefined categories or tags. This involves mapping the Request content to specific issues or departments
 
-**Priority Setting:** The AI can also assess the urgency or priority of the ticket based on certain keywords or the nature of the request (e.g., "Emergency", "non-urgent", "Guidance").
+**Priority Setting:** The AI can also assess the urgency or priority of the request based on certain keywords or the nature of the request (e.g., "Emergency", "non-urgent", "Guidance").
 
 **Automated Assignment:** Once categorized, the AI routes the request to the appropriate team or individual(volunteer). This can be based on predefined rules such as the certified -volunteer, non-certified volunteer, or agent availability.
 
