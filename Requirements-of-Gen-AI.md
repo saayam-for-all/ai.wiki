@@ -1,11 +1,1 @@
-<img width="798" alt="Screenshot 2024-06-12 at 12 17 49 PM" src="https://github.com/saayam-for-all/ai/assets/36711143/a516e3be-38bc-4589-a92d-4668d8f52508">
-
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40"><head></head><p class="MsoNormal" style="margin: 0in; font-size: medium; font-family: Aptos, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="font-size: 14pt; color: black;"><o:p> </o:p></span></p>
-Sl. No | Priority | Feature name | Description | Status
--- | -- | -- | -- | --
-1. | P0 | Fall back | When Request is not being supported by Volunteers due to unavailability, the Request handler or Volunteer API need to rely on Gen AI. The Gen AI microservice extracts information and responds it by directing to URLs based on the request | To be Done
-
-<p class="MsoNormal" style="margin: 0in; font-size: medium; font-family: Aptos, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span style="font-size: 14pt; color: black;"><o:p> </o:p></span></b></p><p class="MsoNormal" style="margin: 0in; font-size: medium; font-family: Aptos, sans-serif; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><b><span style="font-size: 14pt; color: black;"><o:p> </o:p></span></b></p></html>
+<img width="852" alt="Screenshot 2024-06-13 at 1 35 28 PM" src="https://github.com/saayam-for-all/ai/assets/36711143/5d8e6b7d-8dea-421e-82be-e5a657e1fa84">
