@@ -1,4 +1,4 @@
-# Welcome to the AI Team wiki!
+# Welcome to the AI Team wiki! 
 
 **Purpose:**   
 This document serves as a structured record of our weekly meetings, capturing key discussions, attendees, decisions, and action items. By maintaining a clear and organized log, we ensure transparency, accountability, and continuity across our team’s activities.
@@ -41,7 +41,7 @@ Mohammed Sohail Shaik
 
 - Lead: Aatish Kayyath
 
-- Progress: Currently volunteers working on the assigned Git tasks. Trying to identify inactive volunteers and filter out the team
+- Progress: Currently, volunteers are working on the assigned Git tasks. Trying to identify inactive volunteers and filter out the team
 
 - Challenges/Blockers: None reported.
 
@@ -74,7 +74,7 @@ Suggestions:
 
 ### Decisions Made:
 
-- Focus will remain to track the active volunteer and to make sure active volunteers are assigned with active Git iD.
+- Focus will remain on tracking the active volunteer and to make sure active volunteers are assigned with active Git iD.
 
 - A poll will be conducted to identify active volunteers for pairing and collaboration.
 
