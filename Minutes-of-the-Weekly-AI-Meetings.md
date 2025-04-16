@@ -1,7 +1,7 @@
 
 ***
 
-This page is designed to document the minutes of our weekly Product Management team meetings. This page integrates updates, providing a clear and concise record of progress, challenges, and next steps.
+This page is designed to document the minutes of our weekly Generative AI team meetings. This page integrates updates, providing a clear and concise record of progress, challenges, and next steps.
 
 The meetings are scheduled at 2pm PST every Wednesday.
 
@@ -11,7 +11,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 <br>
 
 ***
-## Date and Time: Wednesday 16th March 2025 - 2pm PST
+## Date and Time: Wednesday 16th April 2025 - 2pm PST
 
 ## Attendees:
 * Sugandha
