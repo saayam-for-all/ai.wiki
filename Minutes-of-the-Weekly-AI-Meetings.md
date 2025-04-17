@@ -30,6 +30,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 2. Exploring more economic options for the Speech to Text API. 
 3. Gathering More data with respect to the volunteer matching.
 4. Had a discussion related to cost-efficient VM.
+5. Uday Sujith will be second to lead the AI if Aatish is busy in interviews.
 
 
 ## Action Items:
@@ -38,3 +39,5 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+---
