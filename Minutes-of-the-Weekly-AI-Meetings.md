@@ -31,6 +31,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 3. Gathering More data with respect to the volunteer matching.
 4. Had a discussion related to cost-efficient VM.
 5. Uday Sujith will be second to lead the AI if Aatish is busy in interviews.
+6. Discussed regarding the guardrails.
 
 
 ## Action Items:
