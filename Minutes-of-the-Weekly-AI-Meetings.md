@@ -7,36 +7,30 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 04/16/2025</summary>
+<summary>Meeting- 04/23/2025</summary>
 <br>
 
 ***
-## Date and Time: Wednesday 16th April 2025 - 2pm PST
+## Date and Time: Wednesday 23rd April 2025 - 2pm PST
 
 ## Attendees:
 * Aatish Kayyath
-* Charan Byreddy
-* Lokesh Jeswani
-* Manoj
-* Mohammed Sohail Shaik
-* Ranadeep Mahendra
 * Sugandha Agarwal
+* Ria Shah
 * Teja
 * Uday Sujith
-* Zuhaib Khan
+* Pranav
+* Yallaiah Onteru
 
 ## Topics Discussed:
 1. Discussed assigning the Volunteer to the Task.
 2. Exploring more economic options for the Speech to Text API. 
 3. Gathering More data with respect to the volunteer matching.
-4. Had a discussion related to cost-efficient VM.
-5. Uday Sujith will be second to lead the AI if Aatish is busy in interviews.
-6. Discussed regarding the guardrails.
-
+4. Uday and Teja are working on creating the document
 
 ## Action Items:
-1. Need more User Data to effectively work on the assigning volunteer to Task. Uday and Aatish need to discuss the same with Rao.
-2. Exploring more about the Assembly AI for the SPeech to Text API.
+1. Need more User Data to effectively work on the assigning volunteer to Task. Aatish need to discuss the same with Rao.
+2. Waiting for more tasks to be assigned to the group.
 
 
 </details>
