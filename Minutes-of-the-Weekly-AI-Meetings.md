@@ -34,8 +34,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 </details>
 
----
-
 ***
 <details>
 <summary>Meeting- 04/30/2025</summary>
@@ -63,4 +61,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 2. To test the code and come up with personalize response.
 
 </details>
+
+---
 
