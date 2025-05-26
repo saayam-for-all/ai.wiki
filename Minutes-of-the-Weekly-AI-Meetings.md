@@ -62,5 +62,27 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 </details>
 
----
+***
+<details>
+<summary>Meeting- 05/21/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 21st May 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agarwal
+* Ria Shah
+* Mayank Hirpara
+* Soubhik Sinha
+
+## Topics Discussed:
+1. Mayank Hirpara: Worked on Space vector graph and on the documentation for cost efficient deployment of a lightweight LLM for Chart and summarization.
+2. Soubhik Sinha: Recently joined, Going through new volunteering task and working on first task giving his input for the beginners task.
+
+## Action Items:
+1. To generate unit test coverage to test codes.
+
+</details>
+
 
