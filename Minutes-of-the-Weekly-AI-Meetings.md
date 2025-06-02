@@ -86,6 +86,11 @@ The meetings are scheduled at 2pm PST every Wednesday.
 </details>
 
 ***
+<details>
+<summary>Meeting- 05/28/2025</summary>
+<br>
+
+***
 ## Date and Time: Wednesday 28 May, 2025 - 2pm PST
 
 ## Attendees:
