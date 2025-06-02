@@ -85,4 +85,22 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 </details>
 
+***
+## Date and Time: Wednesday 28 May, 2025 - 2pm PST
 
+## Attendees:
+* Sugandha Agarwal
+* Ria Shah
+* Zuhaib Khan
+* Randeep Mahendra
+* Charan Byreddy
+
+## Topics Discussed:
+1. Zuhaid is working on Text to Speech API. Also, taking up new tasks.
+2. Working on issue #50 and improving the code coverage. Working on the documentation with Charan Byreddy
+ Randeep identified untested parts to achieve maximum coverage. 
+
+## Action Items:
+1. Go through white papers to write the documents.
+
+</details>
