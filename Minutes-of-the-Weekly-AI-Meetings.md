@@ -109,3 +109,35 @@ The meetings are scheduled at 2pm PST every Wednesday.
 1. Go through white papers to write the documents.
 
 </details>
+
+***
+<details>
+<summary>Meeting- 08/20/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 20 August, 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agarwal
+* Zuhaib Khan
+* Ria Shah
+* Jayesh Parab
+* Bineeth Reddy
+* Gandhar Bichkar
+* Yogavarshni Ramachandran
+* Aakash
+* Aravindhan T
+* Aniket Tiwari
+* Vidhi Upadhyay
+
+## Topics Discussed:
+1. Zuhaid is working on Text to Speech API. Also, taking up new tasks.
+2. WE had Bineeth Reddy, Gandhar Bichkar and Yogavarshni Ramachandran as new joinees in Gen AI and they are going through the beginner task for the group.
+3. Aakash, Aravindhan and Aniket worked on translation API and rag API resp. Also gave a brief explanation as well.
+4. Vidhi is working on Saayam AI assistant and is ging through the code as suggested by Zuhaib 
+
+## Action Items:
+1. Go through white papers to write the documents.
+
+</details>
