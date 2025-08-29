@@ -5,6 +5,7 @@ This page is designed to document the minutes of our weekly Generative AI team m
 
 The meetings are scheduled at 2pm PST every Wednesday.
 
+
 ***
 <details>
 <summary>Meeting- 04/23/2025</summary>
@@ -139,5 +140,38 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ## Action Items:
 1. Go through white papers to write the documents.
+
+</details>
+
+***
+<details>
+<summary>Meeting- 08/27/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 27th August 2025 - 2pm PST
+
+## Attendees:
+* Zuhaib Khan 
+* Sugandha Agarwal
+* Aravindh
+* Aakash
+* Aniket Tiwari
+* Bineeth Reddy
+* Shreenithi Sivakumar
+* Rajnandani Shukla 
+* Vidhi Upadhayay 
+
+## Topics Discussed:
+1. Translation API: Supports 8 languages; exploring broader models.
+2. Speech-to-Text API: Aravindh to test and validate existing implementation.
+3. New Task: Shreenithi to work on cache & database access with Lambda.
+4. RAG Chatbot: Early PDF-based version shared; needs refinement and citations
+
+## Action Items:
+1. Work on cache & database access with Lambda.
+2. Validate Speech-to-Text module.
+3. Refine RAG chatbot with references and prepare demo.
+4. Review architecture documentation.
 
 </details>
