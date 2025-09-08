@@ -175,3 +175,43 @@ The meetings are scheduled at 2pm PST every Wednesday.
 4. Review architecture documentation.
 
 </details>
+
+***
+<details>
+<summary>Meeting- 09/03/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 3rd September 2025 - 2pm PST
+
+## Attendees:
+* Zuhaib Khan 
+* Jaykumar Suthar
+* Rohan Alla 
+* Aakash
+* Shubh
+* Subhashini 
+* Shreenithi Sivakumar
+* Rajnandani Shukla 
+* Vidhi Upadhayay 
+* Chinmay Chaudhari
+* Deepika Tendulkar
+* Gandhar Bichkar
+* Yogavarshini Ramachandran 
+* Viswanath Raju Indukuri 
+
+## Topics Discussed:
+1. Reassignment of members to RAG chatbot development, focusing on dataset variations, prompt design, and workflow improvements.
+2. Demo of a resume-based RAG chatbot, covering code structure, embeddings, and prompt flow.
+3. Updates on completed starter tasks.
+4. Agreement to continue replicating and enhancing chatbot functionality.
+5. Updates on completed starter tasks.
+6. Emphasis on preparing documentation and workflow diagrams to accompany demos.
+
+## Action Items:
+1. Prepare documentation and workflow diagrams alongside chatbot demos. 
+2. Provide missing issue numbers and tasks to waiting members.
+3. Continue development and refinement of RAG chatbot for next week’s presentations.
+4. Start weekly interview prep sharing segment in meetings.
+
+</details>
