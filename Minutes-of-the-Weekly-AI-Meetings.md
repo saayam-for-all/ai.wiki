@@ -159,7 +159,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Aniket Tiwari
 * Bineeth Reddy
 * Shreenithi Sivakumar
-* Rajnandani Shukla 
+* Nandani Shukla 
 * Vidhi Upadhayay 
 
 ## Topics Discussed:
@@ -192,7 +192,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Shubh
 * Subhashini 
 * Shreenithi Sivakumar
-* Rajnandani Shukla 
+* Nandani Shukla 
 * Vidhi Upadhayay 
 * Chinmay Chaudhari
 * Deepika Tendulkar
@@ -213,5 +213,42 @@ The meetings are scheduled at 2pm PST every Wednesday.
 2. Provide missing issue numbers and tasks to waiting members.
 3. Continue development and refinement of RAG chatbot for next week’s presentations.
 4. Start weekly interview prep sharing segment in meetings.
+
+</details>
+
+***
+<details>
+<summary>Meeting- 09/10/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 10th September 2025 - 2pm PST
+
+## Attendees:
+* Rao Bhethanabotla 
+* Sugandha Agrawal  
+* Jaykumar Suthar
+* Bineeth reddy 
+* Aakash
+* Saurabh Nyati
+* Nandani Shukla 
+* Vidhi Upadhayay 
+* Subhashini Thilakar 
+* Varshini Prasanna
+
+## Topics Discussed:
+1. Web app features such as help-request categories, volunteer profiles, and dashboards.
+2. Voice-first UX for low-literacy users, including voice-to-text and multilingual support.
+3. Internationalization and translation flow, focusing on language preferences and fallback mechanisms.
+4. Volunteer matching process, covering exact and fuzzy matching, ranking, and location-based support.
+5. Microservice performance concerns, caching strategies, and ensuring reliability for emergency use cases.
+6. Scope and goals of MVP 1.2, including what features must be delivered versus future releases.
+
+## Action Items:
+1. Enable voice-to-text request handling and ensure responses align with user language preferences
+2. Develop taxonomy for multi-level categorization of help requests.
+3. Build and test the volunteer matching algorithm with fuzzy match thresholds and scoring.
+4. Integrate spatial microservice for accurate location-based volunteer matching.
+5. Define and implement the translation pipeline (front-end vs. back-end).
 
 </details>
