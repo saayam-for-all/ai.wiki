@@ -245,10 +245,49 @@ The meetings are scheduled at 2pm PST every Wednesday.
 6. Scope and goals of MVP 1.2, including what features must be delivered versus future releases.
 
 ## Action Items:
-1. Enable voice-to-text request handling and ensure responses align with user language preferences
+1. Enable voice-to-text request handling and ensure responses align with user language preferences.
 2. Develop taxonomy for multi-level categorization of help requests.
 3. Build and test the volunteer matching algorithm with fuzzy match thresholds and scoring.
 4. Integrate spatial microservice for accurate location-based volunteer matching.
 5. Define and implement the translation pipeline (front-end vs. back-end).
+
+</details>
+
+***
+<details>
+<summary>Meeting- 09/17/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 17th September 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agrawal
+* Zuhaib Khan   
+* Jaykumar Suthar
+* Gandhar Bichkar  
+* Aakash
+* Saurabh Nyati
+* Nandani Shukla 
+* Vidhi Upadhayay 
+* Subhashini Thilakar 
+* Shreenithi Sivakumar
+* Aditya Singh Naga 
+* Aravindh
+
+
+## Topics Discussed:
+1. AI chatbot project updates: prompt templates for various categories, testing for accuracy, and improving human-like responses.
+2. Code updates: syncing Git repository, reviewing changes, and preparing for next week’s presentation.
+3. Guidance on testing prompts from user perspective and building strong coding fundamentals.
+4. Job search and interview experiences shared, including SQL, PL/SQL, object-oriented programming, and LeetCode-style tasks.
+
+
+## Action Items:
+1. Aravindh: Complete and test prompt templates for Housing Support (Category 3).
+2. Vidhi: Work on Categories 4 & 5 prompt templates and test.
+3. JayKumar: Continue testing AI chatbot responses to improve naturalness.
+4. Aakash: Complete prompt templates for Category 6 and test using Postman.
+5. Shreenithi: Take over task 60; complete AWS setup and workflow.
 
 </details>
