@@ -291,3 +291,51 @@ The meetings are scheduled at 2pm PST every Wednesday.
 5. Shreenithi: Take over task 60; complete AWS setup and workflow.
 
 </details>
+
+***
+<details>
+<summary>Meeting- 09/24/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 24th September 2025 - 2pm PST
+
+## Attendees:
+* Rao Bhethanabotla
+* Sugandha Agrawal
+* Zuhaib Khan   
+* Jaykumar Suthar
+* Chakradhar Grandhi
+* Aakash
+* Arnav Kulkarni
+* Nandani Shukla 
+* Vidhi Upadhayay 
+* Subhashini Thilakar 
+* Pooja Bodke
+* Aditya Singh Naga 
+* Uday Dasari
+* Venkata Vadlamudi
+* Rohit Sakam 
+* S Nikita
+* Aashish Vinay 
+* Deepika Tendulkar
+* Laya M 
+
+
+
+
+## Topics Discussed:
+1. GitHub workflow and branch management including naming conventions, push/pull requests, conflict resolution, and code review process.
+2. MVP 1.0 project planning including defining deliverables, prioritizing features, and tracking tasks on GitHub project board.
+3. Discussed team coordination including regular stand-ups, sharing meeting notes, clarifying responsibilities, and documenting technical    decisions.
+4. Discussed administrative updates including onboarding for new joiners and maintaining centralized documentation.
+
+## Action Items:
+1. Define MVP 1.0 deliverables and prioritize features for development.
+2. Investigate technical challenges in Generative AI tasks and suggest solutions.
+3. Track task status on GitHub project board; resolve blockers as they arise.
+ 
+
+
+</details>
+
