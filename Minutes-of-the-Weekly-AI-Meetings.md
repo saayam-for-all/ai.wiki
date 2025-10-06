@@ -340,6 +340,44 @@ The meetings are scheduled at 2pm PST every Wednesday.
 </details>
 
 
+***
+<details>
+<summary>Meeting- 10/01/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 1st OCT 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agarwal
+* Nandani Shukla  
+* Rohit Sakam
+* Venkata Vadlamudi
+* Pooja Bodke
+* Laya M 
+* Aashish Vinay
+* Saurabh Nyati
+* Deepika Tendulkar
+* Jaykumar Suthar
+* Aakash
+* Neeraj Ghate
+* Shreenithi 
+* Vidhi Upadhyay 
+ 
+
+## Topics Discussed:
+1. Discussion held on identifying the next team lead for the Generative AI team.
+2. Discussion on assigning specific sub-tasks once members are familiar with the Generative AI workflow. 
+3. Discussion around recent interview experiences—one member shared about the Meta interview process and challenges related to rejections.
+
+## Action Items:
+1. Akash, Vidhi, and Zuhaib to continue working on prompt template generation for different categories.
+2. Vidhi to coordinate with new joiners for upcoming sub-tasks.
+3. Sreenithi is working on  developing the prompt template and implementing functionality to read data from the database and cache.
+
+</details>
+
+
 
 
 
