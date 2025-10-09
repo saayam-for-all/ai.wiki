@@ -389,6 +389,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 ## Date and Time: Wednesday 8th OCT 2025 - 2pm PST
 
 ## Attendees:
+* Rao Bhethanabotla
 * Sugandha Agarwal
 * Nandani Shukla
 * Prashanna Prasai
