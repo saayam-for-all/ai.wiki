@@ -380,6 +380,52 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 10/08/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 8th OCT 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agarwal
+* Nandani Shukla
+* Prashanna Prasai
+* Venkata Karthik Vadlamudi
+* Vidhi Upadhyay
+* Pooja Dhanaji Bodke
+* Monika Dhukia
+* Hema Venkata Sai Dumpala
+* Zuhaib Khan
+* Arnav Kulkarni
+* Shravya Baddam
+* Subhashini Thilakar
+* Laya M
+* Ganesh Reddy
+* Aashish Vinay
+* Jaykumar Suthar
+* Aakash FNU
+
+ 
+## Topics Discussed:
+1. Finalizing the core user flow for the voice-activated "Sayam" application.
+2. Reviewing technical requirements for multi-language support and voice input. 
+3. Planning UI/UX enhancements for the "Create Help Request" page
+4. Aligning the team on new development priorities and action items.
+
+## Action Items:
+1. Add Arabic and Urdu as new supported languages (total 12).
+2. Add a mic icon beside the description title/text box for voice input.
+3. Add an attachment (paperclip) icon beside the mic for files/photos.
+4. Enable dynamic language detection for mic input.
+5. Make sure all communication between the app and user happens in the detected language.
+
+</details>
+
+
+
+
 
 
 
