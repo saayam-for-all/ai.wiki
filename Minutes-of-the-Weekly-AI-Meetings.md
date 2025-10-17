@@ -437,22 +437,22 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ## Attendees:
 * Pruthvish Reddy
-*Monika Dhukia
-*Pooja Dhanaji Bodke
-*Veda Sahara
-*Vidhi Upadhyay
-*Manju Gadiparthi
-*Aakash Shambhulal Bhanushali
-*Venkata Karthik Vadlamudi
-*Laya M
-*Subhashini Thilakar
-*Aashish Vinay
-*Sugandha Agrawal
-*Aakash Fnu
-*Bineeth Reddy
-*Jaykumar Suthar
-*Nandani Shukla
-*Prashanna Prasai
+* Sugandha Agarwal
+* Monika Dhukia
+* Aashish Vinay
+* Subhashini Thilakar
+* Pooja Dhanaji Bodke
+* Veda Sahaja
+* Vidhi Upadhyay
+* Manju Gadiparthi
+* Aakash Shambhulal Bhanushali
+* Venkata Karthik Vadlamudi
+* Laya M
+* Aakash Fnu
+* Bineeth Reddy
+* Jaykumar Suthar
+* Nandani Shukla
+* Prashanna Prasai
 
 
 ## Topics Discussed:
