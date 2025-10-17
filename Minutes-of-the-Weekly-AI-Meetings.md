@@ -427,6 +427,47 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 10/08/2025</summary>
+<br>
 
+***
+## Date and Time: Wednesday 15 th OCT 2025 - 2pm PST
+
+## Attendees:
+* Pruthvish Reddy
+*Monika Dhukia
+*Pooja Dhanaji Bodke
+*Veda Sahara
+*Vidhi Upadhyay
+*Manju Gadiparthi
+*Aakash Shambhulal Bhanushali
+*Venkata Karthik Vadlamudi
+*Laya M
+*Subhashini Thilakar
+*Aashish Vinay
+*Sugandha Agrawal
+*Aakash Fnu
+*Bineeth Reddy
+*Jaykumar Suthar
+*Nandani Shukla
+*Prashanna Prasai
+
+
+## Topics Discussed:
+1. Research and selection of a cost-effective and reliable LLM provider (e.g., Gemini, Llama) based on cost, speed, and features for our use cases.
+2. Updates on high-priority development tasks: predict category prompts, code coverage, writing test cases, and reading from cache/database. 
+3. Formation of new teams to work on the volunteer matching algorithm and the Gen AI wrapper API.
+4. Onboarding and task assignment for new team members.
+
+## Action Items:
+1.Research and submit a comparative analysis report on different LLM providers, focusing on cost, latency, and feature support.
+2.Develop and implement test cases to ensure high code coverage for the newly integrated category branch.
+3.Finalize the development of the prompt template and the functionality to read data from both the database and cache.
+4.Begin development on the volunteer matching algorithm, starting with brainstorming and prototyping using sample data.
+5.Complete the initial project onboarding and starter task to familiarize with the system architecture.
+
+</details>
 
 
