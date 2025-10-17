@@ -463,11 +463,11 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Action Items:
-1. Research and submit a comparative analysis report on different LLM providers, focusing on cost, latency, and feature support.
-2. Develop and implement test cases to ensure high code coverage for the newly integrated category branch.
-3. Finalize the development of the prompt template and the functionality to read data from both the database and cache.
-4. Begin development on the volunteer matching algorithm, starting with brainstorming and prototyping using sample data.
-5. Complete the initial project onboarding and starter task to familiarize with the system architecture.
+1. LLM Research Team (Saurabh Nyati & team): Research different LLM providers (cost, features, latency, token limits) and submit a simple, clear analysis report within one week.
+2. Test Cases & Code Coverage (Akash's team): Akash, Jay Kumar, Subhashini, Binit, and Arvind to write test cases and ensure code coverage for the newly submitted code in the 'category Z' branch.
+3. Pending Task Deadline (Srinidhi): Complete the task of developing the prompt template and implementing functionality to read from the database and cache by Thursday, October 16th.
+4. Volunteer Matching Algorithm (New Team): Pooja, Ashish, Shivam, Laya, and Raghava to form a team, brainstorm, and begin work on the volunteer matching algorithm using sample/synthetic data.
+5. Onboarding (New Members): Prithvish, Monica, and Veda to complete the starter task and review onboarding materials to get familiar with the project architecture.
 
 
 </details>
