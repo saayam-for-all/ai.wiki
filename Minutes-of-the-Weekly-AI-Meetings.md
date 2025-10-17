@@ -461,12 +461,14 @@ The meetings are scheduled at 2pm PST every Wednesday.
 3. Formation of new teams to work on the volunteer matching algorithm and the Gen AI wrapper API.
 4. Onboarding and task assignment for new team members.
 
+
 ## Action Items:
-1.Research and submit a comparative analysis report on different LLM providers, focusing on cost, latency, and feature support.
-2.Develop and implement test cases to ensure high code coverage for the newly integrated category branch.
-3.Finalize the development of the prompt template and the functionality to read data from both the database and cache.
-4.Begin development on the volunteer matching algorithm, starting with brainstorming and prototyping using sample data.
-5.Complete the initial project onboarding and starter task to familiarize with the system architecture.
+1. Research and submit a comparative analysis report on different LLM providers, focusing on cost, latency, and feature support.
+2. Develop and implement test cases to ensure high code coverage for the newly integrated category branch.
+3. Finalize the development of the prompt template and the functionality to read data from both the database and cache.
+4. Begin development on the volunteer matching algorithm, starting with brainstorming and prototyping using sample data.
+5. Complete the initial project onboarding and starter task to familiarize with the system architecture.
+
 
 </details>
 
