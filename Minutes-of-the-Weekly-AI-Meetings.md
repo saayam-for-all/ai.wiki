@@ -429,11 +429,11 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 10/08/2025</summary>
+<summary>Meeting- 10/15/2025</summary>
 <br>
 
 ***
-## Date and Time: Wednesday 15 th OCT 2025 - 2pm PST
+## Date and Time: Wednesday 15th OCT 2025 - 2pm PST
 
 ## Attendees:
 * Pruthvish Reddy
