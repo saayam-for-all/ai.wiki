@@ -527,9 +527,9 @@ The meetings are scheduled at 2pm PST every Wednesday.
 3. LLM Research Consolidation (Saurabh, Arnav, Shubh, Salma): Integrate comparison sheet for LLMs and submit consolidated document in Git issue #67.
 4. Test Case Development (Bineeth, Jaykumar, Varshini): Handle test case development and address category recognition issues through prompt engineering.
 5. API Interface Development (Pruthvish, Bineeth): Assist with API task and FastAPI interface consolidation.
-6. ElastiCache Implementation (Team): Investigate and implement mechanism to store/retrieve data from AWS ElastiCache for Generative AI microservice (New Git Issue).
-7. AWS Credential Migration (Team): Migrate Aurora credential access from AppConfig to AWS Parameter Store for better security (New Git Issue).
-8. Category Prompt Templates (Gen AI Team): Create intelligent prompt templates with placeholders for all six help categories.
+6. ElastiCache Implementation : Investigate and implement mechanism to store/retrieve data from AWS ElastiCache for Generative AI microservice (New Git Issue).
+7. AWS Credential Migration: Migrate Aurora credential access from AppConfig to AWS Parameter Store for better security (New Git Issue).
+8. Category Prompt Templates: Create intelligent prompt templates with placeholders for all six help categories.
 
 
 
