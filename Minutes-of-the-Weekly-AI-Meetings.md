@@ -473,3 +473,67 @@ The meetings are scheduled at 2pm PST every Wednesday.
 </details>
 
 
+***
+<details>
+<summary>Meeting- 10/22/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 22nd OCT 2025 - 2pm PST
+
+## Attendees:
+* Saurabh Nyati
+* Veda Sahaja
+* Akhila Patil
+* Ankita Pimple
+* Sugandha Agrawal
+* Peeyush Dyavarashetty
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Pruthvish Reddy
+* Manju Gadiparthi
+* Aakash Shambhulal Bhanushali
+* Aashish Vinay
+* Jaykumar Suthar
+* Bineeth Reddy
+* Aakash FNU
+* Rifat Al Mahfuz
+* Shravya Baddam
+* Laya M
+* Prashanna Prasai
+* Rao Bhethanabotla
+* Pragya Mittal
+* Harsh
+* Raghava Inguva
+* Shivam Parashar
+* Varshini Prasanna
+* Vidhi Upadhayay
+* Nandini Shukla
+
+## Topics Discussed:
+1. Team process improvements: GitHub task updates, meeting reminders, and communication protocols.
+2. Progress updates on existing tasks: volunteer matching algorithm, LLM research, and test case development.
+3. New task assignment: creating prompt templates for the six help categories in the 1.2 MVP.
+4. Technical architecture review: using Elastic Cache for category data and enumeration-based system design.
+5. AWS infrastructure improvements: ElastiCache implementation and credential management migration.
+
+
+
+
+
+## Action Items:
+1. GitHub Access & Process (Aakash): Coordinate with DevOps team to gain GitHub access and enable permission sharing for team members.
+2. Volunteer Matching Algorithm (Shivam, Pooja, Laya, Kalyani, Raghava): Finalize requirement fields document for volunteer matching logic.
+3. LLM Research Consolidation (Saurabh, Arnav, Shubh, Salma): Integrate comparison sheet for LLMs and submit consolidated document in Git issue #67.
+4. Test Case Development (Bineeth, Jaykumar, Varshini): Handle test case development and address category recognition issues through prompt engineering.
+5. API Interface Development (Pruthvish, Bineeth): Assist with API task and FastAPI interface consolidation.
+6. ElastiCache Implementation (Team): Investigate and implement mechanism to store/retrieve data from AWS ElastiCache for Generative AI microservice (New Git Issue).
+7. AWS Credential Migration (Team): Migrate Aurora credential access from AppConfig to AWS Parameter Store for better security (New Git Issue).
+8. Category Prompt Templates (Gen AI Team): Create intelligent prompt templates with placeholders for all six help categories.
+
+
+
+
+
+
+</details>
