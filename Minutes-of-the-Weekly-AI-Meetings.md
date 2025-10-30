@@ -542,11 +542,11 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 10/22/2025</summary>
+<summary>Meeting- 10/30/2025</summary>
 <br>
 
 ***
-## Date and Time: Wednesday 22nd OCT 2025 - 2pm PST
+## Date and Time: Wednesday 30th OCT 2025 - 2pm PST
 
 ## Attendees:
 * Rao Bhethanabotla
