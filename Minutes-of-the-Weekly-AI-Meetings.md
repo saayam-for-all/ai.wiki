@@ -537,3 +537,70 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 10/22/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 22nd OCT 2025 - 2pm PST
+
+## Attendees:
+* Rao Bhethanabotla
+* Sugandha Agrawal
+* Nandini Shukla
+* Aakash FNU
+* Aakash Shambhulal Bhanushali
+* Saurabh Nyati
+* Veda Sahaja
+* Akhila Patil
+* Ankita Pimple
+* Peeyush Dyavarashetty
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Pruthvish Reddy
+* Manju Gadiparthi
+* Aashish Vinay
+* Jaykumar Suthar
+* Bineeth Reddy
+* Rifat Al Mahfuz
+* Shravya Baddam
+* Laya M
+* Prashanna Prasai
+* Harsh
+* Pragya Mittal
+* Raghava Inguva
+* Shivam Parashar
+* Varshini Prasanna
+* Vidhi Upadhayay
+
+## Topics Discussed:
+1. Team process improvements: GitHub task updates, meeting reminders, and communication protocols
+2. Security measures: Camera requirements to prevent unauthorized meeting access
+3. Technical workflow: Using LLM tools ([Meta.ai](https://meta.ai/), Cursor) for code generation and development
+4. Prompt engineering: Context setting and template creation for six help categories
+5. Architecture review: Enumeration-based system, Elastic Cache implementation, and microservices design
+6. Internationalization: Supporting 12 languages with backend enumeration system
+
+
+
+
+## Action Items:
+1. GitHub Process (All Teams): All members must update GitHub tasks weekly. Project managers to post Zoom links in ARG1 channel with 1-day reminders
+2. Category Prompt Templates (Gen AI Team): Divide into six groups to create intelligent prompt templates with placeholders for all help categories (food, clothing, housing, education, healthcare, elderly assistance)
+3. Elastic Cache Implementation (Team): Investigate and implement mechanism to store/retrieve category data from AWS ElastiCache using AWS SDK
+4. Task ai#30 - Volunteer Matching (Shivam, Pooja, Laya, Kalyani, Raghava): Finalize requirement fields document for volunteer matching logic
+5. Task ai#67 - LLM Research (Saurabh, Arnav, Shubh, Salma): Integrate comparison sheet for LLMs and submit consolidated document
+6. Task ai#68 - Test Cases (Bineeth, Jaykumar, Varshini): Handle test case development and address category recognition issues
+7. API Interface Development (Pruthvish, Bineeth): Assist with API task and FastAPI interface consolidation
+8. AWS Credential Migration (Team): Migrate Aurora credential access from AppConfig to AWS Parameter Store
+
+
+
+
+
+
+</details>
