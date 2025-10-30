@@ -549,7 +549,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 ## Date and Time: Wednesday 30th OCT 2025 - 2pm PST
 
 ## Attendees:
-* Rao Bhethanabotla
 * Sugandha Agrawal
 * Nandini Shukla
 * Aakash FNU
