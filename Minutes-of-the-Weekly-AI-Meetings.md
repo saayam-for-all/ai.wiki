@@ -555,24 +555,23 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Aakash Shambhulal Bhanushali
 * Saurabh Nyati
 * Veda Sahaja
-* Akhila Patil
-* Ankita Pimple
-* Peeyush Dyavarashetty
+* Aakash Kondepi
+* Arvindh
+* Chaitanya Kharche
 * Arnav Kulkarni
 * Subhashini Thilakar
-* Pruthvish Reddy
+* Monika Dhukia
 * Manju Gadiparthi
 * Aashish Vinay
 * Jaykumar Suthar
 * Bineeth Reddy
 * Rifat Al Mahfuz
-* Shravya Baddam
+* Pooja Dhanaji Bodke
 * Laya M
 * Prashanna Prasai
-* Harsh
-* Pragya Mittal
+* Shubh
+* Syeda Salma
 * Raghava Inguva
-* Shivam Parashar
 * Varshini Prasanna
 * Vidhi Upadhayay
 
