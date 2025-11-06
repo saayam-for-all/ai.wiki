@@ -635,7 +635,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Shubh
 * Syeda Salma
 * Raghava Inguva
-* Varshini Prasanna
 * Vidhi Upadhayay
 
 ## Topics Discussed:
