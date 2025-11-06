@@ -602,3 +602,63 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 11/05/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 5th NOV 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agrawal
+* Aakash FNU
+* Aakash Shambhulal Bhanushali
+* Saurabh Nyati
+* Veda Sahaja
+* Aakash Kondepi
+* Arvindh
+* Chaitanya Kharche
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Monika Dhukia
+* Manju Gadiparthi
+* Aashish Vinay
+* Jaykumar Suthar
+* Bineeth Reddy
+* Rifat Al Mahfuz
+* Pooja Dhanaji Bodke
+* Laya M
+* Prashanna Prasai
+* Shubh
+* Syeda Salma
+* Raghava Inguva
+* Varshini Prasanna
+* Vidhi Upadhayay
+
+## Topics Discussed:
+1. Progress review of three main teams: Volunteer Matching, LLM Research, and Test Cases
+2. Updates on prompt engineering improvements including location-based responses
+3. New LLM wrapper implementation for easy model switching
+4. GitHub access issues for new team members
+
+
+
+
+## Action Items:
+1. GitHub Access Resolution (Nandini/Sharanya): Resolve GitHub access issues for new team members who filled forms
+2. Volunteer Matching Review (Sugandha & Rao): Review volunteer matching requirements with Rao in tomorrow's meeting and provide feedback to team
+3. LLM Research Enhancement (Saurabh, Manju & team): Research nonprofit pricing options for all LLM providers including GROQ and Perplexity and document comprehensive pricing, tokens per minute/day, and nonprofit offerings
+4. Test Cases Retesting (Test Cases Team): Retest all cases with new prompt enhancements (location-based, category-specific) and test new LLM wrapper functionality in category predict Z branch and document edge cases and results
+5. Code Deployment (Aakash): Push enhanced prompt code with location support and LLM wrapper to category predict Z branch
+6. New Member Onboarding (Chetan, Navdeep, Chaitanya): Complete new joiner tasks and coordinate with Akash for team assignments
+
+
+
+
+
+
+
+</details>
