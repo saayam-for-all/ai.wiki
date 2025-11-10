@@ -616,11 +616,8 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Sugandha Agrawal
 * Aakash FNU
 * Aakash Shambhulal Bhanushali
-* Saurabh Nyati
 * Veda Sahaja
-* Aakash Kondepi
 * Arvindh
-* Chaitanya Kharche
 * Arnav Kulkarni
 * Subhashini Thilakar
 * Monika Dhukia
@@ -632,10 +629,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Pooja Dhanaji Bodke
 * Laya M
 * Prashanna Prasai
-* Shubh
-* Syeda Salma
-* Raghava Inguva
-* Vidhi Upadhayay
 
 ## Topics Discussed:
 1. Progress review of three main teams: Volunteer Matching, LLM Research, and Test Cases
