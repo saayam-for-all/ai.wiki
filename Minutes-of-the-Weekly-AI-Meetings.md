@@ -751,7 +751,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 1. LLM Research Review (Sugandha & Aakash): Review Saurabh's updated LLM comparison sheet with nonprofit pricing and provide feedback
 2. Volunteer Matching (Rohan & Team): Begin implementation of volunteer matching algorithm based on finalized document
 3. Conversational RAG Chatbot (Aakash, Jay Kumar & Team): Complete conversational model implementation and Lambda function deployment
-4. TNew Member Assignments: Sri Ganesh, Yogita, Sneha assigned to RAG chatbot task; Gaurav to volunteer matching
+4. New Member Assignments: Sri Ganesh, Yogita, Sneha assigned to RAG chatbot task; Gaurav to volunteer matching
 5. Prepare high-level overview and demo of Agentic AI implementation for next meeting
 6. Starter Task Completion: All new members must complete beginner task before joining development teams
 7. December Deadline: All development work must be completed by December 18th for testing phase
