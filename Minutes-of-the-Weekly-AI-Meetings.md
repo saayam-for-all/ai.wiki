@@ -654,3 +654,112 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+</details>
+
+
+***
+<details>
+<summary>Meeting- 11/12/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 12th NOV 2025 - 2pm PST
+
+## Attendees:
+* Sugandha Agrawal
+* Aakash FNU
+* Aakash Shambhulal Bhanushali
+* Veda Sahaja
+* Chinmay Chaudhari
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Monika Dhukia
+* Jemin Miyani
+* Aashish Vinay
+* Jaykumar Suthar
+* Nandani Shukla
+* Rifat Al Mahfuz
+* Navdeep Singh
+* Laya M
+* Prashanna Prasai
+* Sugandha Agrawal
+* Aakash FNU
+* Aakash Shambhulal Bhanushali
+* Veda Sahaja
+* Chinmay Chaudhari
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Monika Dhukia
+* Jemin Miyani
+* Aashish Vinay
+* Jaykumar Suthar
+* Nandani Shukla
+* Rifat Al Mahfuz
+* Navdeep Singh
+* Laya M
+* Prashanna Prasai
+* Sugandha Agrawal
+* Aakash FNU
+* Aakash Shambhulal Bhanushali
+* Veda Sahaja
+* Chinmay Chaudhari
+* Arnav Kulkarni
+* Subhashini Thilakar
+* Monika Dhukia
+* Jemin Miyani
+* Aashish Vinay
+* Jaykumar Suthar
+* Nandani Shukla
+* Rifat Al Mahfuz
+* Navdeep Singh
+* Laya M
+* Prashanna Prasai
+* Parth Deshmukh
+* Pragya Mittal
+* Rohan Alla
+* Sai Priya Veerabomma
+* Sana Desai
+* Saurabh Nyati
+* Shantanu Mukhopadhyay
+* Shiva Bhuvanam
+* Shivam Parashar
+* Shravya Baddam
+* Shriganesh Lokapure
+* Shubh
+* Shubham Raut
+* Sneh Bhandari
+* Sunny Raj
+* Uday Kiran Dasari
+* Varshini Prasanna
+* Viswanath Raju Indukuri
+
+
+## Topics Discussed:
+1. Progress updates on LLM research, volunteer matching, and test cases
+2. Conversational RAG chatbot implementation and Lambda function deployment
+3. New member onboarding and task assignments
+4. December 18th deadline for all development work
+5. Knowledge sharing sessions on Agentic AI and RAG systems
+
+
+
+
+## Action Items:
+1. LLM Research Review (Sugandha & Aakash): Review Saurabh's updated LLM comparison sheet with nonprofit pricing and provide feedback
+2. Volunteer Matching (Rohan & Team): Begin implementation of volunteer matching algorithm based on finalized document
+3. Conversational RAG Chatbot (Aakash, Jay Kumar & Team): Complete conversational model implementation and Lambda function deployment
+4. TNew Member Assignments: Sri Ganesh, Yogita, Sneha assigned to RAG chatbot task; Gaurav to volunteer matching
+5. Prepare high-level overview and demo of Agentic AI implementation for next meeting
+6. Starter Task Completion: All new members must complete beginner task before joining development teams
+7. December Deadline: All development work must be completed by December 18th for testing phase
+
+
+
+
+
+
+
+</details>
