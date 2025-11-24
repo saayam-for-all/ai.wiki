@@ -763,3 +763,66 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+***
+<details>
+<summary>Meeting- 11/19/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 19th NOV 2025 - 2pm PST
+
+## Attendees:
+
+* Sugandha Agrawal
+* Aakash FNU
+* Rao Bhethanabotla
+* Saurabh Nyati
+* Sneh Bhandari
+* Nandani Shukla
+* Venkata Sai Manikanta Rohan Alla
+* Jaykumar Suthar
+* Sunny Raj
+* MONIKA DHUKIA
+* Aashish Vinay
+* Aashish Vinery
+* Shriganesh Lokapure
+* Aakash Shambhulal Bhanushali
+* Ashutosh Choudhari
+* Laya M
+* Subhashini Thilakar
+* Ahmed Unissa
+* Navdeep Singh
+* Uday Kiran Dasari
+* Yatish Durga
+* Rifat Al Mahfuz
+* Pooja Dhanaji Bodke
+* Priyanka M
+* Shubham Gajendra Raut
+* Varshini
+
+
+## Topics Discussed:
+1. Rao explained new task -Summarizing the file attachments(Summarize the files attached by the user in English).
+2. Front-end updated dashboard with five user roles and added file-attachment feature (up to 5 files).
+3. Mic button will be added once the chatbot API is available.
+4. Volunteer matching will move to next phase later; not a priority this week.
+5. Prompt template: ID values must be included to provide proper context to the LLM; include tone, format, selected fields, and user details; hard-coded values fine for now.
+6. Uday Kiran presented a demo of his project.
+
+
+
+
+## Action Items:
+1. Shreenithi to deploy Lambda function and share API endpoints.
+2. Expect More detailed analysis on LLMs by next week.
+3. Front-end team to add mic button once API is available.
+4. Speech to text task assigned to Chaitanya,Navdeep,Sunny and Varshini.
+ 
+
+
+
+
+
+
+</details>
