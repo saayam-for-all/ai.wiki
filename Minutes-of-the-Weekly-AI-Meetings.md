@@ -826,3 +826,70 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 11/26/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 26th NOV 2025 - 2pm PST
+
+## Attendees:
+
+* Aravindh
+* Aakash FNU
+* Rao Bhethanabotla
+* Saurabh Nyati
+* Sneh Bhandari
+* Nandani Shukla
+* Arnav Kulkarni
+* Jaykumar Suthar
+* Sunny Raj
+* MONIKA DHUKIA
+* Aashish Vinay
+* Aashish Vinery
+* Shriganesh Lokapure
+* Aakash Shambhulal Bhanushali
+* Ashutosh Choudhari
+* Laya M
+* Chaitanya Kharche
+* Manju Gadiparthi
+* Navdeep Singh
+* Pragya Mittal
+* Prashanna Prasai
+* Rifat Al Mahfuz
+* Pruthvish Reddy
+* Shantanu Mukhopadhyay
+* Shivam Parashar
+* Varshini
+* Veda Sahaja
+* Yogavarshini Ramachandran
+
+
+## Topics Discussed:
+1. New feature implementation: Organization information and emergency contact APIs
+2. LLM research team progress and nonprofit pricing analysis
+3. Volunteer matching algorithm development status
+4. Team reorganization and task reassignments
+5. December 18th development deadline reminder
+
+
+
+
+## Action Items:
+1. LLM Research Team (Saurabh, Yogashini, Manju & team): Finalize research and recommend one optimal LLM model with nonprofit pricing for high token usage
+2. Volunteer Matching Team (Ashish, Laya & team): Complete embeddings and begin model training by next week
+3. Emergency Contact API Team (Varshini, Arvind, Pragya, Shubham, Navdeep, Prithvish): Develop emergency contact information API with static data for all 6 help categories
+4. Organization Information API Team (Sunny, Chaitanya, Ashutos, Sri Ganesh): Develop organization lookup API using LLMs to provide nonprofit/for-profit organization data
+5. Team Optimization: Reassign Shubham and Pragya from LLM research to new API development teams
+6. All teams to complete development work by December 18th for testing phase
+ 
+
+
+
+
+
+
+</details>
