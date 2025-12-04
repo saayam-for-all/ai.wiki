@@ -893,3 +893,79 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 12/03/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 3rd DEC 2025 - 2pm PST
+
+## Attendees:
+
+* Jemin Miyani
+* Aakash FNU
+* Rao Bhethanabotla
+* Saurabh Nyati
+* Nainesh Rathod
+* Nandani Shukla
+* Arnav Kulkarni
+* Piyush Jagtap
+* Sunny Raj
+* MONIKA DHUKIA
+* Aashish Vinay
+* Aashish Vinery
+* Shriganesh Lokapure
+* Aakash Shambhulal Bhanushali
+* Ashutosh Choudhari
+* Laya M
+* Pratiksha Shende
+* Ramandeep Kaur
+* Navdeep Singh
+* Pragya Mittal
+* Prashanna Prasai
+* Rifat Al Mahfuz
+* Saniya Shinde
+* Siddhant Evre
+* Siddharth Chouhan
+* Subhashini Thilakar
+* Veda Sahaja
+
+
+## Topics Discussed:
+1. LLM Research Team Final Recommendation - One model selected for current and future high-token needs
+2. Volunteer Matching Algorithm Progress - Training phase beginning, code to be pushed to GitHub
+3. Test Cases Development - Updates on error handling and fallback mechanisms for conversational chatbot
+4. New API Development: Emergency Contact Information and Organization Lookup services
+5. Architecture deep-dive: Data flow between Frontend → Data ML → Generative AI services
+6. Development priorities for POC vs Production environments
+7. Project management and matrix management styles discussion
+
+
+
+
+## Action Items:
+1. LLM Research Finalization (Saurabh & team): Final model selection document reviewed by Sugandha and Aakash
+2. Volunteer Matching (Laya & team): Push training code to GitHub feature branch for review
+3. Test Cases Team (Subhashini, Arvind & team): Continue testing with new fallback mechanisms and error handling
+4. Emergency Contact API (Varshini & team):
+   -> Refine emergency contact data by state/province level (not just country)
+   -> Develop API that accepts user ID, help request ID, and physical location
+   -> Implement location hierarchy logic: zip code → city → state → country
+5. Organization Lookup API (Sunny, Navdeep, Ashutosh & team):
+   -> Use LLM without internet tools for POC phase (budget constraint)
+   -> Develop prompts using help category, user location, and request details
+   -> Create API endpoint for Lambda deployment
+6. API Integration (All teams): Coordinate with frontend team for API testing via Postman
+7. Development Deadline: All POC work must be completed by December 18th
+ 
+
+
+
+
+
+
+</details>
