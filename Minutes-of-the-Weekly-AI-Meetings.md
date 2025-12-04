@@ -953,7 +953,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 2. Volunteer Matching (Laya & team): Push training code to GitHub feature branch for review
 3. Test Cases Team (Subhashini, Arvind & team): Continue testing with new fallback mechanisms and error handling
 4. Emergency Contact API (Varshini & team):Refine emergency contact data by state/province level and develop API with user ID, help request ID, and physical location inputs
-Organization Lookup API (Sunny, Navdeep, Ashutosh & team): Use LLM without internet tools for POC phase and develop prompts using help category, user location, and request details
+5. Organization Lookup API (Sunny, Navdeep, Ashutosh & team): Use LLM without internet tools for POC phase and develop prompts using help category, user location, and request details
 6. API Integration (All teams): Coordinate with frontend team for API testing via Postman
 7. Development Deadline: All POC work must be completed by December 18th
  
