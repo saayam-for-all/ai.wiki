@@ -964,3 +964,69 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 12/10/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 10th DEC 2025 - 2pm PST
+
+## Attendees:
+
+* Kavana Manvi
+* Aakash FNU
+* Min Thiha Soe
+* Saurabh Nyati
+* Nainesh Rathod
+* Nandani Shukla
+* Sai Kiran 
+* Shivam Parashar
+* Sunny Raj
+* Shubh
+* Aashish Vinay
+* Shubham Raut
+* Shriganesh Lokapure
+* Aakash Shambhulal Bhanushali
+* Ashutosh Choudhari
+* Laya M
+* Pooja Bodke
+* Ramandeep Kaur
+* Rohan Alla
+* Pragya Mittal
+* Sneh Bhandari
+* Rifat Al Mahfuz
+* Pavan Reddy
+* Vaishnavi Mallagundla
+* Subhashini Thilakar
+* Veda Sahaja
+* Varshini
+
+
+## Topics Discussed:
+1. LLM research task completed, reviewed, PDF uploaded, and marked as closed.
+2. Volunteer Matching Algorithm coding finished; testing in progress; depends on data generation and DB inputs; team must follow PR-based updates.
+3. AWS hosting update: three endpoints ready for deployment; further endpoints depend on DB team; hosting targeted for this week.
+4. More Organizations task: architecture reviewed; small fixes pending; to be completed soon.
+5. Introductions by new joiners; GitHub IDs to be collected for assigning the New Joiner Task.
+6. General Q&A regarding task ownership, hosting, emergency contacts, and timelines.
+7. Reminder: no direct code pushes; all updates to be done through Pull Requests.
+
+
+
+
+## Action Items:
+1. Volunteer Matching Algorithm team to finish test cases by next Wednesday and raise PRs (no direct pushes).
+2. Srineethi to host the three available endpoints on AWS this week and sync with Akash for queries.
+3. All members to meet MVP 1.0 deadline (Dec 18) and be ready for demo (Dec 19).
+4. All contributors must submit weekly timesheets every Monday/Tuesday.
+5. More Organizations team to complete pending fixes and create PR once tested.
+
+
+
+
+
+
+</details>
