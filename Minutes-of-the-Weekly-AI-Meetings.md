@@ -1030,3 +1030,65 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 12/17/2025</summary>
+<br>
+
+***
+## Date and Time: Wednesday 17th DEC 2025 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Saurabh Nyati
+* Nainesh Rathod
+* Nandani Shukla
+* Sai Kiran 
+* Shivam Parashar
+* Sunny Raj
+* Monika Dhukia
+* Aashish Vinay
+* Siddhant Evre
+* Shriganesh Lokapure
+* Aakash Shambhulal Bhanushali
+* Ashutosh Choudhari
+* Uday Kiran Dasari
+* Ujjwal Baranwal
+* Ramandeep Kaur
+* Pragya Mittal
+* Rifat Al Mahfuz
+* Subhashini Thilakar
+
+
+## Topics Discussed:
+1. Release timeline update: MVP 1.2 postponed to January 26th (India Republic Day)
+2. New MVP 0.9 release for static pages with increased ad revenue generation
+3. GitHub access issues and project management escalation process
+4. Team restructuring for AWS deployment and testing phases
+5. Volunteer matching algorithm completion and PR submission
+
+
+
+
+## Action Items:
+1. GitHub Access Resolution (Nandani/Sharanya): Follow up on GitHub access requests with reminder escalation process (24/48/72 hour reminders)
+2. Volunteer Matching (Ashish & Laya): PR created and ready for review and merging into main branch
+3. Emergency Contact API (Pragya, Shubham, Varshini): Task completed and code submitted to database team for implementation
+4. AWS Deployment Team (Sriniti, Sai Kiran, Ramandeep, Monica, Shivam): Convert Flask APIs to Lambda-compatible code and deploy endpoints on AWS
+5. Testing Team (Anish, Raghava, Utkarsh, Saurabh): Create comprehensive test cases for AWS endpoints and validate frontend-backend integration
+6. Organization Lookup API (Sunny, Ashutosh, Chaitanya): Complete implementation and prepare for PR submission
+7. Data Lake Integration (Team to be assigned): Store chat context and responses in AWS data lake
+8. CICD Pipeline (All teams): Deploy validated code to Siam AWS account by January 26th deadline
+
+
+
+
+
+
+</details>
