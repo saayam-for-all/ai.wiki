@@ -1097,7 +1097,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 01/07/2025</summary>
+<summary>Meeting- 01/07/2026</summary>
 <br>
 
 ***
