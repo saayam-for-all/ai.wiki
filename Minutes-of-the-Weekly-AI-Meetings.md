@@ -1195,27 +1195,27 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Topics Discussed:
-1. New member onboarding and initial task completion verification.
-2. Progress updates on emergency contacts, volunteer matching, and AWS endpoint deployment tasks.
-3. AWS permissions and access issues for multiple team members.
-4. Upcoming MVP release deadline (January 26th) and deployment urgency.
-5. Reassigning team members to balance testing and business analysis collaboration tasks.
-6. Architectural review: moving prompts from hard-coded to external storage (S3/CSV).
-7. Setting up CI/CD for prompt updates to avoid manual redeployment.
+1. New Member Onboarding: Verification of initial task completion by new joiners.
+2. Task Progress Updates: Review of status for Emergency Contacts, Volunteer Matching, and AWS endpoint deployment.
+3. Access Issues: Ongoing AWS permissions and access problems for several team members.
+4. MVP Release Deadline: Urgency emphasized for deployment ahead of the January 26th release.
+5. Team Rebalancing: Reassigning members to better collaborate with Business Analysis (BA) on testing.
+6. Architectural Review: Discussion on moving prompts from hard-coded logic to external storage (S3/CSV).
+7. CI/CD Setup: Planning for a pipeline to manage prompt updates without manual redeployment.
+
 
 
 
 
 
 ## Action Items:
-1. AWS Permissions (Sriniti & Team): Share DSEC Ops access form with Sai Kiran, Ramandeep, and others. Follow up if permissions are not granted within 2-3 days.
-2. Code Migration to Git (Sriniti): Push deployed endpoint code to a feature branch for team review and collaboration.
-3. Emergency Contacts Team (Pragya): Request API Gateway access and connect with Data/Frontend teams for S3 data and triggers.
-4. BA Collaboration Team (Refer, Subhashini, Pooja, Akanksha, Rahul, Akash): Connect with BA team to document test cases and expected outputs for chatbot prompts within 1-2 weeks.
-5. Testing Team (Min, Kavana, Shivam): Review and write test cases for the Volunteer Matching algorithm on its feature branch.
-6. Architecture Clarification (Akash): Follow up on the decision regarding prompt storage (hard-coded vs. external CSV/S3) after discussion with stakeholders.
-7. General Access Issues (Nandini/Akash): Assist members (e.g., Kavana) with Git access and follow up on AWS organization access requests.
-
+1. AWS Permissions (Srini & Team): Share the DSEC Ops access form with Sai Kiran, Ramandeep, and others. Escalate if permissions are not granted within 2-3 days.
+2. Code Migration to Git (Srini): Push the currently deployed endpoint code to a feature branch for team review and collaboration.
+3. Emergency Contacts Team (Pragya): Request API Gateway access and coordinate with Data/Frontend teams for S3 data sourcing and trigger implementation.
+4. BA Collaboration Team (Rifat, Subhashini, Pooja, Akanksha, Rahul, Akash FNU): Connect with the BA team to fully document test cases and expected outputs for chatbot prompts within 1-2 weeks.
+5. Testing Team (Min, Kavana, Shivam): Review and write test cases for the Volunteer Matching algorithm on its dedicated feature branch.
+6. Architecture Clarification (Akash): Follow up with stakeholders for a final decision on prompt storage architecture (hard-coded vs. external CSV/S3).
+7. General Access Issues (Nandini/Akash): Assist members (e.g., Kavana) with unresolved Git access and follow up on pending AWS organization access requests.
 
 
 
