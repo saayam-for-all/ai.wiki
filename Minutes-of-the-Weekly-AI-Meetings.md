@@ -1201,11 +1201,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 4. Frontend Integration (#82): Progress is pending as backend endpoints are not yet hosted.
 5. Emergency Contacts Feature: Code (Lambda function) is complete. Awaiting final global test data from Pragya & Shubham before deployment to Siam's AWS.
 6. More Organizations Feature (Team: Sunny, Chaitanya): Discussed two implementation approaches (modified existing vs. LangChain). Need clarity on AWS deployment structure before proceeding. (Note: Ashutosh & Sri Ganesh have left the team).
-7. Test Cases for Volunteer Match Algorithm (#77):
-   -Shivam completed testing and reported a bug (being fixed by Laya).
-   -Kavya was onboarded to the task.
-   -Monica and Harshini are awaiting test case documents from the VA/Business Analyst team.
-   -Arvind received documents and will begin work.
+7. Volunteer Match Testing: Complete testing for algorithm #77. Fix the identified bug and push the updated code.
 
 
 
@@ -1217,9 +1213,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 2. Code Migration to Git (Srini): Push the currently deployed endpoint code to a feature branch for team review and collaboration.
 3. Emergency Contacts (Pragya, Shubham): Finalize global test dataset and prepare for deployment to Siam's AWS.
 4. More Organizations (Sunny, Chaitanya): Review provided AWS deployment recording to finalize implementation approach.
-5. Testing Teams:
-   -Volunteer Match (Shivam, Kavya, Laya, Ashish): Complete testing. Laya and Ashish to fix identified bug and push code.
-   -BA Collaboration (Harshini, Monica, Arvind, others): Escalate to Aakash if BA documents are not received within 24-48 hours. Document all test results in the ML group comments.
+5.BA Collaboration Testing: Escalate to Aakash if VA/BA test documents are not received within 24-48 hours. Document all results in the ML group comments.
 6. Task Management (Prasanna): Unassign members from closed tasks (#52, #21) and assign Jay Kumar to Frontend Integration (#82) upon return.
 7. General Access: Follow up on any outstanding AWS and Git access requests.
 
