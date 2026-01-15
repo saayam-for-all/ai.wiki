@@ -1195,13 +1195,17 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Topics Discussed:
-1. New Member Onboarding: Verification of initial task completion by new joiners.
-2. Task Progress Updates: Review of status for Emergency Contacts, Volunteer Matching, and AWS endpoint deployment.
-3. Access Issues: Ongoing AWS permissions and access problems for several team members.
-4. MVP Release Deadline: Urgency emphasized for deployment ahead of the January 26th release.
-5. Team Rebalancing: Reassigning members to better collaborate with Business Analysis (BA) on testing.
-6. Architectural Review: Discussion on moving prompts from hard-coded logic to external storage (S3/CSV).
-7. CI/CD Setup: Planning for a pipeline to manage prompt updates without manual redeployment.
+1. New Joinees Introduction: Pratiksha, Zavia, and Meher introduced themselves. Varshini was announced as a new executive member.
+2. Task Assignments: New joiners (Divya, Pratiksha) were assigned the New Joiner Task (#25).
+3. Issue 79 - Subject/Answer APIs (Team: Srini, Ramandeep, Sai Kiran, Ujjwal): Progress on converting Gin APIs to AWS Lambda functions. Awaiting Gemini & Claude API keys from Chuganda. A change request for the "predict category" endpoint was noted.
+4. Frontend Integration (#82): Progress is pending as backend endpoints are not yet hosted.
+5. Emergency Contacts Feature: Code (Lambda function) is complete. Awaiting final global test data from Pragya & Shubham before deployment to Siam's AWS.
+6. More Organizations Feature (Team: Sunny, Chaitanya): Discussed two implementation approaches (modified existing vs. LangChain). Need clarity on AWS deployment structure before proceeding. (Note: Ashutosh & Sri Ganesh have left the team).
+7. Test Cases for Volunteer Match Algorithm (#77):
+   -Shivam completed testing and reported a bug (being fixed by Laya).
+   -Kavya was onboarded to the task.
+   -Monica and Harshini are awaiting test case documents from the VA/Business Analyst team.
+   -Arvind received documents and will begin work.
 
 
 
@@ -1209,13 +1213,15 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Action Items:
-1. AWS Permissions (Srini & Team): Share the DSEC Ops access form with Sai Kiran, Ramandeep, and others. Escalate if permissions are not granted within 2-3 days.
+1. New Joinees (Divya, Pratiksha): Submit GitLab IDs via WhatsApp for task assignment.
 2. Code Migration to Git (Srini): Push the currently deployed endpoint code to a feature branch for team review and collaboration.
-3. Emergency Contacts Team (Pragya): Request API Gateway access and coordinate with Data/Frontend teams for S3 data sourcing and trigger implementation.
-4. BA Collaboration Team (Rifat, Subhashini, Pooja, Akanksha, Rahul, Akash FNU): Connect with the BA team to fully document test cases and expected outputs for chatbot prompts within 1-2 weeks.
-5. Testing Team (Min, Kavana, Shivam): Review and write test cases for the Volunteer Matching algorithm on its dedicated feature branch.
-6. Architecture Clarification (Akash): Follow up with stakeholders for a final decision on prompt storage architecture (hard-coded vs. external CSV/S3).
-7. General Access Issues (Nandini/Akash): Assist members (e.g., Kavana) with unresolved Git access and follow up on pending AWS organization access requests.
+3. Emergency Contacts (Pragya, Shubham): Finalize global test dataset and prepare for deployment to Siam's AWS.
+4. More Organizations (Sunny, Chaitanya): Review provided AWS deployment recording to finalize implementation approach.
+5. Testing Teams:
+   -Volunteer Match (Shivam, Kavya, Laya, Ashish): Complete testing. Laya and Ashish to fix identified bug and push code.
+   -BA Collaboration (Harshini, Monica, Arvind, others): Escalate to Aakash if BA documents are not received within 24-48 hours. Document all test results in the ML group comments.
+6. Task Management (Prasanna): Unassign members from closed tasks (#52, #21) and assign Jay Kumar to Frontend Integration (#82) upon return.
+7. General Access: Follow up on any outstanding AWS and Git access requests.
 
 
 
