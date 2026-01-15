@@ -1158,3 +1158,68 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 01/14/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 14th JAN 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Abheek Rawal
+* Nainesh Rathod
+* Nandani Shukla
+* Sai Kiran 
+* Kavana Manvi
+* Laya Myadam
+* Mohammed Padghawala
+* Monika Dhukia
+* Aashish Vinay
+* Siddhant Evre
+* Pratiksha Shende
+* Saundarya Bendsure
+* Shantanu Mukhopadhyay
+* Veda (Sahaja)
+* Ujjwal Baranwal
+* Ramandeep Kaur
+* Pragya Mittal
+* Rifat Al Mahfuz
+* Subhashini Thilakar
+
+
+## Topics Discussed:
+1. New member onboarding and initial task completion verification.
+2. Progress updates on emergency contacts, volunteer matching, and AWS endpoint deployment tasks.
+3. AWS permissions and access issues for multiple team members.
+4. Upcoming MVP release deadline (January 26th) and deployment urgency.
+5. Reassigning team members to balance testing and business analysis collaboration tasks.
+6. Architectural review: moving prompts from hard-coded to external storage (S3/CSV).
+7. Setting up CI/CD for prompt updates to avoid manual redeployment.
+
+
+
+
+
+## Action Items:
+1. AWS Permissions (Sriniti & Team): Share DSEC Ops access form with Sai Kiran, Ramandeep, and others. Follow up if permissions are not granted within 2-3 days.
+2. Code Migration to Git (Sriniti): Push deployed endpoint code to a feature branch for team review and collaboration.
+3. Emergency Contacts Team (Pragya): Request API Gateway access and connect with Data/Frontend teams for S3 data and triggers.
+4. BA Collaboration Team (Refer, Subhashini, Pooja, Akanksha, Rahul, Akash): Connect with BA team to document test cases and expected outputs for chatbot prompts within 1-2 weeks.
+5. Testing Team (Min, Kavana, Shivam): Review and write test cases for the Volunteer Matching algorithm on its feature branch.
+6. Architecture Clarification (Akash): Follow up on the decision regarding prompt storage (hard-coded vs. external CSV/S3) after discussion with stakeholders.
+7. General Access Issues (Nandini/Akash): Assist members (e.g., Kavana) with Git access and follow up on AWS organization access requests.
+
+
+
+
+
+
+
+</details>
