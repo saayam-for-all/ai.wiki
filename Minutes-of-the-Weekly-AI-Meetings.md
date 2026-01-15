@@ -1173,25 +1173,28 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Prashanna Prasai
 * Aakash FNU
 * Min Thiha Soe
-* Abheek Rawal
+* Pooja Bodke
 * Nainesh Rathod
-* Nandani Shukla
+* Rahul Mandava
 * Sai Kiran 
 * Kavana Manvi
 * Laya Myadam
-* Mohammed Padghawala
+* Meher Chittudi
 * Monika Dhukia
-* Aashish Vinay
-* Siddhant Evre
+* Divya Narahari
+* Arnav Kulkarni
 * Pratiksha Shende
-* Saundarya Bendsure
-* Shantanu Mukhopadhyay
+* Shivam Parashar
+* Shubham Raut
 * Veda (Sahaja)
 * Ujjwal Baranwal
 * Ramandeep Kaur
 * Pragya Mittal
 * Rifat Al Mahfuz
 * Subhashini Thilakar
+* Sreenithi
+* Sunny Raj
+* Varshini Prasanna
 
 
 ## Topics Discussed:
@@ -1214,8 +1217,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 3. Emergency Contacts (Pragya, Shubham): Finalize global test dataset and prepare for deployment to Siam's AWS.
 4. More Organizations (Sunny, Chaitanya): Review provided AWS deployment recording to finalize implementation approach.
 5.BA Collaboration Testing: Escalate to Aakash if VA/BA test documents are not received within 24-48 hours. Document all results in the ML group comments.
-6. Task Management (Prasanna): Unassign members from closed tasks (#52, #21) and assign Jay Kumar to Frontend Integration (#82) upon return.
-7. General Access: Follow up on any outstanding AWS and Git access requests.
+6. General Access: Follow up on any outstanding AWS and Git access requests.
 
 
 
