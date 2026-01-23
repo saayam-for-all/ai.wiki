@@ -1225,3 +1225,85 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 01/21/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 21st JAN 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Pooja Bodke
+* Nainesh Rathod
+* Rahul Mandava
+* Aakanksha Kondepi
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Arnav Kulkarni
+* Arnaud Viegas
+* Shivam Parashar
+* Shubham Raut
+* Veda (Sahaja)
+* Jaspreet Singh
+* Ramandeep Kaur
+* L Anu
+* Rifat Al Mahfuz
+* Subhashini Thilakar
+* Sreenithi
+* Sunny Raj
+* Varshini Prasanna
+* Manojna Angara
+* Naman Gupta
+* Nandani Shukla
+* Navdeep Singh
+* Saurabh Nyati
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Swayansiddha Sahoo
+* Thirumalreddy Pavan reddy
+* Vaishnavi Mallagundla
+* Yogavarshni Ramachandran
+* Pratiksha Rajendra Pawar
+
+
+
+## Topics Discussed:
+1. New team member onboarding and introductions.
+2. Progress updates on existing tasks: To-do task (AWS errors), Task 76 (Lambda bug), Task 77 (testing), and Data Plus feature deployment (subject & answer endpoints).
+3. Blockers and dependencies: CloudWatch access, front-end team coordination, and BA responses for test cases.
+4. Technical discussions: Gemini API rate limits, Lambda function architecture and CI/CD, and Git branching strategy.
+5. Task reassignments and new assignments: Clothing Support, volunteer matching algorithm testing, and new joiner tasks.
+
+
+
+
+
+
+## Action Items:
+1. Samin: Debug AWS code upon receiving CloudWatch access.
+2. Sunny: Fix location default bug in Task 76 Lambda function.
+3. Outstanding Members: Submit chatbot test case documentation by tomorrow.
+4. Siddant & Ujjal: Deploy and test the generate answers endpoint.
+5. Deployment Team: Coordinate with Sunny/Akash for CI/CD setup when moving endpoints to Sayam AWS.
+6. Navdeep: Contact BAs (Sudisha & Asha Shri) and complete the "Clothing Support" test case documentation.
+7. Naman: Test the volunteer matching algorithm code and document results.
+8. New Joiners (Jaspreet, Just been): Complete onboarding/new joiner tasks.
+9. Akash: Follow up with front-end team to confirm the endpoint calling workflow for the three Lambda functions.
+
+
+
+
+
+
+</details>
