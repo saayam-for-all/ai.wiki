@@ -1307,3 +1307,77 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 01/28/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 28th JAN 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Nainesh Rathod
+* Rahul Mandava
+* Pavithra Nagarle Guruswamy
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Arnav Kulkarni
+* saikiranbaghavathula
+* Shivam Parashar
+* Shubham Raut
+* Veda (Sahaja)
+* Jaspreet Singh
+* Ramandeep Kaur
+* Saquib Baig
+* shubh Patel
+* Subhashini Thilakar
+* Sreenithi
+* Sunny Raj
+* Ujjwal Baranwal
+* Manojna Angara
+* Navdeep Singh
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Vaishnavi Mallagundla
+* Yogavarshni Ramachandran
+
+
+
+## Topics Discussed:
+1. New team member onboarding and introductions.
+2. Completion status of Data Plus feature deployment with all five endpoints ready.
+3. Assignment of new tasks for code refactoring and LangChain integration.
+4. Progress updates on volunteer matching test case documentation.
+5. Team assignments for endpoint testing and code refactoring.
+6. Updates on front-end integration and other pending team tasks.
+
+
+
+
+
+
+## Action Items:
+1. New Members (Shivam & Saquib): Complete the new joiner onboarding task.
+2. Endpoint Testing Team (Jaspreet, Monica, Sparsha, Varshini, Ninesh): Test the five AWS endpoints and document results in the task comments.
+3. Code Refactoring Team: Refactor the code for the five endpoints and contact the original developers (Sreenithi, Ujwal, Ramandeep, Varshini, Sunny) for knowledge transfer.
+4. LangChain Integration (Sunny, Sreenithi, Ujwal): Add LangChain to the three conversational chatbot endpoints.
+5. Team Coordination: Share endpoint links and ensure AWS access is granted via the provided form.
+
+
+
+
+
+
+
+</details>
