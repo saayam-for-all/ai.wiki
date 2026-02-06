@@ -1381,3 +1381,83 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 02/06/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 6th FeB 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Nainesh Rathod
+* Rahul Mandava
+* Pavithra Nagarle Guruswamy
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Arnav Kulkarni
+* Himaja Ghanashyam Dudhal
+* Shivam Parashar
+* Kavana
+* Veda (Sahaja)
+* Jaspreet Singh
+* Ramandeep Kaur
+* Naman Gupta
+* Nandani Shukla
+* Subhashini Thilakar
+* Sreenithi
+* Sunny Raj
+* Ujjwal Baranwal
+* Manojna Angara
+* Pooja Dhanaji Bodke
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Vaishnavi Mallagundla
+* Yogavarshni Ramachandran
+* Rifat Al Mahfuz
+* Rohan Alla
+* Shivam Mishra
+* Varshini Prasanna
+
+
+
+## Topics Discussed:
+1. To-do task update: Emergency Contacts endpoint updated from GET to POST method for security.
+2. Volunteer matching algorithm comparison document completed and ready for review.
+3. Testing updates for volunteer matching and other endpoints; some documentation pending.
+4. Data Plus feature dependencies and handoff to the data engineering team for integration.
+5. Required changes to AWS Lambda functions to accept POST requests without a nested "body" tag.
+6. New requirement to add prompts for ~700 additional sub-fields to the Generate Answer endpoint.
+7. Task reassignment for prompt writing and code changes.
+8. Front-end integration status and upcoming changes.
+
+
+
+
+
+
+## Action Items:
+1. Endpoint Teams (Sriniti, Ujwal, Siddhant, etc.): Update all Lambda functions to accept POST requests with the new format (handling requests with and without a "body" tag).
+2. Prompt Writing Team (Assigned Members): Create prompt templates for the ~700 new additional fields/sub-categories.
+3. Testing Team (Assigned Members): Complete testing of all five AWS endpoints and post documentation in task comments.
+4. Rashmi/Varshini: Finalize and integrate the updated Emergency Contacts endpoint with the front end.
+5. Sunny/Chaitanya: Coordinate with the data engineering team for the "More Organizations" feature handoff.
+6. All Developers: Implement the Lambda function code change shared by Sunny to ensure compatibility with front-end requests.
+
+
+
+
+
+
+</details>
