@@ -1461,3 +1461,85 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 02/11/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 11th Feb 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Nainesh Rathod
+* Rahul Mandava
+* Pavithra Nagarle Guruswamy
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Arnav Kulkarni
+* Himaja Ghanashyam Dudhal
+* Shivam Parashar
+* Kavana
+* Veda (Sahaja)
+* Jaspreet Singh
+* Ramandeep Kaur
+* Naman Gupta
+* Nandani Shukla
+* Subhashini Thilakar
+* Sreenithi
+* Sunny Raj
+* Ujjwal Baranwal
+* Manojna Angara
+* Pooja Dhanaji Bodke
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Vaishnavi Mallagundla
+* Yogavarshni Ramachandran
+* Rifat Al Mahfuz
+* Rohan Alla
+* Shivam Mishra
+* Varshini Prasanna
+
+
+
+## Topics Discussed:
+1. New team member introductions and onboarding.
+2. Testing updates for AWS endpoints with documentation submissions from multiple team members.
+3. Front-end integration sync and escape character handling requirements.
+4. Code refactoring progress and timeline concerns for Rahul's task.
+5. Additional fields prompt writing task prioritization and deadlines.
+6. New search functionality task assignment for Laya, Ashish, and Varshini.
+7. Creation of new maintenance tasks for each endpoint with assigned owners.
+8. GitHub access issues and resolution process for new members.
+
+
+
+
+
+
+## Action Items:
+1. New Members (Alka, Fanidar, Gitanjali, Himaja): Complete new joiner onboarding task and submit documentation in comments.
+2. Testing Team (Assigned Members): Complete testing of AWS endpoints and submit 7-10 test cases per endpoint with input/output documentation.
+3. Rahul: Complete code refactoring for assigned endpoint and create PR with Varshini as reviewer by urgent deadline.
+4. Additional Fields Prompt Team (Rifat, Monica, Manojana, Geetanjali, etc.): Complete prompt writing task within 1-2 days for priority demo.
+5. Laya, Ashish, Varshini: Begin documentation for new search functionality task and propose tech stack for text matching algorithm.
+6. Nandini: Create four new maintenance tasks for More Organizations, Predict Category, Generate Answer, and Generate Subject endpoints with appropriate assignees.
+7. Endpoint Owners (Ujwal, Siddhant, Sunny, Sriniti, Ramandeep): Ensure Lambda functions handle escape characters correctly in both input and output.
+8. Shubham: Complete GitHub access form and accept invite to access the repository.
+
+
+
+
+
+
+</details>
