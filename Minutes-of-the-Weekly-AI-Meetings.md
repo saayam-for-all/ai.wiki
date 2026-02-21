@@ -1543,3 +1543,78 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
+***
+<details>
+<summary>Meeting- 02/18/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 18th Feb 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Bhumika Atluri
+* Harsha Vasinenku
+* Sugandha Agrawal
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Thirumalreddy Pavan reddy
+* Vipsa Kamani
+* Jaspreet Singh
+* Naman Gupta
+* Nandani Shukla
+* Subhashini Thilakar
+* Sunny Raj
+* Ujjwal Baranwal
+* Manojna Angara
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Rifat Al Mahfuz
+* Shivam Mishra
+
+
+
+## Topics Discussed:
+1. New team member introductions and onboarding.
+2. Task status updates across all active issues.
+3. Testing documentation review and pending submissions.
+4. Emergency contacts feature enhancement requirements.
+5. Prompt integration for additional fields into generate answer endpoint.
+6. Code refactoring progress and PR submissions.
+7. New search functionality task planning.
+
+
+
+
+
+
+
+## Action Items:
+1. Testing Documentation (Nainish, Himaja, others): Complete and submit endpoint test cases with 7-10 test cases each; address feedback on language handling.
+2. Additional Fields Prompts (Siddhant, Ujwal): Integrate all submitted prompts into generate answer endpoint and test for token limits.
+3. Emergency Contacts Team (Shubham, volunteers): Implement two subtasks - translate static data to 13 languages and implement click-to-call cloud functionality.
+4. More Organizations (Sunny, Chetanya): Schedule meeting with Pallavi (data team) to discuss endpoint integration.
+5. Predict Category (Rahul, Sriniti): Review and merge PR with updated category list; verify token limits.
+6. Search Functionality (Laya, Ashish, Harsha, Varshini): Continue documentation and clarify doubts with Akash or Rao.
+7. Code Refactoring (Navdeep): Create new branch, push refactored code, and create PR with Chaitanya as reviewer.
+8. Front-end Integration (Saurabh): Continue coordination with web app team on UI finalization.
+9. Review Session (Suganda, Akash): Schedule test case review session for interested team members (Raman, Monica, etc.) by Friday.
+
+
+
+
+
+
+
+
+</details>
