@@ -1634,25 +1634,24 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Aakash FNU
 * Min Thiha Soe
 * Chaitanya Kharche
-* Bhumika Atluri
-* Harsha Vasinenku
+* Geethanjali Prakash
+* L Anu
 * Sugandha Agrawal
 * Aashish Vinay
 * Laya Myadam
-* Meher Chittudi
+* Mohammad Sami
 * Monika Dhukia
 * Divya Narahari
-* Thirumalreddy Pavan reddy
+* Prajwal UN
 * Vipsa Kamani
 * Jaspreet Singh
-* Naman Gupta
-* Nandani Shukla
+* Ramandeep Kaur
+* Saurabh Nyati
 * Subhashini Thilakar
-* Sunny Raj
+* Shreyas Gosavi
 * Ujjwal Baranwal
 * Manojna Angara
 * Shreenithi Sivakumar 
-* Siddhant Evre
 * Rifat Al Mahfuz
 * Shivam Mishra
 
