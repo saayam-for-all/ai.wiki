@@ -1618,3 +1618,79 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 02/25/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 25th Feb 2026 - 2pm PST
+
+## Attendees:
+
+* Prashanna Prasai
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Bhumika Atluri
+* Harsha Vasinenku
+* Sugandha Agrawal
+* Aashish Vinay
+* Laya Myadam
+* Meher Chittudi
+* Monika Dhukia
+* Divya Narahari
+* Thirumalreddy Pavan reddy
+* Vipsa Kamani
+* Jaspreet Singh
+* Naman Gupta
+* Nandani Shukla
+* Subhashini Thilakar
+* Sunny Raj
+* Ujjwal Baranwal
+* Manojna Angara
+* Shreenithi Sivakumar 
+* Siddhant Evre
+* Rifat Al Mahfuz
+* Shivam Mishra
+
+
+
+## Topics Discussed:
+1. New team member introductions and onboarding.
+2. Search functionality task prioritization for MVP 1.0 delivery.
+3. Emergency contacts enhancement tasks progress.
+4. AWS endpoint testing documentation gaps and rework requirements.
+5. Front-end integration status and API exposure requirements.
+6. LangChain implementation task requiring volunteers.
+7. Predict category token limit concerns after category list update.
+8. Documentation needs for all five endpoints.
+9. Akash's recognition and promotion to confidence group.
+
+
+
+
+
+
+
+## Action Items:
+1. Search Functionality Team (Laya, Ashish, Anu, Harsha, Kavna): Complete implementation based on Varshini's approved documentation as priority task for MVP 1.0.
+2. Emergency Contacts Team (Divya, Shubham, Chaitanya, Navdeep): Implement two subtasks - translate static data and implement click-to-call functionality; ensure PR process is followed.
+3. Testing Documentation (Ramandeep, Ujwal): Create comprehensive documentation and video on how to test AWS endpoints using Postman and Lambda functions, including Cognito token authorization.
+4. AWS Endpoint Testing (Himaja, Divya, Shivam, others): Rework testing documentation to focus on AWS endpoints (not local); generate answer endpoint is priority.
+5. LangChain Team (Monica, Prajwal, Varshini, Satvika, Geetanjali, Siddhant, Ujwal): Implement LangChain for three conversational endpoints; leverage documentation and ChatGPT for implementation.
+6. Endpoint Documentation Team (Neha, Rifat, Shivam, Divya, others): Create proper README documentation for all five endpoints with description and test cases.
+7. Predict Category (Sriniti): Test updated category list for token consumption and report findings; coordinate with Ujwal and Siddhant on cross-endpoint impact.
+8. Front-end Integration (Subashini): Continue working with Rashmi on API exposure; escalate to endpoint owners if changes are required.
+9. All Members: Update first name and last name in Zoom and WhatsApp for proper identification.
+
+
+
+
+
+
+
+
+</details>
