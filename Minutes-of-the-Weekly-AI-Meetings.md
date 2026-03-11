@@ -1693,3 +1693,95 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 03/04/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 4th March 2026 - 2pm PST
+
+## Attendees:
+
+
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Geethanjali Prakash
+* L Anu
+* Sugandha Agrawal
+* Monika Dhukia
+* Divya Narahari
+* Prajwal UN 
+* Jaspreet Singh
+* Ramandeep Kaur
+* Saurabh Nyati
+* Subhashini Thilakar
+* Ujjwal Baranwal
+* Manojna Angara
+* Shreenithi Sivakumar 
+* Rifat Al Mahfuz
+* Shivam Mishra
+* Meher Chittudi 
+* Nandani Shukla 
+* Aakanksha
+* Alka rani
+* Arnav Kulkarni
+* Arya Haridas
+* bineeth reddy
+* girithej
+* Kavana 
+* Manas Tokale
+* Nainesh Rathod
+* Naman Gupta
+* Neha Arora
+* Pooja Bodke
+* Rahul Mandava
+* Rohan Alla
+* Sathvika Sagar Tavitireddy
+* Shivam Parashar
+* Shravya Baddam
+* Shubham K
+* Siddhant Evre
+* Sunny Raj
+
+
+
+## Topics Discussed:
+1. Introduction of new team members, including Arya Haridas (Project Manager).
+2. Update on MVP 1.0 tasks, including alternative solution implementation and generate answer endpoint updates.
+3. Front-end integration updates and coordination with front-end team.
+4. Discussion on LangChain implementation for conversational endpoints.
+5. Predict category endpoint token limit concerns and proposed approach.
+6. AWS endpoint testing documentation status and improvements.
+7. Subtasks completed for emergency contacts and other API enhancements.
+8. Environment variable handling in AWS Lambda and proposed migration to Parameter Store.
+9. Discussion on potential future agent workflows and professional development projects.
+10. General guidance on volunteering for tasks, and handling incomplete tasks or blockers.
+
+
+
+
+
+
+
+## Action Items:
+1. MVP 1.0 Search Functionality: Team to implement search endpoint using POST or GET method based on front-end preference; follow documentation provided by Varshini.
+2. Generate Answer Endpoint (ujjwal, Siddhant, Sunny): Complete LangChain integration; review pull requests; continue testing with AWS Lambda.
+3. Predict Category Endpoint (Monica, Sathvika): Handle token limits and subcategory processing; implement two-level prompt strategy and refine further as needed.
+4. Front-end Integration (Subhashini): Coordinate with front-end team on additional fields and arguments (user ID, request ID, subject, description, category).
+5. Emergency Contacts API (Divya, Shubham, Chaitanya, Navdeep): Ensure subtasks completed for click-to-call functionality and static data translation.
+6. AWS Endpoint Documentation (Ramandeep, Ujjwal, Nainesh): Finalize testing documentation for all endpoints, including generate answer and more organizations API.
+7. Environment Variables Migration (Team Volunteers): Move API keys from Lambda environment variables to AWS Parameter Store; ensure proper access is requested and code updated.
+
+
+
+
+
+
+
+
+
+</details>
