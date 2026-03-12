@@ -1768,14 +1768,95 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Action Items:
-1. MVP 1.0 Search Functionality: Team to implement search endpoint using POST or GET method based on front-end preference; follow documentation provided by Varshini.
-2. Generate Answer Endpoint (ujjwal, Siddhant, Sunny): Complete LangChain integration; review pull requests; continue testing with AWS Lambda.
-3. Predict Category Endpoint (Monica, Sathvika): Handle token limits and subcategory processing; implement two-level prompt strategy and refine further as needed.
-4. Front-end Integration (Subhashini): Coordinate with front-end team on additional fields and arguments (user ID, request ID, subject, description, category).
-5. Emergency Contacts API (Divya, Shubham, Chaitanya, Navdeep): Ensure subtasks completed for click-to-call functionality and static data translation.
-6. AWS Endpoint Documentation (Ramandeep, Ujjwal, Nainesh): Finalize testing documentation for all endpoints, including generate answer and more organizations API.
-7. Environment Variables Migration (Team Volunteers): Move API keys from Lambda environment variables to AWS Parameter Store; ensure proper access is requested and code updated.
+1. MVP 1.0 Search Functionality: Team to implement search endpoint using POST or GET method based on front-end preference; follow    documentation provided by Varshini.
+2. Generate Answer Endpoint (ujjwal, Siddhant, Sunny): Complete LangChain integration; review pull requests; continue testing with AWS    Lambda.
+3. Predict Category Endpoint (Monica, Sathvika): Handle token limits and subcategory processing; implement two-level prompt strategy and    refine further as needed.
+4. Front-end Integration (Subhashini): Coordinate with front-end team on additional fields and arguments (user ID, request ID, subject,       description, category).
+5. Emergency Contacts API (Divya, Shubham, Chaitanya, Navdeep): Ensure subtasks completed for click-to-call functionality and static data           translation.
+6. AWS Endpoint Documentation (Ramandeep, Ujjwal, Nainesh): Finalize testing documentation for all endpoints, including generate answer               and more organizations API.
+7. Environment Variables Migration (Team Volunteers): Move API keys from Lambda environment variables to AWS Parameter Store; ensure       proper access is requested and code updated.
 
+
+
+
+
+
+
+
+
+</details>
+
+
+
+
+***
+<details>
+<summary>Meeting- 03/11/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 11th March 2026 - 2pm PST
+
+## Attendees:
+
+
+* Aakash FNU
+* Min Thiha Soe
+* Chaitanya Kharche
+* Sugandha Agrawal
+* Monika Dhukia
+* Divya Narahari
+* Prajwal UN 
+* Jaspreet Singh
+* Ramandeep Kaur
+* Saurabh Nyati
+* Ujjwal Baranwal
+* Manojna Angara
+* Shreenithi Sivakumar 
+* Rifat Al Mahfuz
+* Shivam Mishra
+* Meher Chittudi 
+* Nandani Shukla 
+* Arnav Kulkarni
+* Arya Haridas
+* Kavana 
+* Manas Tokale
+* Nainesh Rathod
+* Naman Gupta
+* Neha Arora
+* Pooja Bodke
+* Prasanna Prasai
+* Rahul Mandava
+* Sathvika Sagar Tavitireddy
+* Shivam Parashar
+* Siddhant Evre
+* Sunny Raj
+* Varshini 
+
+
+
+
+## Topics Discussed:
+1. Volunteers were requested to join the Spatial Microservice team to work on additional Python-based microservices related to volunteer       tracking and search functionality.
+2. Team discussed removing existing prompts temporarily and restructuring the logic based on new backend data flow.
+3. Predict Category endpoint improvements were reviewed, including hierarchical classification to reduce token usage and improve accuracy.
+4. Code refactoring and support needed for Emergency Contacts endpoint, including translation support and call functionality.
+5. Team coordination updates were shared regarding collaboration with DBMS team and front-end teams for integration requirements.
+6. Discussion on endpoint testing and documentation, including updating test cases and preparing README documentation for all endpoints.
+
+
+
+
+
+
+
+
+## Action Items:
+1. Spatial Microservice Participation (Chaitanya, Manas, Divya):Volunteers to coordinate with Harsha and participate in the Spatial       Microservice project alongside the Generative AI team if workload permits.
+2. README task  (Sathvika, Arnav, Divya):Prepare README documentation for all endpoints.
+3. More Organizations Endpoint Updates (Chaitanya, Manojana):Implement requested updates from DB team and finalize changes.
+4. AWS Parameter Store Migration (Ramandeep):Move API keys from AWS Lambda environment variables to AWS Parameter Store. Update Lambda    functions to retrieve keys securely from Parameter Store once access is granted.
+5. Endpoint Testing:Retest endpoints once updated code is pushed, focusing on Generate Answer endpoint and validating new integrations.
 
 
 
