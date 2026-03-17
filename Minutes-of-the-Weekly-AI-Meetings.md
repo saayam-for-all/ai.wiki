@@ -1837,7 +1837,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Topics Discussed:
-1. Volunteers were requested to join the Spatial Microservice team to work on additional Python-based microservices related to volunteer       tracking and search functionality.
+1. Volunteers were requested to join the Spatial Microservice team to work on additional Python-based microservices related to volunteer tracking and search functionality.
 2. Team discussed removing existing prompts temporarily and restructuring the logic based on new backend data flow.
 3. Predict Category endpoint improvements were reviewed, including hierarchical classification to reduce token usage and improve accuracy.
 4. Code refactoring and support needed for Emergency Contacts endpoint, including translation support and call functionality.
@@ -1852,10 +1852,10 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 ## Action Items:
-1. Spatial Microservice Participation (Chaitanya, Manas, Divya):Volunteers to coordinate with Harsha and participate in the Spatial       Microservice project alongside the Generative AI team if workload permits.
+1. Spatial Microservice Participation (Chaitanya, Manas, Divya):Volunteers to coordinate with Harsha and participate in the Spatial Microservice project alongside the Generative AI team if workload permits.
 2. README task  (Sathvika, Arnav, Divya):Prepare README documentation for all endpoints.
 3. More Organizations Endpoint Updates (Chaitanya, Manojana):Implement requested updates from DB team and finalize changes.
-4. AWS Parameter Store Migration (Ramandeep):Move API keys from AWS Lambda environment variables to AWS Parameter Store. Update Lambda    functions to retrieve keys securely from Parameter Store once access is granted.
+4. AWS Parameter Store Migration (Ramandeep):Move API keys from AWS Lambda environment variables to AWS Parameter Store. Update Lambda functions to retrieve keys securely from Parameter Store once access is granted.
 5. Endpoint Testing:Retest endpoints once updated code is pushed, focusing on Generate Answer endpoint and validating new integrations.
 
 
@@ -1866,3 +1866,6 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 </details>
+
+
+
