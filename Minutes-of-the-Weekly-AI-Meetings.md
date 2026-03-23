@@ -1869,3 +1869,85 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 03/18/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 18th March 2026 - 2pm PST
+
+## Attendees:
+
+
+* Aakash FNU
+* Min Thiha Soe
+* Jeevan Borugadda
+* Sugandha Agrawal
+* Monika Dhukia
+* Divya Narahari
+* Prajwal UN 
+* Aashish Vinay
+* Ramandeep Kaur
+* Geethanjali Prakash
+* Ujjwal Baranwal
+* Manojna Angara
+* Shreenithi Sivakumar 
+* Rifat Al Mahfuz
+* Shivam Mishra
+* Yogavarshini
+* Nandani Shukla 
+* Arnav Kulkarni
+* Arya Haridas
+* Kavana 
+* Manas Tokale
+* Nainesh Rathod
+* Nitish Sanjay Pawale
+* Neha Arora
+* Pavithra Nagarle Guruswamy
+* Prasanna Prasai
+* Rahul Mandava
+* Sathvika Sagar Tavitireddy
+* Subhashini Thilakar
+* Surbhit Kumar
+* Tiyasa Saha
+* Varshini 
+* Laya Myadam
+* Jitendra 
+
+
+
+
+## Topics Discussed:
+1. New members were onboarded and guided on accessing Slack, WhatsApp, and GitHub repositories.
+2. Discussion on standardizing branch naming conventions and updating CI/CD pipelines to ensure consistency across all endpoints.
+3. Search functionality progress was reviewed, and the team decided to adopt fuzzy search in collaboration with the database team.
+4. Enhancements to the Generate Answer endpoint were discussed, including shifting to request ID/user ID-based data fetching and handling additional fields.
+5. Frontend integration updates were discussed, with only a few endpoints integrated and remaining ones still in progress.
+
+
+
+
+
+
+
+
+
+## Action Items:
+1. All developers to follow standardized naming conventions and coordinate CI/CD updates.
+2. Backend team to support frontend integration and resolve pending issues.
+3. Assigned team members to continue work on search functionality and collaborate with the database team.
+4. Developers to implement required changes for the Generate Answer endpoint
+
+
+
+
+
+
+
+
+
+</details>
+
+
+
