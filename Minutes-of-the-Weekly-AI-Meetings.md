@@ -1951,3 +1951,83 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 03/25/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 25th March 2026 - 2pm PST
+
+## Attendees:
+
+* Jeevan Borugadda  
+* Prashanna Prasai  
+* Aakash FNU  
+* Saurabh Nyati  
+* Aashish Vinay Vasala  
+* Abhiram  
+* Alka rani  
+* Anish Deshpande  
+* Arnaud Viegas  
+* Arya Haridas  
+* Chaitanya Kharche  
+* Himaja Dudhal  
+* Jaspreet Singh  
+* Kavana  
+* L Anu  
+* Laya Myadam  
+* Manas Tokale  
+* Manojna Angara  
+* Meher Chittudi  
+* Min Thiha Soe  
+* Nainesh Rathod  
+* Naman Gupta  
+* Nitish Sanjay Pawale  
+* Pavithra Nagarle Guruswamy  
+* Pooja Bodke  
+* Prajwal UN  
+* Rahul Mandava  
+* Ramandeep Kaur  
+* Rifat Al Mahfuz  
+* Rohan Alla  
+* Sathvika Sagar Tavitireddy  
+* Shivam Parashar  
+* Shreenithi Sivakumar  
+* Shubham K  
+* sourabh kodag  
+* Subhashini Thilakar  
+* Sugandha Agrawal  
+* Surbhit Kumar (RIT Alumni)  
+* Tiyasa Saha  
+* Ujjwal Baranwal  
+* Venkata Naveen Chava  
+* Yogavarshni Ramachandran  
+* Siddhanth Evre  
+
+
+## Topics Discussed:
+
+1. New joiners introduced their backgrounds and potential contribution areas, clarifying roles for Python AI work, front-end coordination and data-science support.  
+2. Team reviewed the chatbot architecture, noting the prompt-based LLM approach, human fallback and integration of organization data from partner APIs.  
+3. Generate Answer endpoint updates were detailed: it now accepts request ID, user ID and optional conversation history, with additional fields pending implementation.  
+4. Prompt enhancements have been added and a pull request is awaiting review by Ujwal and Akakash.  
+5. Category handling strategy was agreed: primary and sub-categories stay in one file while deeper levels are managed in a separate file to avoid duplicate IDs.  
+6. Search functionality progress was discussed; the database team will provision an environment for confidence and fuzzy search and the team will integrate it later.  
+7. Repository housekeeping was emphasized: delete duplicate branches, use concise feature branch names such as feature/generate-subject, and follow naming conventions for all endpoints.  
+8. Frontend integration status: a few endpoints are live, the remaining ones are waiting on backend data and testing.  
+9. Team members shared recent interview experiences and highlighted challenges for newcomers, especially visa and remote onboarding issues.  
+
+
+## Action Items:
+
+1. All developers will adopt the standardized branch naming scheme and clean up old branches before starting new feature work.  
+2. Backend team will complete AWS Parameter Store integration and share credentials with the developers who need them.  
+3. Ujwal and Akakash will review and merge the prompt pull request.  
+4. Assigned volunteers will continue work on the Generate Answer endpoint and write test cases for all six endpoints.  
+5. Database team will create the environment for confidence and fuzzy search and notify the backend team when ready.  
+6. Every contributor will update their weekly task status through the Google form.  
+7. Team will finalize the README updates for organization information and open a pull request for review.  
+8. New joiners who lack repository access should request it from HR or the project lead.  
+
+</details>
