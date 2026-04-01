@@ -2038,7 +2038,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 <br>
 
 ***
-## Date and Time: Wednesday 1st April 2026 - 4pm PST
+## Date and Time: Wednesday 1st April 2026 - 2pm PST
 ## Attendees:
 * Aakash FNU
 * Alka Rani
