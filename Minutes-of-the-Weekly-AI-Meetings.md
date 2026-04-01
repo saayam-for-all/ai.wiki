@@ -2031,3 +2031,83 @@ The meetings are scheduled at 2pm PST every Wednesday.
 8. New joiners who lack repository access should request it from HR or the project lead.  
 
 </details>
+
+<details>
+<summary>Meeting- 04/01/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 1st April 2026 - 4pm PST
+## Attendees:
+* Aakash FNU
+* Alka Rani
+* Amit Mittal
+* Arnaud Viegas
+* Arya Haridas
+* Himaja Dudhal
+* Jaspreet Singh
+* Jeevan Deep
+* Jitendra
+* L Anu
+* Manas Tokale
+* Manojna Angara
+* Meher Chittudi
+* Min Thiha Soe
+* Nainesh Rathod
+* Nitish Sanjay Pawale
+* Pooja Bodke
+* Prashanna Prasai
+* Rahul Mandava
+* Ramandeep Kaur
+* Rifat Al Mahfuz
+* Sathvika Sagar Tavitireddy
+* Shiva Bhargav Bhuvanam
+* Shivam Parashar
+* Shreenithi Sivakumar
+* Siddhant Evre
+* Sourabh Kodag
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Surbhit Kumar (RIT Alumni)
+* Tiyasa Saha
+* Ujjwal Baranwal
+* varshini prasanna
+* Yash Prajapati
+* Yashasvi Musku
+
+## Topics Discussed:
+1. Four new members (Yash, Amit, Yashasvi, Sourabh) introduced themselves; all have full-stack development backgrounds and were directed toward front-end and Gen AI team contributions.
+2. Attendance and participation rules were reiterated — members must actively respond when their name is called during task reviews or be marked absent.
+3. Repository housekeeping was discussed: a Slack group will be created to coordinate cleanup of inactive Gen AI branches, with Naman leading the effort.
+4. Front-end integration status reviewed: Aakash connected with Rashmi, tweaked endpoint code, and obtained AWS parameter access for the Gen AI user account. Subhashini is coordinating with Bhargava on a JSON format issue pending Ujwal's fix.
+5. Search functionality progress: DB team is working on fuzzy search (partially done); Kavana from the Gen AI team is collaborating with Arup. Laya completed a confidential search component pending DB integration and testing.
+6. AWS endpoint testing reviewed across all assigned testers (Jaspreet, Rifat, Monika, Himaja, Nainesh); all testers must use updated endpoint parameters recently tweaked by Aakash.
+7. README documentation updates discussed: Satvika pushed organization branch changes; Pooja assigned to generate answer README (replacing Vipsa) and will connect with Ujwal and Siddhant for an overview.
+8. Generate answer endpoint: team is working on prompt optimization for additional category fields; testing blocked until the development environment has test data with additional fields. Tiyasa set up a local mock structure for basic prompt testing.
+9. AWS Parameter Store migration: Ramandeep changed to a cleaner approach after local testing; a 20-minute review call with Varshini/Aakash is planned before pushing code, with Lambda testing as the next step.
+10. Generate subject endpoint: Ramandeep to rename branch and update YAML file (hard-coded branch name) after completing AWS parameter work. Monika to begin work on the task this week.
+11. Predict category endpoint: Rahul updated code to return only top 3 child categories (not parent categories); new PR to be created with updated CI/CD YAML file.
+12. More organization task: Chaitanya created a new PR for Sanjay's review; emergency contacts endpoint passed to front-end and kept open for maintenance with Chaitanya and Varshini assigned.
+13. Real-time visual volunteer tracking: Anuya unable to reach Harsha for requirements clarification; directed to attend the geospatial team's Tuesday 4 PM PT meetings. Shiva assigned to this task and to coordinate with Harsha.
+14. Task assignments and GitHub access resolved for multiple members including Nitish, Yash, Amit, Min, Jitendra, Shiva, and Sourabh; several need to verify or resubmit GitHub access forms.
+
+## Action Items:
+1. Naman — Create a Slack group for coordinating cleanup of inactive Gen AI branches and loop in Aakash for branch details.
+2. Aakash — Comment updated endpoint parameters on the testing issue board so all testers are aligned.
+3. Subhashini — Update the integration issue board with current status (JSON format issue awaiting Bhargava's response).
+4. All testers (Jaspreet, Rifat, Monika, Himaja, Nainesh, Nitish, Min) — Verify use of updated endpoint parameters; test endpoints at minimum every two days and report errors to the relevant stakeholders.
+5. Pooja — Connect with Ujwal and Siddhant for a generate answer README overview and begin documentation.
+6. Ramandeep — Schedule a 20-minute call with Varshini/Aakash to review AWS parameter migration approach; update issue board with progress.
+7. Rahul and Shreenithi — Create a new branch named predict-category, raise a PR returning only child categories, and update the CI/CD YAML file accordingly.
+8. Anuya / Rohan — Reach out to Harsha about geospatial team Tuesday meetings; update the issue board with progress on real-time volunteer tracking.
+9. Shiva — Reach out to Harsha for task assignment on real-time volunteer tracking; verify GitHub access and send Git ID to Prashanna.
+10. Yashasvi — Connect with Varshini offline for a briefing on the emergency contacts README task.
+11. Jitendra — Ping Git ID to Prashanna after the call; connect with Ujwal and Siddhant for the generate answer endpoint; fill access form again if GitHub access is not yet granted.
+12. Yash and Amit — Complete the new joiners task and use the one-week onboarding period to study the repository and workflow.
+13. Nitish — Check email for GitHub access notification; review README documentation and endpoint code to get up to speed; reach out to Aakash or Prashanna if access is not received.
+14. Sourabh — Complete the new joiners task; confirm GitHub access with Prashanna.
+15. Manas — Update GitHub display name to a professional format (remove "official" prefix).
+16. All members — Update weekly task status on the issue board before each team meeting.
+17. Prashanna — Add Gitanjali back to emergency contacts alongside Yashasvi; unassign old new joiners from the new joiners task and reassign Yash and Amit.
+
+</details>
