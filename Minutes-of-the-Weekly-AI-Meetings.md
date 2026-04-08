@@ -2112,3 +2112,89 @@ The meetings are scheduled at 2pm PST every Wednesday.
 17. Prashanna — Add Gitanjali back to emergency contacts alongside Yashasvi; unassign old new joiners from the new joiners task and reassign Yash and Amit.
 
 </details>
+
+<details>
+<summary>Meeting- 04/08/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 8th April 2026 - 4pm PST
+## Attendees:
+* Aakash FNU
+* Aashish Vinay Vasala
+* Alka Rani
+* Amit Mittal
+* Aravind G
+* Arnaud Viegas
+* Arya Haridas
+* Divya Narahari
+* Geethanjali Prakash
+* Himaja Dudhal
+* Jaspreet Singh
+* Jeevan Deep
+* Kavana
+* Kumbham Sathvika
+* Laya Myadam
+* Lnu Anu
+* Manas Tokale
+* Manojna Angara
+* Meher Chittudi
+* Monika Dhukia
+* Nainesh Rathod
+* Naman Gupta
+* Pooja Bodke
+* Prajwal UN
+* Ramandeep Kaur
+* Rifat Al Mahfuz
+* Sarvesh Kharche
+* Sathvika Sagar Tavitireddy
+* Saurabh Nyati
+* Shiva Bhargav Bhuvanam
+* Shreenithi Sivakumar
+* Shubham K
+* Sourabh Kodag
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Uday Kiran Dasari
+* Ujjwal Baranwal
+* Varshini Prasanna
+* Yash Prajapati
+* Yashasvi
+
+## Topics Discussed:
+1. Token optimization for category prediction was discussed — current LLM-based tree traversal approach is working for MVP 1.0 but may become costly at scale; two alternative approaches proposed as parallel workstreams.
+2. Shreenithi proposed training a lightweight classifier model (XGBoost/LightGBM) on existing category data as a cost-efficient alternative to LLM-based prediction; acknowledged data availability as the primary challenge.
+3. Sugandha proposed a simple tree-based search without LLM as an additional backup approach; both alternatives to run in parallel without touching the current working system.
+4. New joiner Sarvesh Kharche (MS Data Science, Rutgers) introduced himself — experience with multi-agent LangChain and LangGraph; to be assigned tasks by Aakash.
+5. Aakash gave a team overview for new joiners covering current GenAI endpoints: generate answer, predict category, generate subject, more organization, emergency contacts, and search functionality; future roadmap includes RAG/MCP-based architecture post-funding.
+6. Geospatial team task tracking reviewed — duplicate task identified (one created by PM, one by AI team); Anu confirmed both refer to the same task.
+7. Design data lakes task marked for deletion — not required for MVP 1.0; deferred to future roadmap.
+8. Branch cleanup task reviewed — Aakash, Satvika, Manas, and Kumbham Sathvika have completed their portions; Satvika waiting on Ujwal's PR merge and Chaitanya's confirmation before final deletion.
+9. Frontend integration status reviewed — generate answer integrated and tested on mock data; generate subject and predict category integrated; more organization endpoint has pending tweaks not yet reflected.
+10. Generate answer additional fields update — front-end clarity on additional fields data structure still pending; Tiyasa working on prompts and Ujwal on additional fields.
+11. Search functionality (confidence search + fuzzy search) — coding complete from AI team side; pending DB team connection and testing; not blocked, development done.
+12. Endpoint testing task reviewed — testers reminded to check with stakeholders for updated parameters as development is ongoing; Shubham completed testing and unassigned.
+13. README documentation reviewed — Pooja completed generate answer README and submitted to Ujwal for review; Shubham completed README but missing curl commands and unit test cases; all README contributors instructed to include curl commands and unit test cases.
+14. Two generate answer READMEs exist (Pooja and Shubham) — Ujwal to review both and decide which to merge into main.
+15. Gitanjali's README document needs changes — Varshini to connect with her post-call.
+16. Yashasvi assigned to emergency contacts README — first week, to connect with Varshini or Gitanjali for context.
+17. Divya clarified she worked on generate subject README only, not predict category — to be reassigned accordingly.
+
+## Action Items:
+1. Shreenithi — Form a sub-group and begin POC for lightweight classifier model (XGBoost/LightGBM) as LLM alternative for category prediction.
+2. Aakash — Set up simple tree-based search as a parallel backup approach to current LLM-based category prediction.
+3. Aakash — Assign tasks to new joiner Sarvesh Kharche.
+4. Anu — Confirm with Harsha that duplicate geospatial tasks are consolidated; update issue board.
+5. Jeevan — Delete design data lakes task from the board.
+6. Satvika and Manas — Follow up with Chaitanya and Ujwal to finalize branch deletions; add comments on removed branches and remaining active branches to the issue.
+7. Saurabh — Complete pending tweaks for more organization endpoint and update status on issue board.
+8. Kavana and Laya — Connect with DB team to complete integration and testing for confidence search and fuzzy search; target completion by April 15th.
+9. All testers (Monika, Himaja, Jaspreet, Nainesh, Rifat) — Check with stakeholders for latest endpoint parameters before testing; update test cases accordingly.
+10. Pooja and Shubham — Add curl commands and unit test cases to README documents before final merge.
+11. Ujwal — Review both generate answer READMEs (Pooja and Shubham) and decide which to merge into main branch.
+12. Varshini — Connect with Gitanjali post-call regarding README changes needed.
+13. Yashasvi — Connect with Varshini or Gitanjali for emergency contacts README briefing.
+14. Divya — Confirm reassignment away from predict category README; continue with generate subject and generate answer only.
+15. All members — Update issue board with task status, priority, size, and end date estimates before next meeting.
+
+</details>
