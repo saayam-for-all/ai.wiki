@@ -2199,3 +2199,74 @@ The meetings are scheduled at 2pm PST every Wednesday.
 15. All members — Update issue board with task status, priority, size, and end date estimates before next meeting.
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 04/22/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 22nd April 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Aashish Vinay Vasala
+* Arnaud Viegas
+* Arya Haridas
+* Divya Narahari
+* Himaja Dudhal
+* Jaspreet Singh
+* Jeevan Deep
+* Laya Myadam
+* Manas Tokale
+* Meher Chittudi
+* Monika Dhukia
+* Nainesh Rathod
+* Navdeep Singh
+* Nitish Sanjay Pawale
+* Prajwal UN
+* Prashanna Prasai
+* Rahul Mandava
+* Ramandeep Kaur
+* Rifat Al Mahfuz
+* Sarvesh Kharche
+* Shiva Bhargav Bhuvanam
+* Siddhant Evre
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Surbhit Kumar (RIT Alumni)
+* Tiyasa Saha
+* Uday Kiran Dasari
+* Ujjwal Baranwal
+* Vipsa Kamani
+* Yash Prajapati
+* Yogavarshni Ramachandran
+
+## Topics Discussed:
+1. No new joiners this week.
+2. Aakash gave a quick overview of the GenAI team and the work done so far for context.
+3. Task AI #90 (Search functionality) — Laya Myadam connected with the DB team to resolve blockers; task is currently under testing.
+4. Task AI #92 (Generate Answer endpoint) — Ujjwal provided an update on progress and got key questions answered by Aakash; category ID needs to be added as a placeholder post-prompt; additional fields from request prompts and new prompts for 3rd level subcategories need to be ingested.
+5. Task AI #102 — Divya Narahari provided an update and will be creating a PR as the next step.
+6. Task AI #103 (AWS Parameter Store) — Ramandeep Kaur confirmed deployment is done; permission errors were encountered and resolved; task execution is now working as intended; next step is training other stakeholders on endpoints and updating the AWS CLI documentation in the repo wiki.
+7. Task AI #111 — All updates received off the call.
+8. Task AI #82 (Frontend Integration) — Subhashini is working with Ujjwal on frontend integration; collaboration between the frontend and GenAI teams is required; Ujjwal to provide a POC.
+9. Task AI #80 (Endpoint testing across categories) — Aakash split the team into multiple sub-groups to cover 6 categories; Abhijeet and Min were unassigned; task was duplicated to assign more volunteers; all assigned volunteers are expected to work on their respective categories.
+10. Task AI #93 — Closed.
+11. Task AI #94 (Predict Category endpoint) — Shreenithi unassigned as she left the org; Rahul Mandava is working on the search function and testing a prototype; Aakash spoke with the frontend team and is awaiting their response; Prajwal discussed token usage and suggested optimization approaches; Rahul and Prajwal to conduct combined testing; task closed and will be monitored.
+12. Task AI #75 — Both assignees were not present in the meeting; no update available.
+13. Task AI #91 — All participants for this task were absent from the meeting; no update available.
+
+## Action Items:
+1. Laya Myadam — Continue testing for Task AI #90 and update the issue board with results.
+2. Ujjwal — Add category ID as a placeholder post-prompt and ingest new prompts for 3rd level subcategory additional fields for Task AI #92; provide POC for frontend integration (Task AI #82).
+3. Divya Narahari — Create and raise a PR for Task AI #102.
+4. Ramandeep Kaur — Train other stakeholders on relevant endpoints; update AWS CLI documentation in the repo wiki.
+5. Subhashini — Continue frontend integration collaboration with Ujjwal and the frontend team for Task AI #82.
+6. All volunteers assigned to Task AI #80 — Work on assigned categories; check in with Aakash for category assignments.
+7. Rahul Mandava — Continue testing prototype for predict category search function; conduct combined testing with Prajwal.
+8. Prajwal — Collaborate with Rahul on combined testing and implement token usage optimization suggestions for Task AI #94.
+9. Aakash — Follow up with frontend team for response on Task AI #94; reassign Task AI #75 and #91 assignees or follow up with them directly.
+10. All members — Update issue board with task status, progress notes, and any blockers before the next meeting.
+
+</details>
