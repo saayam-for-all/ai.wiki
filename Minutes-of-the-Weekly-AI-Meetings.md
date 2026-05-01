@@ -2270,3 +2270,73 @@ The meetings are scheduled at 2pm PST every Wednesday.
 10. All members — Update issue board with task status, progress notes, and any blockers before the next meeting.
 
 </details>
+
+
+***
+<details>
+<summary>Meeting- 04/29/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 29th April 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Aashish Vinay Vasala
+* Arnaud Viegas
+* Arya Haridas
+* Divya Narahari
+* Himaja Dudhal
+* Jaspreet Singh
+* Jeevan Deep
+* Laya Myadam
+* Manas Tokale
+* Meher Chittudi
+* Monika Dhukia
+* Nainesh Rathod
+* Navdeep Singh
+* Nitish Sanjay Pawale
+* Prajwal UN
+* Rahul Mandava
+* Rifat Al Mahfuz
+* Sarvesh Kharche
+* Shiva Bhargav Bhuvanam
+* Siddhant Evre
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Surbhit Kumar (RIT Alumni)
+* Tiyasa Saha
+* Uday Kiran Dasari
+* Ujjwal Baranwal
+* Vipsa Kamani
+* Yash Prajapati
+* Yogavarshni Ramachandran
+
+## Topics Discussed:
+1.Category Standardization: Aakash clarified that the current categories cannot be changed because they were developed by the business analyst and product management teams and are standardized across all use cases.
+
+2.Search Logic and Keywords: Rahul explained a logic where keywords are used to check the "elderly" category first before branching into other general categories.
+
+3.Database Team Responsibilities: Aakash noted that tasks related to login authentication, authorization, and fuzzy search are currently with the Database (DB) team.
+
+4.Testing and Endpoint Status: Aakash confirmed that the team is in a testing phase and that current endpoints are considered stable for now.
+
+5.Task Cleanup: Aakash provided instructions to remove Sani Raj from specific updates and advised that certain recurring "loop tasks" could be closed.
+
+6.Frontend Integration: The frontend team has already integrated current test results, though Aakash noted that issues may be reopened if further feedback is received from them.
+
+7.Documentation Completion: Yasha Sri confirmed that she has finished her assigned task for the README and that the task is now closed.
+
+8.Technical Blocker: A versioning mismatch was identified where a package requires Python 3.11, but the current AWS environment is on 3.13.
+
+## Action Items:
+1.Rahul Mandava: Discuss methods to reduce the "false positive store" results with the appropriate stakeholders.
+
+2.Aakash: Assign Yasha Sri to the task of testing AWS endpoints.
+
+3.DB Team: Continue work on the fuzzy search and authentication/authorization implementations.
+
+4.All Members: Monitor for feedback from the frontend team to determine if closed tasks require reopening.
+
+</details>
+
+
