@@ -2340,3 +2340,253 @@ The meetings are scheduled at 2pm PST every Wednesday.
 </details>
 
 
+***
+<details>
+<summary>Meeting- 05/o6/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 6th May 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Bhavishya Vudatha
+* Himaja Dudhal
+* Jaspreet Singh
+* Jeevan Deep
+* Sathvika
+* Lnu Anu
+* Manas Tokale
+* Meher Chittudi
+* Monika Dhukia
+* Nandani Shukla 
+* Nitish Sanjay Pawale
+* Osborne Lopes
+* Pooja Bodke
+* Rahul Mandava
+* Ramandeep Kaur
+* Rifat Al Mahfuz
+* Sanjana Reddy Mutyala
+* Siddhant Evre
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Tiyasa Saha
+* Ujjwal Baranwal
+* Yash Prajapati
+* Yashasvi Musku
+
+## Topics Discussed:
+1.Team Overview and MVP Status: Akash provided an overview of the Generative AI team's work, including the chatbot, subject summarizer, category prediction model, search functionality, nearby organization recommendations, and emergency contact services. The team discussed current MVP progress and pending deliverables.
+
+2.Feature Branch Consolidation Planning: Akash discussed the need to merge multiple feature branches into a development/testing branch before promoting changes to the main branch. Team members with Git, CI/CD, and DevOps experience volunteered to assist with conflict resolution and repository organization.
+
+3.Frontend Integration Updates: The frontend team has implemented several requested features, including loading indicators and disclaimer messaging. Remaining UI enhancements, such as warning symbols and additional refinements, are still under review.
+
+4.Search Functionality Deployment: The search functionality endpoint has been deployed to AWS Lambda and is currently being tested by the frontend team. Further integration work is dependent on frontend validation and feedback.
+
+5.Documentation and Pull Request Reviews: Ujwal reported progress on README documentation, endpoint documentation, and prompt improvements. Several pull requests have been submitted and reviewed, but repository permission issues are preventing merges.
+
+6.Category Prediction Improvements: Rahul provided updates on category prediction enhancements and ongoing efforts to reduce incorrect classifications. Additional testing and validation are underway.
+
+7.Endpoint Testing Progress: Team members discussed ongoing API endpoint testing efforts. Documentation and testing guides have been created to support Lambda and Postman-based validation. Additional testing will continue as more endpoints become available.
+
+
+
+## Action Items:
+1.Akash, Osborne, and Yashasvi: Lead the feature branch consolidation effort and coordinate merging of feature branches into the development/testing branch.
+
+2.Subhashini: Follow up with the frontend team regarding remaining disclaimer and warning symbol enhancements.
+
+3.Ramandeep: Conduct follow-up discussions with Rahul, Ujwal, and Chaitanya regarding parameter store updates and deployment-related changes.
+
+4.Shivam and Additional Volunteers: Join the search functionality task and coordinate implementation efforts with Kavana. 
+
+</details>
+
+
+***
+<details>
+<summary>Meeting- 05/13/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 13th May 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Arya haridas
+* Himaja Dudhal
+* Jaspreet Singh
+* Kavana
+* Kuwarpreet Singh
+* Megha N
+* Meher Chittudi
+* MONIKA DHUKIA
+* Naman Gupta
+* Nandani Shukla
+* Ramandeep Kaur
+* Rifat Al Mahfuz
+* Saurabh Nyati
+* Shallum
+* Siddhant Evre
+* Sourabh Kodag
+* Srushti Shah
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Ujjwal Baraniał
+* Yash Prajapati
+
+## Topics Discussed:
+1.New Joiner Onboarding: New volunteers were instructed to complete the New Journey onboarding task, set up the project locally, review the codebase, and familiarize themselves with the existing Generative AI workflows.
+
+2.Frontend Integration Status: Subhashini reported that the frontend team has completed implementation of warning indicators and loading/buffering indicators. The team discussed remaining frontend integration dependencies and confirmed that key UI enhancements have been completed.
+
+3.Search Functionality Progress: Kavana provided an update on the search functionality endpoint. The feature has been deployed, but API integration issues remain. The team discussed coordination with frontend stakeholders and assigned additional support resources to accelerate completion.
+
+4.Endpoint Testing Progress: Team members reported ongoing testing of category prediction and answer generation endpoints. Several contributors completed their assigned testing, while others are finalizing remaining test cases and documenting results.
+
+5.Generate Answer Endpoint Status: Ujjwal reported that parameter store integration and associated updates are complete. Remaining work includes adding context limitations and finalizing implementation details before closing the task.
+
+6.Category Prediction Enhancements: Akash provided updates on ongoing efforts to improve category prediction using machine learning approaches, including exploration of regression-based models.
+
+
+## Action Items:
+1.Ramandeep: Continue monitoring endpoint implementation activities and coordinate follow-ups with assigned stakeholders.
+
+2.Testing Team (Monika, Arvind, Jaspreet, and others): Complete remaining endpoint testing activities and upload final test results.
+
+3.Frontend Team: Continue validating integrated endpoints and provide feedback on API functionality and user interface behavior.
+
+4.Ujjwal and Team: Research approaches for storing conversation history and discuss recommendations during upcoming scrum meetings.
+
+5.All Team Members: Use Slack and team communication channels to coordinate tasks, seek assistance, and provide project updates.
+
+</details>
+
+
+
+***
+<details>
+<summary>Meeting- 05/20/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 20th May 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* arya haridas
+* Bhavishya Vudatha
+* Himaja Dudhal
+* Jaspreet Singh
+* Kavana Manvi
+* Kuwarpreet Singh
+* Lnu Anu
+* Manas Tokale
+* Meher Chittudi
+* Nandani Shukla
+* Nitish Sanjay Pawale
+* Pooja Bodke
+* Rahul Mandava
+* Rifat Al Mahfuz
+* Saurabh Nyati
+* Siddhant Evre
+* Srushti
+* Subhashini Thilakar
+* Tiyasa Saha
+* Ujjwal Baranwal
+
+## Topics Discussed:
+1.Category Standardization: Aakash clarified that the current categories cannot be changed because they were developed by the business analyst and product management teams and are standardized across all use cases.
+
+2.Search Logic and Keywords: Rahul explained a logic where keywords are used to check the "elderly" category first before branching into other general categories.
+
+3.Database Team Responsibilities: Aakash noted that tasks related to login authentication, authorization, and fuzzy search are currently with the Database (DB) team.
+
+4.Testing and Endpoint Status: Aakash confirmed that the team is in a testing phase and that current endpoints are considered stable for now.
+
+5.Task Cleanup: Aakash provided instructions to remove Sani Raj from specific updates and advised that certain recurring "loop tasks" could be closed.
+
+6.Frontend Integration: The frontend team has already integrated current test results, though Aakash noted that issues may be reopened if further feedback is received from them.
+
+7.Documentation Completion: Yasha Sri confirmed that she has finished her assigned task for the README and that the task is now closed.
+
+8.Technical Blocker: A versioning mismatch was identified where a package requires Python 3.11, but the current AWS environment is on 3.13.
+
+## Action Items:
+1.Rahul Mandava: Discuss methods to reduce the "false positive store" results with the appropriate stakeholders.
+
+2.Aakash: Assign Yasha Sri to the task of testing AWS endpoints.
+
+3.DB Team: Continue work on the fuzzy search and authentication/authorization implementations.
+
+4.All Members: Monitor for feedback from the frontend team to determine if closed tasks require reopening.
+
+</details>
+
+
+
+
+***
+<details>
+<summary>Meeting- 05/27/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 27th May 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Bhavishya Vudatha
+* Jaspreet Singh
+* Kuwarpreet Singh
+* Meher Chittudi
+* Monika Dhukia
+* Nandani Shukla 
+* Neha Shashikumar
+* Rahul Mandava
+* Ramandeep Kaur
+* Rekha Dahiya Malik
+* Sathvika Kumbham
+* Shivam Parashar
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Yash Prajapati
+* Yashasvi Musku
+
+## Topics Discussed:
+1.Search Functionality Progress: Team members discussed ongoing work on search functionality. Bhavisha provided an update and indicated plans to coordinate with Kavana to continue development. Akash emphasized the importance of completing this MVP-related task.
+
+2.AWS Parameter Store Migration: Rahul confirmed that migration work is nearly complete and discussed removing local environment testing. The team agreed to push the code directly and validate functionality through Lambda testing.
+
+3.Endpoint and Task Status Review: Several tasks were reviewed, including testing, endpoint implementation, and documentation-related activities. Some completed tasks were closed, while others remain under active development.
+
+4.Feature Branch Consolidation: Akaash proposed a new task to merge multiple feature branches into the main development branch while minimizing merge conflicts. Team members with CI/CD experience volunteered to assist.
+
+5.Endpoint Retesting Requirement: Due to recent category description updates, previously completed endpoint testing may need to be rerun to validate the impact of the changes.
+
+6.Hybrid Search and Classification Approach: Rahul shared progress on implementing a hybrid model that combines similarity search with LLM-based subcategory prediction to improve categorization accuracy.
+
+
+
+## Action Items:
+1.Ramamndeep: Evaluate the regression model implementation and share accuracy and performance findings with the team.
+
+2.Neha: Join the feature branch merge task and support CI/CD-related activities.
+
+3.Rahul: Complete AWS Parameter Store migration, push the code changes, and validate Lambda functionality after deployment.
+
+4.Bhavishya: Coordinate with Kavana and continue development of the search functionality MVP task.
+
+5.Sathvika: Retest category-related endpoints and test cases to validate the impact of updated category descriptions.
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
