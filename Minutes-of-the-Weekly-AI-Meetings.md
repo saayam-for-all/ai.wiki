@@ -2342,7 +2342,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 05/o6/2026</summary>
+<summary>Meeting- 05/06/2026</summary>
 <br>
 
 ***
@@ -2478,7 +2478,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Jaspreet Singh
 * Kavana Manvi
 * Kuwarpreet Singh
-* Lnu Anu
+* L Anu
 * Manas Tokale
 * Meher Chittudi
 * Nandani Shukla
@@ -2494,30 +2494,27 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Ujjwal Baranwal
 
 ## Topics Discussed:
-1.Category Standardization: Aakash clarified that the current categories cannot be changed because they were developed by the business analyst and product management teams and are standardized across all use cases.
+1.AWS Parameter Store Migration: Team discussed migration progress. The implementation is nearly complete, with final code pushes and validation still pending before task closure.
 
-2.Search Logic and Keywords: Rahul explained a logic where keywords are used to check the "elderly" category first before branching into other general categories.
+2.Frontend Integration Updates: Team reviewed frontend integration progress. Subhashini reported no updates from the frontend team and will continue coordinating with them regarding pending integration requirements.
 
-3.Database Team Responsibilities: Aakash noted that tasks related to login authentication, authorization, and fuzzy search are currently with the Database (DB) team.
+3.Endpoint Testing Progress: Team reviewed Predict Category and Generate Subject endpoint testing activities. Most volunteers completed assigned test cases, while a few members were asked to finish remaining categories.
 
-4.Testing and Endpoint Status: Aakash confirmed that the team is in a testing phase and that current endpoints are considered stable for now.
+4.Predict Category Model Improvements: Sarvesh shared progress on implementing similarity search using Sentence Transformers. The team discussed alternative approaches including regression models and improvements to the existing categorization logic.
 
-5.Task Cleanup: Aakash provided instructions to remove Sani Raj from specific updates and advised that certain recurring "loop tasks" could be closed.
+5.More Organizations Feature Rework: Previously completed work was reopened after discussions with Rao. The output structure requires modifications and additional coordination with the Data Engineering team.
 
-6.Frontend Integration: The frontend team has already integrated current test results, though Aakash noted that issues may be reopened if further feedback is received from them.
+6.Generate Answer Endpoint Enhancements: Discussion focused on storing conversation history in PostgreSQL, context management improvements, branch updates, and upcoming database integration requirements.
 
-7.Documentation Completion: Yasha Sri confirmed that she has finished her assigned task for the README and that the task is now closed.
 
-8.Technical Blocker: A versioning mismatch was identified where a package requires Python 3.11, but the current AWS environment is on 3.13.
 
 ## Action Items:
-1.Rahul Mandava: Discuss methods to reduce the "false positive store" results with the appropriate stakeholders.
+1.Subhashini: Coordinate with the frontend team and ensure removal of the redundant warning message from the user interface.
 
-2.Aakash: Assign Yasha Sri to the task of testing AWS endpoints.
+2.Kavna: Complete testing of the Search API updates, coordinate with Shivam and Bhavishya, and prepare the feature for demonstration next week.
 
-3.DB Team: Continue work on the fuzzy search and authentication/authorization implementations.
+3.Navdeep and Naman: Complete remaining Predict Category and Generate Subject endpoint testing and submit all pending test documentation.
 
-4.All Members: Monitor for feedback from the frontend team to determine if closed tasks require reopening.
 
 </details>
 
