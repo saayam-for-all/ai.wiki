@@ -2578,6 +2578,66 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 06/03/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 3rd June 2026 - 2:00pm PST
+## Attendees:
+* Aakash FNU
+* Bhavishya Vudatha
+* Himaja Dudhal
+* Jaspreet Singh
+* Kavana Manvi
+* Kuwarpreet Singh
+* Monika
+* Naman Gupta
+* Navdeep
+* Nandani Shukla (Host)
+* Pooja Bodke
+* Rekha
+* Rekha Dahiya Malik
+* Rifat Al Mahfuz
+* Sahana Rajashekara
+* Sourabh Kodag
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Ujjwal Baranwal
+* Yashasvi Musku
+
+## Topics Discussed:
+1. Search Functionality (MVP 1.0): Kavana completed the auto-suggestion coding and pushed the code. Additional testing and validation are pending before final completion. The frontend team is continuing integration and testing activities.
+
+2. MVP 1.0 Release Status: The team reviewed remaining items for the MVP release. Search functionality and category prediction improvements remain key pending deliverables before closure.
+
+3. Endpoint Testing Review: Team members confirmed prior submission of test-case documents. The team discussed rerunning tests, particularly for the Predict Category endpoint, after upcoming code updates.
+
+4. Generate Answer Endpoint – Context Limitation: The team discussed adding stronger prompt constraints to ensure responses remain within the application’s intended context and avoid unsupported information.
+
+5. Predict Category Improvements: Ongoing work focuses on improving category prediction accuracy. Team members are testing prompt changes and reviewing alternative approaches before new testing cycles begin.
+
+6. New Member Onboarding and Task Allocation: New volunteers introduced themselves and were assigned tasks across Predict Category, AWS migration, and onboarding-related activities.
+
+
+
+## Action Items:
+1. Kavana: Coordinate with Shivam, Aroop, and Bhavishya to expand test coverage for the Search Functionality feature and support final validation before the June 10 target.
+
+2. Rahul and Predict Category Team: Finalize category prediction improvements, push updated code, and notify the testing team when the new version is ready for validation.
+
+3. Rekha: Join the AWS Parameter Store migration effort and coordinate with Ramandeep for task onboarding and required AWS access.
+
+4. Navdeep: Retest assigned Health & Wellness categories for Predict Category and Generate Subject endpoints once updated code becomes available.
+
+5. Testing Team (Rifat, Himaja, Jaspreet, Manas, Naman, Satvika, and others): Retest assigned Predict Category cases after code updates and perform a basic validation of the Generate Subject endpoint.
+
+</details>
+
+
+
+
 
 
 
