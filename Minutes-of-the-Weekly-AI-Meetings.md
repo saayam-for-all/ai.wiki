@@ -2640,6 +2640,76 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 06/10/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 10th June 2026 - 2:00pm PST
+## Attendees:
+
+* Aakash FNU
+* Jaspreet Singh
+* Kuwarpreet Singh
+* L Anu
+* Likhitha Srinivas
+* Manas Tokale
+* Meher Chittudi
+* Milap
+* Monika Dhukia
+* Nandani Shukla (Host)
+* Navdeep
+* Rahul Mandava
+* Rekha Rani
+* Rifat Al Mahfuz
+* Siddhant Evre
+* Srushti Shah
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Ujjwal Baranwal
+* Yuheshwar Kamakkapalayam Subramani
+
+## Topics Discussed:
+1. Search Functionality Development: The team reviewed the status of the search functionality feature, and the task timeline was extended by one week.
+
+2. AWS Parameter Store Migration: The team confirmed that Parameter Store integration has been completed for Generate Subject, Generate Answer, and Predict Category endpoints. Feature branches have been merged into the development branch, enabling centralized parameter retrieval for all Lambda handlers. The remaining work involves resolving AWS permission issues affecting the Predict Category endpoint.
+
+3. Endpoint Testing Progress: The team reviewed testing activities for the Predict Category and Generate Subject endpoints. Most endpoints are functioning as expected, while testing for the Predict Category endpoint remains dependent on resolving pending permission issues. The team discussed implementing automated testing scripts to streamline validation and reporting processes.
+
+4. Generate Answer Context Management: Updates were shared regarding efforts to improve response quality and reduce hallucinations. The team is evaluating prompt engineering approaches to restrict chatbot responses to information available within the organization's website and service database.
+
+5. Predict Category Endpoint Enhancements: The team discussed ongoing improvements to the Predict Category endpoint, including Parameter Store integration, category list updates, and enhancements to prediction accuracy. Additional work is being explored using embedding-based similarity models and weighted scoring methods to improve classification performance, particularly for categories with lower accuracy.
+
+
+
+
+
+## Action Items:
+1. Ramandeep: Continue coordinating with the DevOps team to resolve AWS permission issues impacting the Predict Category endpoint and provide status updates to the team.
+
+2. Testing Teams: Retest the Predict Category and Generate Subject endpoints after deployment updates are completed. Document all findings, report defects in the issue comments, and explore opportunities to automate testing using Python scripts.
+
+3. Sarvesh: Coordinate with Rahul to evaluate and implement embedding-based similarity models and weighted scoring approaches for improving category prediction accuracy.
+
+4. Ujwal: Mentor Payal Sharma and Rekha as they begin supporting leadership and meeting coordination activities within the team.
+
+5. Development Team: Complete search functionality integration and finalize the merge of all feature branches into the development branch to enable CI/CD implementation.
+
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
