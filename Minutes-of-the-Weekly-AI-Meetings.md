@@ -2658,7 +2658,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Meher Chittudi
 * Milap
 * Monika Dhukia
-* Nandani Shukla (Host)
+* Nandani Shukla 
 * Navdeep
 * Rahul Mandava
 * Rekha Rani
