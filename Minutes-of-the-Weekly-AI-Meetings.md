@@ -2702,6 +2702,64 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 06/17/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 17th June 2026 - 2:00pm PST
+## Attendees:
+
+* Aravindh 
+* Himaja 
+* Kavana Manvi
+* Krishna Katta 
+* Meher Chittudi
+* Monika Dhukia
+* Naman Gupta
+* Nandani Shukla 
+* Neha Shashikumar
+* Pooja Bodke
+* Payal Sharma
+* Rifat Al Mahfuz
+* Sai Krishna Vinjamuri
+* Sugandha Agrawal
+* Subhashini Thilakar
+* Ujjwal Baranwal
+* Yuheshwar Kamakkapalayam Subramani
+
+## Topics Discussed:
+1. Feature Branch Merging and CI/CD Updates: The team discussed the ongoing effort to consolidate multiple feature branches into a single development branch. Several branches have already been merged, and the remaining branches will be integrated, tested, and promoted to the test environment. CI/CD updates are also being planned to ensure all AWS Lambda functions remain synchronized.
+
+2. Endpoint Testing Progress: The team reviewed testing activities related to the Predict Category and subcategory endpoints. Testing documentation has been prepared, and most functionalities are working as expected. Additional endpoint updates are expected to be released, after which retesting activities will continue.
+
+3. Generate Answer Context Limitation: Updates were shared regarding the Generate Answer endpoint. The team is currently developing and testing context limitation capabilities to improve response quality and ensure answers remain within the intended knowledge boundaries. The estimated completion timeline was extended by one additional week.
+
+4. Retrieval-Augmented Generation (RAG) Pipeline Planning: The team discussed introducing a new task related to implementing a RAG pipeline. The initiative is currently considered low priority and requires requirement definition and task planning before development activities begin.
+
+5. More Organizations Task Coordination: The team discussed the More Organizations feature and the need for additional coordination with external teams and previous assignees to gather requirements and proceed with implementation activities.
+
+
+
+
+
+## Action Items:
+1. Development Team: Complete the merge of remaining feature branches, validate functionality in the development environment, and proceed with CI/CD updates and deployment to the test environment.
+
+2. Testing Team: Retest the Predict Category and subcategory endpoints following deployment updates, document findings, and report defects through issue comments.
+
+3. Subashini and Siddhant: Continue developing and testing context limitation functionality for the Generate Answer endpoint and provide progress updates during upcoming meetings.
+
+4. Team Leads: Define requirements and implementation plans for the upcoming RAG pipeline initiative.
+
+
+
+</details>
+
+
+
+
 
 
 
