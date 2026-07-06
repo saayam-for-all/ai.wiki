@@ -2760,6 +2760,80 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 06/24/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 24th June 2026 - 2:00pm PST
+## Attendees:
+
+* Aakash FNU
+* Aarzoo Bansal
+* Aditya Niture
+* Aravind G
+* Bhavishya Vudatha
+* Kavana Manvi
+* Kuwarpreet Singh
+* L Anu
+* Manas Tokale
+* Mayank H
+* Meher Chittudi
+* Milap
+* Nahid
+* Nandani Shukla (Host)
+* Payal Sharma
+* Pooja Bodke
+* Ram Prakash Bollam
+* Ramandeep Kaur
+* Sai krishna Vinjamuri
+* Sathvika Kumbham
+* shivammishra
+* Siddhant Evre
+* Srushti Shah
+* Sugandha Agrawal
+* Tiyasa Saha
+* Ujjwal Baranwal
+ 
+
+
+## Topics Discussed:
+1. New Team Member Onboarding: The team welcomed new members and introduced them to the Saayam AI project, explaining the chatbot platform, current MVP goals, and overall team workflow. New contributors were guided to complete the onboarding task, obtain GitHub organization access, and coordinate with their respective teams before starting development.
+
+2. Search Functionality Development: The team reviewed the progress of the Search Functionality feature. Discussions focused on implementing the AWS Lambda deployment, configuring the CI/CD pipeline, and assigning additional developers to support the remaining development and deployment activities.
+
+3. Predict Category and Endpoint Testing: Updates were shared regarding improvements to the Predict Category endpoint, with recent changes reportedly increasing prediction accuracy. The testing teams were requested to retest both the Predict Category and Generate Subject endpoints, document observations, and report any failed test cases or prediction issues through GitHub comments.
+
+4. Generate Answer Development: The team discussed progress on the Generate Answer endpoint. The Context Limitation implementation has been completed, and collaboration is underway to review the code, update the GitHub branch, and modify the CI/CD configuration before merging the changes.
+
+5. Prediction and Subject Optimization: The team reviewed ongoing optimization efforts for both the Predict Category and Generate Subject modules. Discussions focused on improving prediction accuracy, reducing latency, and refining prompt behavior to generate more accurate subject outputs.
+
+
+
+
+
+## Action Items:
+1. Search Functionality Deployment: The Search Functionality team will complete the AWS Lambda deployment, configure the CI/CD pipeline, and coordinate with existing team members to finalize the remaining implementation tasks.
+
+2. Predict Category and Generate Subject Testing: The testing teams will retest the updated Predict Category and Generate Subject endpoints, validate prediction quality, and document all observations, failed test cases, and issues within the GitHub issue comments.c
+
+3. Generate Answer Context Limitation: The Generate Answer team will review the Context Limitation implementation, validate the completed code, update the GitHub branch structure, and modify the CI/CD pipeline before merging the changes.
+
+4. Generate Subject Optimization: A new optimization task will be completed to improve subject generation by refining prompt behavior and resolving prediction issues identified during testing.
+
+5. Project Collaboration: All contributors will actively participate in Scrum meetings, collaborate across teams, and improve their understanding of the project's architecture and end-to-end workflow while continuing development activities.
+
+
+
+</details>
+
+
+
+
+
+
+
 
 
 
