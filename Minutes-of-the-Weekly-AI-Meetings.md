@@ -2782,7 +2782,7 @@ The meetings are scheduled at 2pm PST every Wednesday.
 * Meher Chittudi
 * Milap
 * Nahid
-* Nandani Shukla (Host)
+* Nandani Shukla 
 * Payal Sharma
 * Pooja Bodke
 * Ram Prakash Bollam
@@ -2816,13 +2816,72 @@ The meetings are scheduled at 2pm PST every Wednesday.
 ## Action Items:
 1. Search Functionality Deployment: The Search Functionality team will complete the AWS Lambda deployment, configure the CI/CD pipeline, and coordinate with existing team members to finalize the remaining implementation tasks.
 
-2. Predict Category and Generate Subject Testing: The testing teams will retest the updated Predict Category and Generate Subject endpoints, validate prediction quality, and document all observations, failed test cases, and issues within the GitHub issue comments.c
+2. Predict Category and Generate Subject Testing: The testing teams will retest the updated Predict Category and Generate Subject endpoints, validate prediction quality, and document all observations, failed test cases, and issues within the GitHub issue comments.
 
 3. Generate Answer Context Limitation: The Generate Answer team will review the Context Limitation implementation, validate the completed code, update the GitHub branch structure, and modify the CI/CD pipeline before merging the changes.
 
 4. Generate Subject Optimization: A new optimization task will be completed to improve subject generation by refining prompt behavior and resolving prediction issues identified during testing.
 
 5. Project Collaboration: All contributors will actively participate in Scrum meetings, collaborate across teams, and improve their understanding of the project's architecture and end-to-end workflow while continuing development activities.
+
+
+
+</details>
+
+
+
+
+***
+<details>
+<summary>Meeting- 07/1/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 1st July 2026 - 2:00pm PST
+## Attendees:
+
+* Aarzoo Bansal
+* Bhavishya Vudatha
+* Himaja Dudhal
+* Kuwarpreet Singh
+* L Anu
+* MONIKA DHUKIA
+* Nandani Shukla (Host)
+* Payal Sharma
+* Rahul Mukesh
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Tiyasa Saha
+* Ujjwal Baranwal
+* Yash Prajapati
+ 
+
+
+## Topics Discussed:
+1. Search Functionality Development: The team reviewed the progress of the Search Functionality feature. Discussions focused on AWS Lambda deployment, CI/CD pipeline implementation, and resolving pending requirements by coordinating with team members responsible for the feature.
+
+2. Feature Branch Management: The team discussed the status of feature branch consolidation and confirmed that most merging activities had been completed. Team members who had left the organization were removed from active assignments, and remaining contributors will continue validating the merged implementation.
+
+3. Predict Category Endpoint Testing: Updates were shared regarding the latest improvements to the Predict Category endpoint. Testing teams were requested to perform another round of validation using the updated category lists, document their findings, and submit detailed reports for further review.
+
+4. Generate Answer Context Limitation: The team reviewed progress on the Context Limitation implementation for the Generate Answer endpoint. The implementation is currently being validated, with plans to raise a pull request after final verification and continue testing to reduce hallucinations and improve response quality.
+
+5. Generate Subject Optimization: The team discussed the Generate Subject optimization task and reviewed issues related to subject prediction quality. Additional examples and use cases will be shared with the development team to improve prompt behavior and generate more accurate subject outputs.
+
+
+
+
+
+## Action Items:
+1. Search Functionality Deployment: The Search Functionality team will coordinate with the feature owners to complete the AWS Lambda deployment, configure the CI/CD pipeline, and finalize the remaining implementation activities.
+
+2. Predict Category Testing: The testing teams will retest the updated Predict Category endpoint using the revised category list, validate prediction accuracy, and submit detailed testing reports along with any identified issues.
+
+3. Generate Answer Context Limitation: The Generate Answer team will complete code validation, raise the pull request, continue endpoint testing, and update the GitHub branch and CI/CD configuration before merging the implementation.
+
+4. Generate Subject Optimization: The Generate Subject team will review additional use cases, refine prompt behavior, and improve subject prediction quality based on the reported output issues.
+
+5. Feature Branch Management: The development team will complete validation of the merged feature branches, remove inactive contributors from active tasks, and continue monitoring the integration status.
 
 
 
