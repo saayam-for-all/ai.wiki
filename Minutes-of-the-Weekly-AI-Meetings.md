@@ -2889,6 +2889,124 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 07/8/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 8th July 2026 - 2:00pm PST
+## Attendees:
+
+* Aarzoo Bansal
+* Aravind G
+* Bhavishya Vudatha
+* Kavana Manvi
+* Kuwarpreet Singh
+* L Anu
+* Monika Dhukia
+* Nandani Shukla
+* Navdeep Singh
+* Ramandeep Kaur
+* Saketh Varma Kalidindi
+* Subhashini Thilakar
+* Sugandha Agrawal
+ 
+
+
+## Topics Discussed:
+1. Search Functionality Development: The team reviewed progress on the Search Functionality feature. Discussions focused on AWS Lambda implementation, following the deployment guide, and onboarding additional contributors to support the feature.
+
+2. Generate Subject Optimization: Updates were shared on the Generate Subject optimization task. The team is refining prompt design and requested additional input examples to validate improvements and optimize subject generation.
+
+3. Predict Category Endpoint Testing: The team reviewed ongoing testing activities for the Predict Category endpoint. Members were asked to rerun test cases following recent updates and submit revised testing reports for their assigned categories.
+
+4. Generate Answer Context Limitation: Progress was shared on the Context Limitation implementation for the Generate Answer endpoint. Prompt updates to reduce hallucinations have been completed, and the team is preparing a pull request before moving the feature to testing.
+
+
+
+
+
+
+## Action Items:
+1. Task Assignment and Team Coordination: New contributors will complete onboarding activities and coordinate with their assigned teams before beginning development work on active project tasks.
+
+2. Predict Category Testing: The testing team will rerun endpoint validation for their assigned categories, update the testing documentation, and submit the latest reports reflecting recent changes.
+
+3. Generate Answer Context Limitation: The Generate Answer team will create the pull request for the updated context-limitation prompts and prepare the feature for the next phase of endpoint testing.
+
+4. Search Functionality Development: Team members will complete the AWS Lambda setup by following the implementation guide, coordinate with feature owners, and continue development activities for the Search Functionality module.
+
+
+
+</details>
+
+
+
+
+
+***
+<details>
+<summary>Meeting- 07/15/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 15th July 2026 - 2:00pm PST
+## Attendees:
+
+* Krishna Tej Bhat
+* Kuwarpreet Singh
+* L Anu
+* Monika Dhukia
+* Mustakim Firoj Shikalgar
+* Nahid
+* Nandani Shukla
+* Navdeep
+* Navdeep Singh
+* Pooja Bodke
+* Rahul Mukesh
+* Ramandeep Kaur
+* Saketh Varma Kalidindi
+* Sameer Nagar
+* Sathvika Kumbham
+* Subhashini Thilakar
+* Sugandha Agrawal
+* Ujjwal Baranwal
+* Yash Prajapati
+ 
+
+
+## Topics Discussed:
+1. Search Functionality Development: The team reviewed the progress of the Search Functionality feature. Members discussed AWS Lambda deployment, available learning resources, and the transition of ownership following the departure of the previous members.
+
+2. Generate Subject Optimization:The team shared updates on prompt optimization for the Generate Subject endpoint. Additional contributors will be assigned to improve subject generation quality and refine the task documentation.
+
+3. Predict Category Endpoint Testing:The team reviewed the latest testing results for the Predict Category endpoint. Testing reports indicated successful validation across multiple categories, and the two testing teams will be consolidated into a single active testing team.
+
+4. Generate Answer Context Limitation:The team confirmed that context limitation prompts have been updated for the Generate Answer endpoint. A pull request will be raised after final validation, followed by branch updates and preparation for testing.
+
+5. Team Task Reassignment and Leadership Transition:The team reassigned members from completed and testing tasks to active development work. It was also announced that the current team lead will be stepping down, and discussions began on identifying and mentoring a new team lead.
+
+
+
+
+## Action Items:
+1. Generate Answer Context Limitation:The Generate Answer team will raise the pull request for the updated context limitation implementation, rename the GitHub branch, update the CI/CD configuration, and prepare the endpoint for testing.
+
+2. Search Functionality Development:The Search Functionality team will upload the existing implementation to AWS Lambda, review the provided deployment resources, and coordinate with the feature owners to complete the remaining work.
+
+3. Generate Subject Optimization:The Generate Subject team will continue prompt optimization, expand the task documentation, and collaborate with newly assigned members to improve subject prediction accuracy.
+
+4. Predict Category Testing:The testing team will continue validating updated endpoint changes, submit testing reports for assigned categories, and support future testing activities as new updates become available.
+
+
+
+
+
+</details>
+
+
+
 
 
 
