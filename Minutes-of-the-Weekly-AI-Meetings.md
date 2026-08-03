@@ -3008,6 +3008,54 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 
 
+***
+<details>
+<summary>Meeting- 07/15/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 15th July 2026 - 2:00pm PST
+
+## Attendees 
+
+- Aarzoo Bansal
+- Bhavishya Vudatha
+- Krishna Tej Bhat
+- Likhitha Srinivas (Host)
+- Mustakim Firoj Shikalgar
+- Narayan Anantha Krishnan
+- Navdeep Singh
+- Rahul Mukesh
+- Sameer Nagar
+- Sugandha Agrawal
+- Veda Sahithi Bandi
+
+## Topics Discussed
+
+1. **Search Functionality Development:** The team reviewed progress on the Search Functionality feature. Discussions focused on AWS Lambda implementation, following the deployment guide, and onboarding additional contributors to support the feature.
+Generate Subject Optimization: Updates were shared on the Generate Subject optimization task. The team is refining prompt design and requested additional input examples to validate improvements and optimize subject generation.
+
+2. **Predict Category Endpoint Testing:** The team reviewed ongoing testing activities for the Predict Category endpoint. Members were asked to rerun test cases following recent updates and submit revised testing reports for their assigned categories.
+
+3. **Generate Answer Context Limitation:** Progress was shared on the Context Limitation implementation for the Generate Answer endpoint. Prompt updates to reduce hallucinations have been completed, and the team is preparing a pull request before moving the feature to testing.
+
+4. **YouTube Onboarding Video:** Sugandha proposed creating a YouTube documentation video to reduce repetitive onboarding given the team's high turnover. Krishna volunteered to assist and will coordinate with Sugandha offline.
+
+
+## Action Items
+
+1. **Search Functionality Development:** Team members will complete the AWS Lambda setup by following the implementation guide, coordinate with feature owners, and continue development activities for the Search Functionality module. (Bhavisha to fill AWS Lambda access form; Arzu unassigned — resigned)
+
+2. **Generate Subject Optimization: **The Generate Subject team will continue prompt refinement, gather additional input examples, and validate improvements to optimize subject generation accuracy. (Mustakim to create and post new tasks in Slack/WhatsApp)
+
+3. **Predict Category Endpoint Testing:** The testing team will rerun endpoint validation for their assigned categories, update the testing documentation, and submit the latest reports reflecting recent changes. (Likhitha to reopen task; Rahul Mukesh to be assigned by Mustakim)
+
+4. **Generate Answer Context Limitation:** The Generate Answer team will create the pull request for the updated context-limitation prompts and prepare the feature for the next phase of endpoint testing. (Mustakim to help Krishna resolve GitHub branch push permissions; Navdeep to follow up with Rashmi on AWS Parameter Store access)
+
+5. **Task Assignment and Team Coordination:** New contributors will complete onboarding activities and coordinate with their assigned teams before beginning development work on active project tasks. (Likhitha & Sugandha to review 24 open issues offline; Krishna & Sugandha to coordinate on YouTube onboarding video)
+
+
+</details>
 
 
 
