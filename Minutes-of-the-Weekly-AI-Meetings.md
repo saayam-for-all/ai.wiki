@@ -3046,7 +3046,7 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 1. **Search Functionality Development:** Team members will complete the AWS Lambda setup by following the implementation guide, coordinate with feature owners, and continue development activities for the Search Functionality module. (Bhavisha to fill AWS Lambda access form; Arzu unassigned — resigned)
 
-2. **Generate Subject Optimization: **The Generate Subject team will continue prompt refinement, gather additional input examples, and validate improvements to optimize subject generation accuracy. (Mustakim to create and post new tasks in Slack/WhatsApp)
+2. **Generate Subject Optimization:** The Generate Subject team will continue prompt refinement, gather additional input examples, and validate improvements to optimize subject generation accuracy. (Mustakim to create and post new tasks in Slack/WhatsApp)
 
 3. **Predict Category Endpoint Testing:** The testing team will rerun endpoint validation for their assigned categories, update the testing documentation, and submit the latest reports reflecting recent changes. (Likhitha to reopen task; Rahul Mukesh to be assigned by Mustakim)
 
