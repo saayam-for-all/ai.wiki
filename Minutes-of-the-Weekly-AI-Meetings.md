@@ -3010,11 +3010,11 @@ The meetings are scheduled at 2pm PST every Wednesday.
 
 ***
 <details>
-<summary>Meeting- 07/15/2026</summary>
+<summary>Meeting- 07/30/2026</summary>
 <br>
 
 ***
-## Date and Time: Wednesday 15th July 2026 - 2:00pm PST
+## Date and Time: Wednesday 30th July 2026 - 2:00pm PST
 
 ## Attendees 
 
