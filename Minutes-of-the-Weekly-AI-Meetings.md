@@ -3144,7 +3144,7 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 - Sathvika Kumbham
 - Sugandha Agrawal
 - Krishna Tej Bhat
-- Vaishnavi P Reddy
+- Vaishnavi P
 
 ## Topics Discussed
 
@@ -3195,7 +3195,144 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 
 
+***
+<details>
+<summary>Meeting- 08/05/2026</summary>
+<br>
 
+***
+## Date and Time: Wednesday 5th August 2026 - 2:00pm PST
+
+## Attendees 
+
+- Abuzar
+- Anusha Poojary
+- Kuwarpreet Singh
+- Likhitha Srinivas (Host)
+- Narayan Anantha Krishnan
+- Navdeep Singh
+- Rahul Mukesh
+- Sameer Nagar
+- Sugandha Agrawal
+- Vaishnavi P
+- Veda Sahithi Bandi
+- Yash Prajapati
+
+## Topics Discussed
+
+MOM
+
+---
+
+## Attendees
+
+Abuzar
+Anusha Poojary
+Kuwarpreet Singh
+Likhitha Srinivas (Host)
+Narayan Anantha Krishnan
+Navdeep Singh
+Rahul Mukesh
+Sameer Nagar
+Sugandha Agrawal
+Vaishnavi P
+Veda Sahithi Bandi
+Yash Prajapati
+
+---
+
+## Topics Discussed
+
+**Issue 137 — Generate Subject Optimization:** No assigned members were present. The team moved on without an update.
+
+**Issue 144 — Volunteer Matching:** No members were present. One contributor expressed interest in task assignment the team lead offered to add them once a GitHub ID is shared.
+
+**Issue 90 — Search Functionality Development:** The team shared that validation, test suggestions, and test search have been completed. The team coordinated with the feature owner on next steps but flagged a blocker — database access is unavailable. The team will reconnect to determine how to proceed.
+
+**Issue 80 — Testing:** The team confirmed an update will be posted by end of day or the following day. No blockages reported.
+
+**Issue 92 — Generate Answers Endpoint:** The team shared that they were unable to push some code received from another member. Leads offered to help identify and contact the relevant member to resolve the push issue.
+
+**Issue 94 — Predict Category Endpoint:** The team shared that a member has completed their portion of the code and will be sending it over for review. A PR will be raised once the team is aligned. It was also noted that accuracy is high when using multiple LLMs but drops with fewer; the team is exploring alternatives and coordinating via a WhatsApp group.
+
+**Task Assignments for Available Contributors:** New and recently onboarded members were assigned to open tasks. One member was assigned to a recently opened issue linked to an active workstream. Another was proposed for the Volunteer Matching task, pending GitHub access. A third member finishing the beginner's task will be assigned a new issue upon completion and was encouraged to browse open issues in the meantime.
+
+**Friday Meeting Scheduling:** The team requested the Friday meeting be scheduled in the first half of the day. Leads will propose a time.
+
+---
+
+## Action Items
+
+1. **New Joinee Onboarding:** New members will complete the local repo setup, coordinate with their assigned teams, and report back to leads before beginning work on active project tasks. (Team to add pending member to GitHub repo and assign to Volunteer Matching task; member finishing beginner's task to notify leads upon completion for new issue assignment)
+
+2. **Issue 90:** Create Search Functionality:** The team will reconnect with the feature owner to resolve the database access blocker and continue development. Leads to be notified if the blocker remains unresolved.
+
+3. **Issue 80:** Testing:** The team will post the testing update by end of day.
+
+4. **Issue 92:** Generate Answers Endpoint:** The team will reach out to leads to identify and contact the member with the relevant code, resolve the GitHub push issue, and continue development on the endpoint.
+
+5. **Issue 94:** Predict Category Endpoint**: The team will review the pending code, finalize alignment, and create a pull request to prepare the feature for the next phase of testing.
+
+6. **Friday Meeting:** Leads will propose a meeting time in the first half of the day. (Team to follow up with absent members on Issue 137 status at that meeting)
+
+## Action Items
+
+MOM
+
+---
+
+## Attendees
+
+Abuzar
+Anusha Poojary
+Kuwarpreet Singh
+Likhitha Srinivas (Host)
+Narayan Anantha Krishnan
+Navdeep Singh
+Rahul Mukesh
+Sameer Nagar
+Sugandha Agrawal
+Vaishnavi P
+Veda Sahithi Bandi
+Yash Prajapati
+
+---
+
+## Topics Discussed
+
+**Issue 137 — Generate Subject Optimization:** No assigned members were present. The team moved on without an update.
+
+**Issue 144 — Volunteer Matching:** No members were present. One contributor expressed interest in task assignment the team lead offered to add them once a GitHub ID is shared.
+
+**Issue 90 — Search Functionality Development:** The team shared that validation, test suggestions, and test search have been completed. The team coordinated with the feature owner on next steps but flagged a blocker — database access is unavailable. The team will reconnect to determine how to proceed.
+
+**Issue 80 — Testing:** The team confirmed an update will be posted by end of day or the following day. No blockages reported.
+
+**Issue 92 — Generate Answers Endpoint:** The team shared that they were unable to push some code received from another member. Leads offered to help identify and contact the relevant member to resolve the push issue.
+
+**Issue 94 — Predict Category Endpoint:** The team shared that a member has completed their portion of the code and will be sending it over for review. A PR will be raised once the team is aligned. It was also noted that accuracy is high when using multiple LLMs but drops with fewer; the team is exploring alternatives and coordinating via a WhatsApp group.
+
+**Task Assignments for Available Contributors:** New and recently onboarded members were assigned to open tasks. One member was assigned to a recently opened issue linked to an active workstream. Another was proposed for the Volunteer Matching task, pending GitHub access. A third member finishing the beginner's task will be assigned a new issue upon completion and was encouraged to browse open issues in the meantime.
+
+**Friday Meeting Scheduling:** The team requested the Friday meeting be scheduled in the first half of the day. Leads will propose a time.
+
+---
+
+## Action Items
+
+1. **New Joinee Onboarding:** New members will complete the local repo setup, coordinate with their assigned teams, and report back to leads before beginning work on active project tasks. (Team to add pending member to GitHub repo and assign to Volunteer Matching task; member finishing beginner's task to notify leads upon completion for new issue assignment)
+
+2. **Issue 90 - Create Search Functionality:** The team will reconnect with the feature owner to resolve the database access blocker and continue development. Leads to be notified if the blocker remains unresolved.
+
+3. **Issue 80 - Testing:** The team will post the testing update by end of day.
+
+4. **Issue 92 — Generate Answers Endpoint:** The team will reach out to leads to identify and contact the member with the relevant code, resolve the GitHub push issue, and continue development on the endpoint.
+
+5. **Issue 94 — Predict Category Endpoint**: The team will review the pending code, finalize alignment, and create a pull request to prepare the feature for the next phase of testing.
+
+6. **Friday Meeting:** Leads will propose a meeting time in the first half of the day. (Team to follow up with absent members on Issue 137 status at that meeting)
+
+</details>
 
 
 
