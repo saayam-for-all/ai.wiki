@@ -3123,7 +3123,7 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 ***
 <details>
-<summary>Meeting- 07/30/2026</summary>
+<summary>Meeting- 08/05/2026</summary>
 <br>
 
 ***
