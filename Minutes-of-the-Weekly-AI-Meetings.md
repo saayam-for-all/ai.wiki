@@ -3127,23 +3127,70 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 <br>
 
 ***
-## Date and Time: Wednesday 30th July 2026 - 2:00pm PST
+## Date and Time: Wednesday 5th August 2026 - 2:00pm PST
 
 ## Attendees 
 
-- Aarzoo Bansal
-- Bhavishya Vudatha
-- Krishna Tej Bhat
+- Abuzar
+- Himaja Dudhal
+- L Anu
 - Likhitha Srinivas (Host)
 - Mustakim Firoj Shikalgar
 - Narayan Anantha Krishnan
-- Navdeep Singh
-- Rahul Mukesh
+- Payal Sharma
+- Piyusha Khune
 - Sameer Nagar
+- Saketh Varma
+- Sathvika Kumbham
 - Sugandha Agrawal
-- Veda Sahithi Bandi
+- Krishna Tej Bhat
+- Vaishnavi P Reddy
 
 ## Topics Discussed
+
+1. **New Member Introduction:** Piyusha Khune introduced as a new team member, completed Master's in Computer Science from Syracuse University, one year of experience at iConsult, interested in AI integrations. Piyusha to share GitHub ID so Sugandha can grant repository access.
+
+2. **Slack Access:** A poll will be sent to identify team members without Slack access. Responses will be compiled into a single list and shared with Krishna Katta. Narayan currently lacks Slack access and has been coordinating via WhatsApp.
+
+3. **Security Incident — Exposed AWS Access Key:** An AWS access key was hard-coded and committed to a GitHub branch. The key has been removed from GitHub but still needs to be deactivated. Rashmi to be asked to rotate the key. Key was shared privately via WhatsApp for deactivation purposes.
+
+4. **Issue #144 — Volunteer Matching:** Task involves building a fuzzy logic or clustering algorithm to match volunteers to tasks. Krishna and Mustakim added to the task. Priority tentatively set to P1; Rao indicated it could be included in version 1.0. A prior foundation for this work was identified; team expects to build on it and potentially complete within a week.
+
+5. **Issue #90** — Create Search Functionality: Saketh implemented search and autocomplete across five entities with role-based security at the database level, currently comparing implementation against a complex filter table in GitHub comments. Payal Sharma set up local environment, added test cases, and is preparing a PR. Yash (not present) has an open PR from search branch to dev; Saketh and Payal asked to review before approving.
+
+6. **Issue #137 — Generate Subject Optimization:** An open PR exists with significantly revised prompts focusing on output quality and preventing information leakage. Satvika is approximately halfway done, found bugs, and is continuing locally. Himaja recently regained GitHub access and will submit a review soon. Task expected to be closed by next week.
+
+7. **Issue #80 — Testing of AWS Endpoints:** Multiple members (Krishna, Satvika) blocked on AWS access key permissions. Krishna manually tested endpoints and documented outputs using the AWS web console. Satvika aims to complete testing by the following day. These are recurring weekly tasks covering Lambda functions for predict search, generate subject, and generate answer.
+
+8. **Decommissioned API Model — Urgent:** All Gen AI APIs are currently broken because the referenced model has been decommissioned. A PR replacing the model has been open for approximately a week and needs review and merge urgently. Himaja to review and merge this PR.
+
+9. **Issue #94 — Predict Category Endpoint:** Samir's update mirrors Narayan's. Samir is in contact with Srishti, who shared a document describing an embedding-based similarity approach they tried, and is working to recreate it. Srishti and Sarvesh were not present; their issues were skipped.
+
+10. **Task and Issue List Cleanup:** Team to review all open issues to identify which are still relevant. Some tasks are outdated including the new joinee task. Likhitha to be included when Mustakim reviews the list so MVP board additions can be handled together.
+
+11. **Dev Branch to Main Merge:** Dev branch is the most up to date; all PRs are targeting dev. Main is in production so the dev branch needs to be checked for breakages before merging.
+
+
+## Action Items
+
+1. **Slack Access:** Send a poll to check who has Slack access, compile responses into a list, and share directly with Krishna Katta. Help Narayan get Slack access.
+
+2. **Security — AWS Access Key:** Deactivate the exposed AWS access key and ask Rashmi to rotate it. Resolve AWS access key permissions so testing team members (Krishna and others) can proceed with Issue #80.
+
+3. **Issue #90 — Create Search Functionality:** Saket and Payal to review Yash's open PR from the search branch to dev and confirm whether it can be approved. Payal to share search functionality doc with the group for team review.
+
+4. **Issue #137 — Generate Subject Optimization:** Satvika to push in-progress work to a branch and will be assigned as a PR reviewer. Himaja to review and merge the open PR replacing the decommissioned API model.
+
+5. **Issue #94 — Predict Category Endpoint:** Samir to continue recreating Srishti's approach and flag any blockers.
+
+6. **Issue #144 — Volunteer Matching:** Mustakim to review and update the new joinee starter task. Piyusha to share GitHub ID in chat so Likhitha can grant repository access.
+
+7. **Task and Issue List Cleanup:** Sugandha and Mustakim to review the issue list together and identify relevant and irrelevant issues. Mustakim and/or Himaja to ping Likhitha this week to review the MVP board and add any missing tasks. Update outdated tasks on the board including the new joinee task.
+
+8. **Dev Branch:** Someone to audit the dev branch for breakages and merge into main currently used in production.
+
+
+</details>
 
 
 
