@@ -3220,23 +3220,22 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 ## Topics Discussed
 
-**Issue 137 — Generate Subject Optimization:** No assigned members were present. The team moved on without an update.
+1. **Issue 137 — Generate Subject Optimization:** No assigned members were present. The team moved on without an update.
 
-**Issue 144 — Volunteer Matching:** No members were present. One contributor expressed interest in task assignment the team lead offered to add them once a GitHub ID is shared.
+2. **Issue 144 — Volunteer Matching:** No members were present. One contributor expressed interest in task assignment the team lead offered to add them once a GitHub ID is shared.
 
-**Issue 90 — Search Functionality Development:** The team shared that validation, test suggestions, and test search have been completed. The team coordinated with the feature owner on next steps but flagged a blocker — database access is unavailable. The team will reconnect to determine how to proceed.
+3. **Issue 90 — Search Functionality Development:** The team shared that validation, test suggestions, and test search have been completed. The team coordinated with the feature owner on next steps but flagged a blocker — database access is unavailable. The team will reconnect to determine how to proceed.
 
-**Issue 80 — Testing:** The team confirmed an update will be posted by end of day or the following day. No blockages reported.
+4. **Issue 80 — Testing:** The team confirmed an update will be posted by end of day or the following day. No blockages reported.
 
-**Issue 92 — Generate Answers Endpoint:** The team shared that they were unable to push some code received from another member. Leads offered to help identify and contact the relevant member to resolve the push issue.
+5. **Issue 92 — Generate Answers Endpoint:** The team shared that they were unable to push some code received from another member. Leads offered to help identify and contact the relevant member to resolve the push issue.
 
-**Issue 94 — Predict Category Endpoint:** The team shared that a member has completed their portion of the code and will be sending it over for review. A PR will be raised once the team is aligned. It was also noted that accuracy is high when using multiple LLMs but drops with fewer; the team is exploring alternatives and coordinating via a WhatsApp group.
+6. **Issue 94 — Predict Category Endpoint:** The team shared that a member has completed their portion of the code and will be sending it over for review. A PR will be raised once the team is aligned. It was also noted that accuracy is high when using multiple LLMs but drops with fewer; the team is exploring alternatives and coordinating via a WhatsApp group.
 
-**Task Assignments for Available Contributors:** New and recently onboarded members were assigned to open tasks. One member was assigned to a recently opened issue linked to an active workstream. Another was proposed for the Volunteer Matching task, pending GitHub access. A third member finishing the beginner's task will be assigned a new issue upon completion and was encouraged to browse open issues in the meantime.
+7. **Task Assignments for Available Contributors:** New and recently onboarded members were assigned to open tasks. One member was assigned to a recently opened issue linked to an active workstream. Another was proposed for the Volunteer Matching task, pending GitHub access. A third member finishing the beginner's task will be assigned a new issue upon completion and was encouraged to browse open issues in the meantime.
 
-**Friday Meeting Scheduling:** The team requested the Friday meeting be scheduled in the first half of the day. Leads will propose a time.
+8. **Friday Meeting Scheduling:** The team requested the Friday meeting be scheduled in the first half of the day. Leads will propose a time.
 
----
 
 ## Action Items
 
