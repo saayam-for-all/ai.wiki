@@ -3258,6 +3258,26 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 
 
+***
+<details>
+<summary>Meeting- 08/19/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 19th August 2026 - 2:00pm PST
+
+## Attendees 
+
+- Aarzoo Bansal
+- Krishna Tej Bhat
+- L Anu
+- Mahita Kandala
+- Mustakim Shikalgar
+- Payal SharmaPiyusha KhuneSameer NagarSugandha AgrawalVaibhavVeda Sahithi Bandi (Host)
+
+
+
+
 
 
 
