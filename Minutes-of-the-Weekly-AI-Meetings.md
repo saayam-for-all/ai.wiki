@@ -3273,7 +3273,56 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 - L Anu
 - Mahita Kandala
 - Mustakim Shikalgar
-- Payal SharmaPiyusha KhuneSameer NagarSugandha AgrawalVaibhavVeda Sahithi Bandi (Host)
+- Payal Sharma
+- Piyusha Khune
+- Sameer Nagar
+- Sugandha Agrawal
+- Vaibhav
+- Veda Sahithi Bandi (Host)
+
+## Topics Discussed
+
+1. **New Joinee Onboarding:** The onboarding task is being restructured and will be updated within a couple of days. The new joinee task has reached its 10-person assignee limit; members who have already completed it were asked to inform the team so they can be unassigned.
+
+2. **Issue 137 — Generate Subject Optimization:** The team confirmed this task is complete. Testing was conducted against 45 mock test cases, and the PR has been merged. The team agreed to mark it as closed after adding a summary comment to the issue for reference.
+
+3. **Issue 144 — Volunteer Matching:** The team reviewed the baseline document prepared by a departing member. The baseline was deemed solid and the task does not require formal testing. The team will review the document and mark the task closed once confirmed.
+
+4. **Issue 90 — Search Functionality Development:** The team shared that the API-side work is complete and a PR has been raised with comments. The task remains in testing pending a final review for merge conflicts.
+
+5. **Issue 80 — Testing:** Progress on this task is blocked — the team does not have AWS credentials, and the DevSecOps team is working to resolve access. The team noted that the previous DevOps contact who had shared credentials has left Saayam, so new access needs to be provisioned.
+
+6. **Issue 92 — Generate Answers Endpoint:** A prompt update PR was raised and merged. Further testing is blocked pending AWS access. The team is currently limited to manual testing.
+
+7. **Issue 94 — Predict Category Endpoint:** Testing is blocked because the database tables are missing — endpoints return "no table exists" errors. This issue is tied to the broader database access problem affecting all teams (GenAI, web app, volunteer request). The database team, led by a team member, is expected to resolve this soon.
+
+8. **Issue 149 — Fix Dev Deploy Pipeline (New Task):** A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
+
+9. **Task Creation and Team Scaling:** The team discussed creating new tasks to accommodate available contributors. Leads will meet on Friday to review open issues, retire irrelevant ones, and propose new tasks — including Agentic AI tasks to help members build relevant skills and resume experience. 
+
+10. **Member Tracker Sheet:** The team proposed creating a tracker spreadsheet to log all GenAI members, their assigned tasks, and activity status. Members who cannot attend meetings could update the sheet directly. This would also help identify inactive members to report back to leadership.
+
+11. **Fuzzy Logic / Volunteer Matching Enhancement:** The team asked about priority for adding fuzzy logic or smart matching to the Volunteer Matching feature. Confirmed this is not a priority for the 1.0 MVP but can be explored if capacity allows.
+
+## Action Items
+
+1. **Issue 137 — Generate Subject Optimization:** The team will add a closing comment summarizing work completed before marking the task as closed.
+
+2. **Issue 144 — Volunteer Matching:** The team will review the baseline document and close the task once confirmed.
+
+3. **Issue 90 — Create Search Functionality:** The team will complete the PR review, check for merge conflicts, and close the task if no issues are found.
+
+4. **AWS & Database Access:** The team will follow up with the DevSecOps and database teams to restore AWS credentials and resolve the missing database tables blocking multiple tasks.
+
+5. **Issue 149 — Fix Dev Deploy Pipeline (New Task):** The team will begin work on the new deployment pipeline task and notify leads if it is fully blocked by AWS access.
+
+6. **New Task Creation:** Leads will meet on Friday to review the backlog, create new tasks (including Agentic AI and data-related tasks), and assign available contributors. (Mustakim to share updated onboarding task structure by Friday; Sugandha to pull additional volunteers from data analytics and data engineering as needed)
+
+7. **Member Tracker Sheet:** The team will create a tracker spreadsheet for all GenAI members, their tasks, and activity status, to be used for async updates and inactive member reporting.
+
+</details>
+
+
 
 
 
