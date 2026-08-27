@@ -3328,10 +3328,74 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 
 
+***
+<details>
+<summary>Meeting- 08/26/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 26th August 2026 - 2:00pm PST
+
+## Attendees 
+
+- Abuzar
+- Aravind G
+- Kuwarpreet Singh
+- L Anu
+- Mustakim
+- Narayan
+- Rahul Mukesh
+- Riya Shah
+- Sameer Nagar
+- Srushti Shah
+- Satyam Kumar
+- Sugandha Agrawal
+- Vaibhav Vinay Ranashoor
+- Vaishnavi P
+- Veda Sahithi Bandi (Host)
 
 
+## Topics Discussed
+
+1. **GenAI Regression & AWS Access Keys:** All fixes for the GenAI regression were deployed last Thursday. The remaining blocker is that the GitHub Actions AWS access keys are expired and invalid, preventing any fixes from going live. The DevSecOps team member (Vijay) confirmed that access should already be provisioned for the team leads, but the team is still unable to access anything on the dashboard. Sugandha will escalate to Rashmi and another DevSecOps member (Dhara) to resolve this. A meeting with the DevSecOps team will be convened by Friday or sooner if possible to rotate the keys.
+
+2. **New Joinee Onboarding:** The new joinee task is being revamped; a PR is open and will be merged by end of day, with an announcement going out on Slack and WhatsApp.
+
+3. **BA Team Issue (GitHub Issue #22):** The BA team raised a blocker related to GenAI endpoints. Their architecture differs from the GenAI team's current setup, and they are pointing to different endpoints. Sugandha directed the team to review the BRD document attached to the issue for more context. Sugandha will connect the team with the BA team contact to facilitate direct discussion.
+
+4. **Issue 137 —** Generate Subject Optimization:* Task confirmed as complete and officially closed.
+
+5. **Issue 80 —** Testing:* No updates. Task remains blocked on AWS credential access.
+
+6. **Issue 92 —** Generate Answers Endpoint:* No new updates since last week. The prompt update PR has been merged. Further progress is blocked pending AWS Parameter Store access. The team continues with mock testing only.
+
+7. **Issue 149 —** Fix Dev Deploy Pipeline (New Task):* A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
+
+8. **Task Assignments — New and Ongoing Tasks:**
+
+	- Issue 149 - Fix Dev Deploy Pipeline: Work is in progress. A PR will be raised tomorrow; a member from data engineering flagged they need collaborator access to raise PRs directly and will fork the repo in the meantime. Two additional members volunteered and were assigned to this task.
+	
+	- Issue 153 - Architecture Documentation: A member with documentation experience volunteered to begin documenting the GenAI architecture, covering endpoints, models used, and key design decisions, after completing the new joinee task.
+	
+	- Issue 157 - Volunteer Matching - Fix Blocker (Issue 144 follow up): A member who completed issue 144 (baseline) was transitioned to this task to fix a known blocker in the volunteer matching functionality.
+	
+	- Issue 158 - Request Detail Accuracy & Token Usage Auditing: Two members volunteered and were assigned to these tasks.
+
+	- Issue 155 - Explore Warning/Emergency Functionality with Geospatial Team: Task described — involves sending alerts to people affected by emergencies or calamities. No volunteers at this time; left unassigned as a non-priority task.
 
 
+## Action Items
 
+1. **AWS Access Keys & GenAI Regression:** The team will follow up with the DevSecOps team (Vijay, Rashmi, Dhara) to rotate expired GitHub Actions AWS keys and unblock the regression deployment. A meeting will be convened by Friday. (Sugandha to escalate to Rashmi and Dhara; Mustakim and Sameer to join the meeting)
+
+2. *BA Team Issue #22:* The team will review the BRD document and user stories on GitHub Issue #22 and connect with the BA team contact to align on endpoint requirements. (Sugandha to facilitate introduction)
+
+3. *New Joinee Task Revamp:* The updated onboarding task PR will be merged by end of day and announced on Slack and WhatsApp. Agentic AI basics to be included. (Mustakim to merge PR and post announcement)
+
+4. *Fix Dev Deploy Pipeline:* The team will raise a PR by tomorrow (forking if collaborator access is not granted in time) and coordinate with leads to review and merge. (Sugandha to add Vaibhav to the GitHub repo as a collaborator)
+
+5. *Architecture Documentation:* The assigned member will begin documenting the GenAI architecture — models, endpoints, and design decisions — after completing the new joinee task and share a draft for review.
+
+6. *Token Usage Auditing & Request Detail Accuracy:* Assigned members will begin exploring these tasks and provide an update at the next weekly meeting.
 
 
