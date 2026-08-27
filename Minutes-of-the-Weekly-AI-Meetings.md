@@ -3369,9 +3369,9 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
         - Issue 80 — Testing:* No updates. Task remains blocked on AWS credential access.
 
-        - Issue 92 — Generate Answers Endpoint:* No new updates since last week. The prompt update PR has been merged. Further progress is blocked pending AWS Parameter Store access. The team continues with mock testing only.
+	- Issue 92 — Generate Answers Endpoint:* No new updates since last week. The prompt update PR has been merged. Further progress is blocked pending AWS Parameter Store access. The team continues with mock testing only.
 
-        - Issue 149 — Fix Dev Deploy Pipeline (New Task):* A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
+- Issue 149 — Fix Dev Deploy Pipeline (New Task):* A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
 
 8. **Task Assignments — New and Ongoing Tasks:**
 
