@@ -3363,13 +3363,15 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 3. **BA Team Issue (GitHub Issue #22):** The BA team raised a blocker related to GenAI endpoints. Their architecture differs from the GenAI team's current setup, and they are pointing to different endpoints. Sugandha directed the team to review the BRD document attached to the issue for more context. Sugandha will connect the team with the BA team contact to facilitate direct discussion.
 
-4. **Issue 137 —** Generate Subject Optimization:* Task confirmed as complete and officially closed.
+4. **Task Assignments — Current Tasks:**
 
-5. **Issue 80 —** Testing:* No updates. Task remains blocked on AWS credential access.
+       - Issue 137 — Generate Subject Optimization:* Task confirmed as complete and officially closed.
 
-6. **Issue 92 —** Generate Answers Endpoint:* No new updates since last week. The prompt update PR has been merged. Further progress is blocked pending AWS Parameter Store access. The team continues with mock testing only.
+       - Issue 80 — Testing:* No updates. Task remains blocked on AWS credential access.
 
-7. **Issue 149 —** Fix Dev Deploy Pipeline (New Task):* A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
+       - Issue 92 — Generate Answers Endpoint:* No new updates since last week. The prompt update PR has been merged. Further progress is blocked pending AWS Parameter Store access. The team continues with mock testing only.
+
+       - Issue 149 — Fix Dev Deploy Pipeline (New Task):* A new task was created to fix the broken deployment pipeline. The task was assigned to available members. If it is fully blocked by AWS access, the team lead is to be notified.
 
 8. **Task Assignments — New and Ongoing Tasks:**
 
