@@ -3416,54 +3416,54 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 ## Attendees 
 
-•⁠  ⁠Anusha Poojary
-•⁠  ⁠Aravind G
-•⁠  ⁠Harrishkumar
-•⁠  ⁠Mahita Kandala
-•⁠  ⁠Mustakim
-•⁠  ⁠Narayan
-•⁠  ⁠Riya Shah
-•⁠  ⁠Srushti Shah
-•⁠  ⁠Vaishnavi P
-•⁠  ⁠Veda Sahithi Bandi (Host)
+- Anusha Poojary
+- ⁠Aravind G
+- ⁠Harrishkumar
+- Mahita Kandala
+- ⁠Mustakim
+- ⁠Narayan
+- Riya Shah
+- ⁠Srushti Shah
+- Vaishnavi P
+- ⁠Veda Sahithi Bandi (Host)
 
 ## Topics Discussed
 
- 1.⁠ ⁠*New Joinee Task Updates:* The new joinee task was updated on Monday with five new missions. The team checked in with members currently assigned to the task. One member has completed mission one and is on mission two, expecting to finish by Tuesday or Wednesday. The team noted that Satyam Kumar's GitHub ID could not be located, indicating he may not yet have repository access. Members who completed the old onboarding task were encouraged to go through the updated version for a deeper understanding of the architecture.
+ 1.⁠ ⁠**New Joinee Task Updates:** The new joinee task was updated on Monday with five new missions. The team checked in with members currently assigned to the task. One member has completed mission one and is on mission two, expecting to finish by Tuesday or Wednesday. The team noted that Satyam Kumar's GitHub ID could not be located, indicating he may not yet have repository access. Members who completed the old onboarding task were encouraged to go through the updated version for a deeper understanding of the architecture.
 
- 2.⁠ ⁠*Task 228 — Organisation Analytics API (Data Engineering):* A member raised that they had completed task 228 locally but could not push to GitHub. After reviewing the task, the team clarified this is a data engineering task, not a GenAI task — it was an overlap. The member was advised to fork the repository and raise a PR, rather than waiting for push permissions. The team will convey the access issue to Sugandha and ensure the member is added to the data engineering WhatsApp group via the SC4 community. The member was also directed to join the data engineering team's 1 PM weekly meeting.
+ 2.⁠ ⁠**Task 228 — Organisation Analytics API (Data Engineering):** A member raised that they had completed task 228 locally but could not push to GitHub. After reviewing the task, the team clarified this is a data engineering task, not a GenAI task — it was an overlap. The member was advised to fork the repository and raise a PR, rather than waiting for push permissions. The team will convey the access issue to Sugandha and ensure the member is added to the data engineering WhatsApp group via the SC4 community. The member was also directed to join the data engineering team's 1 PM weekly meeting.
 
- 3.⁠ ⁠*GenAI Architecture Documentation:* Only one member was initially assigned to this task. Anusha Poojary and Aravind G both volunteered and were added. The three assignees agreed to coordinate on Slack and divide the work. The team emphasised that API documentation is urgently needed, as Sugandha has also been requesting it.
+ 3.⁠ ⁠**GenAI Architecture Documentation:** Only one member was initially assigned to this task. Anusha Poojary and Aravind G both volunteered and were added. The three assignees agreed to coordinate on Slack and divide the work. The team emphasised that API documentation is urgently needed, as Sugandha has also been requesting it.
 
- 4.⁠ ⁠*Fix Dev Deploy Pipeline — Closed:* This task was confirmed as resolved and closed. The issue was marked closed on the Kanban board.
+ 4.⁠ ⁠**Fix Dev Deploy Pipeline — Closed:** This task was confirmed as resolved and closed. The issue was marked closed on the Kanban board.
 
- 5.⁠ ⁠*Volunteer Matching — Blocker Update:* The team shared a detailed update: the matcher blocker is related to requestId lookup failing because the REQ_ID column in the dataset has mostly empty values, while values exist only in the requestId column. The matcher functions currently rely on REQ_ID lookup. Two approaches are being explored to resolve this. The team noted the empty columns are likely due to the database still being restructured; data population is expected to begin soon. Mahita was assigned to assist with this task. The team was asked to post findings as a comment under the issue on GitHub.
+ 5.⁠ ⁠**Volunteer Matching — Blocker Update:** The team shared a detailed update: the matcher blocker is related to requestId lookup failing because the REQ_ID column in the dataset has mostly empty values, while values exist only in the requestId column. The matcher functions currently rely on REQ_ID lookup. Two approaches are being explored to resolve this. The team noted the empty columns are likely due to the database still being restructured; data population is expected to begin soon. Mahita was assigned to assist with this task. The team was asked to post findings as a comment under the issue on GitHub.
 
- 6.⁠ ⁠*Token Usage Audit:* The team is working on building a utility file for token usage tracking and will provide an update along with documentation soon.
+ 6.⁠ ⁠**Token Usage Audit:** The team is working on building a utility file for token usage tracking and will provide an update along with documentation soon.
 
- 7.⁠ ⁠*Predict Category Endpoint (Issue 94) — AWS Access Update:* The task remains blocked for most team members due to AWS access not being fully provisioned. Only two leads currently have AWS access. Aravind confirmed he has AWS access and has already tested the predict category endpoint twice across two iterations — once when it was not working, and again after it was updated in July. Results were submitted as PDFs in the testing task. Aravind offered to test specific functionality on behalf of the team and will coordinate with the team lead via Slack.
+ 7.⁠ ⁠**Predict Category Endpoint (Issue 94) — AWS Access Update:** The task remains blocked for most team members due to AWS access not being fully provisioned. Only two leads currently have AWS access. Aravind confirmed he has AWS access and has already tested the predict category endpoint twice across two iterations — once when it was not working, and again after it was updated in July. Results were submitted as PDFs in the testing task. Aravind offered to test specific functionality on behalf of the team and will coordinate with the team lead via Slack.
 
- 8.⁠ ⁠*Issue 156 Removed:* Issue 156 was removed from the project board as it is no longer relevant.
+ 8.⁠ *⁠*Issue 156 Removed:** Issue 156 was removed from the project board as it is no longer relevant.
 
-10.⁠ ⁠*Communication:* The team reiterated preference for Slack over WhatsApp for task coordination. A dedicated Slack channel exists for the AI team and should be used for updates and direct messages.
+10.⁠ ⁠**Communication:** The team reiterated preference for Slack over WhatsApp for task coordination. A dedicated Slack channel exists for the AI team and should be used for updates and direct messages.
 
 ---
 
 ## Action Items
 
- 1.⁠ ⁠*New Joinee Task:* Assigned members to complete the updated missions and report back. 
+ 1.⁠ ⁠**New Joinee Task:** Assigned members to complete the updated missions and report back. 
 
- 2.⁠ ⁠*Task 228 — Organisation Analytics API:* Fork the data engineering repo and raise a PR. (Mustakim to inform Sugandha of the access issue and get the member added to the Data Engineering WhatsApp group)
+ 2.⁠ ⁠**Task 228 — Organisation Analytics API:** Fork the data engineering repo and raise a PR. (Mustakim to inform Sugandha of the access issue and get the member added to the Data Engineering WhatsApp group)
 
- 3.⁠ ⁠*GenAI Architecture Documentation:* Team to begin documenting APIs, endpoints, models used, and architecture components. Assignees to coordinate on Slack and divide the work. 
+ 3.⁠ ⁠**GenAI Architecture Documentation:** Team to begin documenting APIs, endpoints, models used, and architecture components. Assignees to coordinate on Slack and divide the work. 
 
- 4.⁠ ⁠*Volunteer Matching:* Vaishnavi to post a comment on the GitHub issue with current findings and proposed approaches. Mahita to assist once available. Team to recheck REQ_ID column once database repopulation begins.
+ 4.⁠ ⁠**Volunteer Matching:** Vaishnavi to post a comment on the GitHub issue with current findings and proposed approaches. Mahita to assist once available. Team to recheck REQ_ID column once database repopulation begins.
 
- 5.⁠ ⁠*Token Usage Audit:* Narayan and Srushti to complete the utility file and share an update with supporting documentation.
+ 5.⁠ ⁠**Token Usage Audit:** Narayan and Srushti to complete the utility file and share an update with supporting documentation.
 
- 6.⁠ ⁠*Predict Category Endpoint:* Aravind to ping the team lead on Slack for any further testing coordination. Leads to continue working on expanding AWS access to other team members.
+ 6.⁠ ⁠**Predict Category Endpoint:** Aravind to ping the team lead on Slack for any further testing coordination. Leads to continue working on expanding AWS access to other team members.
 
- 7.⁠ ⁠*New Issue Creation:* Mustakim to create new issues based on recent meetings and notify Veda via WhatsApp for task assignment to currently unassigned members.
+ 7.⁠ ⁠**New Issue Creation:** Mustakim to create new issues based on recent meetings and notify Veda via WhatsApp for task assignment to currently unassigned members.
 
 </details>
 
