@@ -3400,6 +3400,9 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 6. **Token Usage Auditing & Request Detail Accuracy:** Assigned members will begin exploring these tasks and provide an update at the next weekly meeting.
 
+</details>
+
+
 
 
 
@@ -3462,4 +3465,5 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
  7.⁠ ⁠*New Issue Creation:* Mustakim to create new issues based on recent meetings and notify Veda via WhatsApp for task assignment to currently unassigned members.
 
+</details>
 
