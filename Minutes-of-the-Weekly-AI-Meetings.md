@@ -3443,7 +3443,7 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
  7.⁠ ⁠**Predict Category Endpoint (Issue 94) — AWS Access Update:** The task remains blocked for most team members due to AWS access not being fully provisioned. Only two leads currently have AWS access. Aravind confirmed he has AWS access and has already tested the predict category endpoint twice across two iterations — once when it was not working, and again after it was updated in July. Results were submitted as PDFs in the testing task. Aravind offered to test specific functionality on behalf of the team and will coordinate with the team lead via Slack.
 
- 8.⁠ *⁠*Issue 156 Removed:** Issue 156 was removed from the project board as it is no longer relevant.
+ 8.⁠ **Issue 156 Removed:** Issue 156 was removed from the project board as it is no longer relevant.
 
 10.⁠ ⁠**Communication:** The team reiterated preference for Slack over WhatsApp for task coordination. A dedicated Slack channel exists for the AI team and should be used for updates and direct messages.
 
