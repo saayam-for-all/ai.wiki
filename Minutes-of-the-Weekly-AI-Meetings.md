@@ -3467,3 +3467,100 @@ Generate Subject Optimization: Updates were shared on the Generate Subject optim
 
 </details>
 
+
+
+
+
+
+
+***
+<details>
+<summary>Meeting- 09/09/2026</summary>
+<br>
+
+***
+## Date and Time: Wednesday 9th September 2026 - 2:00pm PST
+
+## Attendees 
+
+- Aarzoo Bansal
+- ⁠Abuzar
+- Ajith Kanumuri
+- Aravind Gudikandula
+- ⁠Kalyan
+- ⁠L Anu
+- ⁠Mahita Kandala
+- Mustakim
+- ⁠Narayan Anantha Krishnan
+- ⁠Pallavi Gandi
+- ⁠Piyusha Khune
+- ⁠Purnendu Kale
+- Rahul Mukesh
+- Riya Shah
+- ⁠Sameer Nagar
+- Sathyapal Reddy
+- Satyam Kumar
+- Srushti Shah
+- Sugandha Agrawal
+- ⁠Vaibhav
+- Vaishnavi P
+- Veda Sahithi Bandi (Host)
+- Venkata Naveen Chava
+
+## Topics Discussed
+
+ 1.⁠ *⁠*GenAI Team Tracker:** The team was reminded about the GenAI Team Tracker, which was created to monitor member status and participation. The team was directed to use the "How to Use" tab to understand what fields to populate and what status updates to make. The link will be shared in the WhatsApp group and Slack for easy access.
+
+ 2.⁠ ⁠**New Member Onboarding:** Two members completed the new joinee task and are ready for new assignments. One member is on Mission 2 and encountered an issue; another team member offered to help via WhatsApp or Slack. Satyam Kumar now has GitHub access confirmed. Venkata Naveen Chava, joining from the data engineering team, was granted GitHub access during the meeting and assigned to the new joinee task. Piyusha, having completed the new joinee task, requested a new assignment. Sathyapal Reddy, also from data engineering, confirmed familiarity with LLMs and will skip the onboarding task; he submitted the GitHub access form during the meeting and Sugandha will add him to the repo. Members from other teams must fill the GitHub access form specifically for the GenAI team before being assigned.
+
+ 3.⁠ ⁠**Search Functionality (Issue 190):** Two new issues were created for the search functionality feature. The task involves building a static search across volunteer and request IDs on the web app, as well as a GenAI-powered search layer to handle broader queries. The task has wide scope and involves collaboration across teams. Piyusha and Abuzar were assigned to this task.
+
+ 4.⁠ ⁠**Geospatial Emergency Warning Task (Issue 191):** This is a collaboration with the geospatial team to send floating warning notifications to web app users whose geolocation falls within an emergency zone. Mahita was assigned to this task in addition to her existing volunteer matching work. Sathyapal Reddy also expressed interest and will be assigned once GitHub access is confirmed.
+
+ 5.⁠ ⁠**MCP Evaluation Spike:** Riya volunteered to take up the MCP evaluation spike task. A PR is already open for reference. Riya was assigned and will reach out if she needs help.
+
+ 6.⁠ ⁠**GenAI Architecture Documentation:** The team shared a draft comment on the GitHub issue and invited feedback before raising a PR. Riya will review it and respond by the next day. Mustakim is also reviewing the documentation and will share input on what needs to be covered. After the main task call, Sugandha outlined the goal: covering the full architecture component-by-component, including all microservices, APIs, and the reasons behind key design decisions.
+
+ 7.⁠ ⁠**Volunteer Matching — Blocker Update:** The RecID column in the database is still showing empty values, meaning the first blocker is unresolved. Sameer indicated the request ID issue has been mostly addressed after coordination with the data team and will confirm and share details. Vaishnavi will follow up directly with Sameer. On the second blocker, Mahita completed the normalization of volunteer statuses — active, available, and open are treated as eligible — and is now moving on to the caching blocker.
+
+ 8.⁠ ⁠**Token Usage Audit:** The team raised a PR including a full usage report viewable via a link. A second team member reviewed it and confirmed it looks ready to merge. The team was reminded to assign reviewers to PRs to ensure they are noticed and actioned promptly.
+
+ 9.⁠ ⁠**Request Detail Accuracy:** Limited progress was made on this task, as the assigned member was focused on the token usage audit. A second member was assigned to this task to move it forward.
+
+10.⁠ ⁠**Model Routing (New Task):** A new task will be created to explore smart model routing — if the current model goes down, the system should automatically fall back to an alternate model. A team member is being assigned to this task post-meeting.
+
+11.⁠ ⁠**Lambda & API Updates:** Mustakim shared infrastructure updates post-meeting: there is a duplicate Grok API branch that is currently unused and needs to be resolved, the Predict Category Lambda function needs its memory allocation increased from 128 MB to 512 MB due to occasional hanging, and emergency contact data is currently hard-coded in the codebase rather than stored in S3 or the database. These findings will be documented for Sugandha's review.
+
+12.⁠ ⁠**Timesheets & Attendance:** Sugandha strongly emphasized the importance of filling timesheets regularly and attending meetings. Members were reminded that without a record of contribution, the team is unable to provide reference letters or background verification. If a member needs to take leave, they should notify Mustakim or post a note in the group chat. The team's rules around contribution tracking are being made stricter going forward.
+
+
+## Action Items
+
+ 1.⁠ ⁠**GenAI Team Tracker:** Team to update their status in the tracker and add their Gmail IDs. (Team to use the How to Use tab for guidance; link to be shared in WhatsApp group and Slack)
+
+ 2.⁠ ⁠**New Joinee Task:** Members who completed the task to be assigned to new tasks. Rahul to connect with Riya for help on Mission 2. (Venkata Naveen Chava and Sathyapal Reddy to complete GitHub access setup before task assignment)
+
+ 3.⁠ ⁠**Search Functionality (Issue 190):** Piyusha and Abuzar to begin working on the static search and GenAI search features, using the issue descriptions as a starting point. (Team to reach out to Mustakim if they need guidance)
+
+ 4.⁠ ⁠**Geospatial Emergency Warning Task (Issue 191):** Mahita to begin exploring this task alongside the volunteer matching work. (Sathyapal Reddy to be assigned once GitHub access is confirmed by Sugandha)
+
+ 5.⁠ ⁠**MCP Evaluation Spike:** Riya to begin exploring the task using the existing PR as reference and to reach out to the team if she needs more assignees.
+
+ 6.⁠ ⁠**GenAI Architecture Documentation:** Riya to review the draft and respond by the next day. Mustakim to share feedback on coverage gaps. (Aravind to raise a PR once revisions are confirmed)
+
+ 7.⁠ ⁠**Volunteer Matching:** Vaishnavi to follow up with Sameer on the RecID/RequestID status. Mahita to continue working on the caching blocker after completing the status normalization fix.
+
+ 8.⁠ ⁠**Token Usage Audit:** PR to be reviewed and merged. (Team to assign reviewers to all PRs going forward to avoid them being overlooked)
+
+ 9.⁠ ⁠**Request Detail Accuracy:** Narayan assigned to take this task forward and provide an update at the next meeting.
+
+10.⁠ ⁠**Model Routing:** Mustakim to create a new task and assign it to the relevant team member post-meeting.
+
+11.⁠ ⁠**Lambda & API Updates:** Mustakim to document the Grok API duplication, Predict Category memory allocation fix, and emergency contact data storage issue, and share with Sugandha for review and next steps.
+
+12.⁠ ⁠**Zoom Link & Access Form:** Mustakim to ensure the Zoom link and GitHub access form link are available in the team description for future use.
+
+13.⁠ ⁠**Timesheets:** All members to keep timesheets updated regularly. Members taking leave to notify the team in advance via WhatsApp group or Slack.
+
+
+</details>
