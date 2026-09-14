@@ -1,12 +1,3 @@
-## GenAI Team Leads
-
-Candidates can refer to this page for the GenAI team's current leads, including when filling in supervisor details on the supervisor portal.
-
-- **Sameer Nagar**
-- **Mustakim Shikalgar**
-
----
-
 Welcome to the ai wiki!
 
 Our Generative AI micro service uses all the previous historical data about the requests served and also comes up with a good prompt to interact with the latest generative AI tools/services like ChatGPT, BARD etc to come up with the helpful content that would be shown to the requestor of help and/or to the volunteers who are helping the requestor of the help.
