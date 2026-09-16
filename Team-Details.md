@@ -7,4 +7,4 @@ Candidates can refer to this page for the GenAI team's current leads.
 
 ## Confidant
 
-- **Sugandha Agrawal**
+- **Sugandha Agrawal**, Director of Engineering
