@@ -18,6 +18,7 @@ It is not on the critical path of a help request. The Request microservice owns 
 
 - Requirements of Gen AI, on this wiki, which carries the originating P0 and P1 requirements
 - Generative AI Life Cycle, on this wiki, which records the approach taken during the 2024 planning phase
+- [GenAI Integration Reference](https://github.com/saayam-for-all/ai/wiki/GenAI-Integration-Reference), the as-built reference for the platform and this microservice: every API and what it can do, every endpoint with its request and response shape, the cross-team contracts, and the open risks
 - The Use Cases document in the Docs repository wiki
 - *Help Request Categories For 1.0 MVP* and *1.0 MVP Help Categories Use Cases*, maintained by the Business Analysis team
 
