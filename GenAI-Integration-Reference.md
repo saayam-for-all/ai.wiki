@@ -1,8 +1,8 @@
 # GenAI Integration Reference
 
-*Architecture and integration reference · dev @ 6bb5835 · 1 October 2026*
+*Architecture and integration reference · dev @ e1cd34c · 6 October 2026*
 
-The complete Saayam platform architecture and the Generative AI microservice it contains: every API, every route and what each one can do, every GenAI endpoint with its request and response shape, every cross-team contract, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `6bb5835`, not from prior documentation. **Supersedes the Saayam Architecture Survey of 8 September and the GenAI Architecture Specification v3.**
+The complete Saayam platform architecture and the Generative AI microservice it contains: every API, every route and what each one can do, every GenAI endpoint with its request and response shape, every cross-team contract, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `e1cd34c`, not from prior documentation. **Supersedes the Saayam Architecture Survey of 8 September and the GenAI Architecture Specification v3.**
 
 | APIs | Platform routes | Lambdas | GenAI methods | No authorizer | GenAI writes |
 | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Four things material to integrators have changed in the sixteen days since. They
 | `predict_category` memory 128 MB → 512 MB | by 22 Sep | Cold start no longer dominates. The survey's zero-headroom finding is resolved |
 | `predict_category` timeout 3 s → 10 s | 24 Sep | The function was reaching its ceiling exactly; it now has headroom for a full taxonomy descent |
 | Token accounting consolidated and logged, PR #189 | 22 Sep | All four model-backed services now emit structured usage. Previously one did, and discarded it |
+| Emergency numbers moved to S3, PR #202 | 5 Oct | Dataset expanded from 73 countries to 249 and now loads from S3 with the bundled copy as fallback. Test suite 348 to 409 |
 | Automatic model fallback merged, PR #199 | 26 Sep | Removed the retired `gemini-2.0-flash` and moved the model chain into `config/model_routing.json`. Applies to classification only |
 | Second CI pipeline merged, PR #187 | 11 Sep | A second deploy path exists alongside the original. See §13 |
 
@@ -260,7 +261,7 @@ The split is why `lambda_function.py` carries two response helpers. It is not a 
 
 ## §8 Endpoint reference
 
-*Request and response shapes read from `lambda_function.py` on `dev` at `6bb5835`. Status codes are as the handler sets them; see §7 for which reach the caller.*
+*Request and response shapes read from `lambda_function.py` on `dev` at `e1cd34c`. Status codes are as the handler sets them; see §7 for which reach the caller.*
 
 ### `POST` `/v1/genai/predict_category_api`
 
@@ -560,19 +561,27 @@ Answer generation is governed by a shared instruction block in `utils/prompts.py
 
 ### Emergency contacts: coverage is uneven, and that shapes the contract
 
-The dataset covers **73 countries** and ships inside the deployment package. Emergency numbers change perhaps once a decade, and the cost of being wrong is measured in lives, so generation is confined to offline dataset preparation where a person verifies each number and citation before it is committed.
+The dataset covers **249 countries and territories**. Emergency numbers change perhaps once a decade, and the cost of being wrong is measured in lives, so generation is confined to offline dataset preparation where a person verifies each number and citation before it is committed.
 
-| Service | Countries covered | of 73 |
+**Since PR #202 the dataset is read from S3**, at `s3://saayam-virginia-public/emergency_contact.json`, with the copy bundled in the deployment package as the fallback. The two are pinned together by a test, so the bundled file is a byte-identical backup rather than a second source. S3 is read once per container on its first request, with a one-second connect and read timeout and a single attempt, so an unreachable S3 costs about a second against the function's three-second budget. An S3 file that does not cover every country the bundled copy covers is rejected and the bundled copy answers, so S3 cannot drop a country's number on its own. When the two differ, the service logs both SHA-256 digests on one line for a CloudWatch metric filter to alert on.
+
+| Service | Countries covered | of 249 |
 | --- | --- | --- |
-| police | 73 | 100% |
-| ambulance | 73 | 100% |
-| fire | 73 | 100% |
-| general_emergency | 15 | 21% |
-| suicide_helpline | **2** | 3% |
-| disaster_management | 1 | 1% |
-| women_helpline | 1 | 1% |
+| police | 240 | 96% |
+| fire | 238 | 96% |
+| ambulance | 236 | 95% |
+| general_emergency | 189 | 76% |
+| general_emergency_alternate | 26 | 10% |
+| traffic_police | 19 | 8% |
+| coastguard | 10 | 4% |
+| disaster_management | 9 | 4% |
+| suicide_helpline | **5** | 2% |
+| gendarmerie | 5 | 2% |
+| women_helpline | 4 | 2% |
+| child_helpline | 2 | 1% |
+| gas_leak | 1 | <1% |
 
-**Fallback never crosses a border.** Where a country has no entry for the requested service, the resolver falls back to that country's own general line and flags it. Because a general line exists for only 15 countries, it falls back again to the country's police number, which is present for all 73, so fallback succeeds everywhere. A service not modelled at all returns nothing rather than a substitute; an unresolvable country returns 404. The original defect behind issue #146 showed United States numbers to users in India, and the principle from that ticket is that missing jurisdiction-specific data must not cross international borders.
+**Fallback never crosses a border.** Where a country has no entry for the requested service, the resolver falls back to that country's own general line and flags it. A general line now exists for 189 of 249 countries, and where it does not the resolver falls back again to the police number, present for 240, so fallback still succeeds almost everywhere. Before PR #202 a general line existed for only 15 of 73 countries, so most fallbacks resolved to police; that is now the exception rather than the rule. A service not modelled at all returns nothing rather than a substitute; an unresolvable country returns 404. The original defect behind issue #146 showed United States numbers to users in India, and the principle from that ticket is that missing jurisdiction-specific data must not cross international borders.
 
 The practical consequence is stated in §8: a request for a crisis line resolves to a dedicated number in two countries and to the police number, flagged, everywhere else. Closing that gap needs researched, human-verified numbers with citations for each country. It cannot be closed by generation.
 
@@ -701,7 +710,7 @@ Measured volume is far below both. `predict_category` recorded **278 invocations
 
 ### Test suite
 
-**348 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **68.59%**.
+**409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **68.59%**.
 
 ## §13 Build and deployment
 
@@ -745,7 +754,7 @@ Including the `source` field, whose purpose is to establish that an organisation
 Eight category prompts tell the model to include "911 for US, 112 for EU, or location-specific" emergency numbers, while the shared instruction block five lines above forbids outputting phone numbers at all. A model that cannot determine the country falls back to one of the two named defaults, which is the cross-border hazard #146 exists to prevent. Emergency Contacts already solves this from a verified dataset with no model on the path; the prompt layer routes around it. See §9.
 
 **R14 — The new fallback chain reaches only one of four services**  
-PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `6bb5835`.
+PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `e1cd34c`.
 
 **R5 — Two unowned routes serve year-old code on the shared quota**  
 `predict_categories` and `generate_answer` reach `groqapi`. They are live, authenticated, in this team's namespace, outside this team's deployments, and they consume the same free-tier rate limit the live services depend on.
@@ -759,8 +768,8 @@ The form accepts twelve languages and classification handles them. Subject gener
 **R9 — A 429 is not distinguished from any other failure**  
 The per-minute token ceiling binds at roughly two concurrent help requests. When it is reached the provider returns 429, and no service tells that apart from an outage, a bad request or an empty answer. The first time real traffic arrives, the symptom will look like a general failure.
 
-**R10 — Crisis line coverage is 2 of 73 countries**  
-Correct behaviour under the no-cross-border rule, but it places an obligation on every client to label a fallback as a general emergency line. That obligation is not currently written into any client contract. Tracked in issue #146.
+**R10 — Crisis line coverage is 5 of 249 countries**  
+PR #202 expanded the dataset from 73 countries to 249, but `suicide_helpline` went from 2 entries to 5, so the share fell from 3% to 2%. Nearly every crisis line request still resolves to a general emergency or police number flagged `is_fallback`. Correct under the no-cross-border rule, but it obliges every client to present a fallback as a general emergency line rather than a dedicated helpline, and that obligation is still not written into any client contract. Tracked in issue #146.
 
 **R11 — Plaintext provider keys in Lambda environment variables**  
 Read by no code, outside the rotation, readable by anyone with `lambda:GetFunctionConfiguration`. Deleting them is safe; if any matches the live key it must also be rotated, and hiding it now does not un-expose it.
@@ -780,9 +789,9 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 
 | Source | What it establishes | Date |
 | --- | --- | --- |
-| dev @ 6bb5835 | Request and response shapes, error codes, taxonomy counts, transcript bounds, model names and temperatures, contract fields, import structure | 24 Sep 2026 |
+| dev @ e1cd34c | Request and response shapes, error codes, taxonomy counts, transcript bounds, model names and temperatures, contract fields, import structure | 24 Sep 2026 |
 | genai-api OAS 3 export with API Gateway extensions | Every route, method, integration type, integration response mapping, authorizer and target ARN | 8 Sep 2026 |
-| services/emergency_numbers.json | 73 countries, per-service coverage counts | 24 Sep 2026 |
+| services/emergency_numbers.json | 249 countries, per-service coverage counts, measured after PR #202 | 6 Oct 2026 |
 | Groq console | Free tier, rate limits per model, usage and spend by model, API key inventory | 22 Sep 2026 |
 | Lambda console, predict_category | Handler, memory, runtime, architecture, package size, layers. Timeout raised to 10 s on 24 Sep, after this reading | 22 Sep 2026 |
 | Lambda console, other four functions | Handler, memory, timeout, environment variables. Confirmed unchanged since by the function owner on 24 Sep | 8 Sep 2026 |
@@ -800,4 +809,4 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 
 ---
 
-*Compiled from `saayam-for-all/ai` at `dev` commit `6bb5835`, the genai-api OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Companion to the Saayam Architecture Survey of 8 September 2026, which covers the platform-wide routing, authorisation and function estate this document assumes.*
+*Compiled from `saayam-for-all/ai` at `dev` commit `e1cd34c`, the genai-api OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Companion to the Saayam Architecture Survey of 8 September 2026, which covers the platform-wide routing, authorisation and function estate this document assumes.*

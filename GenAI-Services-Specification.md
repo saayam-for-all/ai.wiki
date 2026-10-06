@@ -90,8 +90,8 @@ Results are currently generated rather than looked up in a verified dataset. Gro
 | --- | --- |
 | Input | Coordinates, or a location string, plus the requested service and language |
 | Output | Emergency numbers in dialable and display form, with the source and a fallback flag |
-| Processing | Resolve location to country, then look up a static dataset. No model call is on this path |
-| Dependencies | Static dataset in the deployment package; geocoding services when the caller sends no coordinates |
+| Processing | Resolve location to country, then look up a versioned dataset. No model call is on this path |
+| Dependencies | Versioned dataset in S3, with the bundled copy as fallback; geocoding services when the caller sends no coordinates |
 
 Design detail is in Emergency Contacts Design.
 
