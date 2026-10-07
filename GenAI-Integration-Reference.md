@@ -1,8 +1,8 @@
 # GenAI Integration Reference
 
-*Architecture and integration reference · dev @ e1cd34c · 6 October 2026*
+*Architecture and integration reference · dev @ 96430c6 · 7 October 2026*
 
-The complete Saayam platform architecture and the Generative AI microservice it contains: every API, every route and what each one can do, every GenAI endpoint with its request and response shape, every cross-team contract, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `e1cd34c`, not from prior documentation. **Supersedes the Saayam Architecture Survey of 8 September and the GenAI Architecture Specification v3.**
+The complete Saayam platform architecture and the Generative AI microservice it contains: every API, every route and what each one can do, every GenAI endpoint with its request and response shape, every cross-team contract, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `96430c6`, not from prior documentation. **Supersedes the Saayam Architecture Survey of 8 September and the GenAI Architecture Specification v3.**
 
 | APIs | Platform routes | Lambdas | GenAI methods | No authorizer | GenAI writes |
 | --- | --- | --- | --- | --- | --- |
@@ -42,6 +42,7 @@ Four things material to integrators have changed in the sixteen days since. They
 | `predict_category` memory 128 MB → 512 MB | by 22 Sep | Cold start no longer dominates. The survey's zero-headroom finding is resolved |
 | `predict_category` timeout 3 s → 10 s | 24 Sep | The function was reaching its ceiling exactly; it now has headroom for a full taxonomy descent |
 | Token accounting consolidated and logged, PR #189 | 22 Sep | All four model-backed services now emit structured usage. Previously one did, and discarded it |
+| MCP evaluation spike merged, PR #205 | 7 Oct | Written go/no-go for issue #161: not now for session or context management. Isolated POC under `mcp_poc/`, outside the deployment package. Coverage reached 91.18% |
 | Emergency numbers moved to S3, PR #202 | 5 Oct | Dataset expanded from 73 countries to 249 and now loads from S3 with the bundled copy as fallback. Test suite 348 to 409 |
 | Automatic model fallback merged, PR #199 | 26 Sep | Removed the retired `gemini-2.0-flash` and moved the model chain into `config/model_routing.json`. Applies to classification only |
 | Second CI pipeline merged, PR #187 | 11 Sep | A second deploy path exists alongside the original. See §13 |
@@ -261,7 +262,7 @@ The split is why `lambda_function.py` carries two response helpers. It is not a 
 
 ## §8 Endpoint reference
 
-*Request and response shapes read from `lambda_function.py` on `dev` at `e1cd34c`. Status codes are as the handler sets them; see §7 for which reach the caller.*
+*Request and response shapes read from `lambda_function.py` on `dev` at `96430c6`. Status codes are as the handler sets them; see §7 for which reach the caller.*
 
 ### `POST` `/v1/genai/predict_category_api`
 
@@ -710,7 +711,7 @@ Measured volume is far below both. `predict_category` recorded **278 invocations
 
 ### Test suite
 
-**409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **68.59%**.
+**409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **91.18%**, measured by CI on 7 October. It was 68.59% as recently as 22 September; the tests that arrived with the S3 migration and the MCP spike closed the gap.
 
 ## §13 Build and deployment
 
@@ -727,7 +728,7 @@ The newer pipeline adds build, Bandit SAST, pytest with coverage, flake8, a code
 
 > **⚠️ Three things about the newer pipeline that matter to anyone reading its red X**
 >
-> **It enforces 90% coverage on `dev` and `main`, which is correct.** That is the organisation's standard, set out in the DevSecOps CI/CD proposal: `test` takes code with no approvals and no coverage bar, `dev` requires two reviews and 90% coverage, and `main` is leads only. The gate matches policy. The repository does not: coverage is 68.59%, so every pull request into `dev` fails it. The work is raising coverage or agreeing a dated exemption, not moving the line.
+> **It enforces 90% coverage on `dev` and `main`, which is correct.** That is the organisation's standard, set out in the DevSecOps CI/CD proposal: `test` takes code with no approvals and no coverage bar, `dev` requires two reviews and 90% coverage, and `main` is leads only. The gate matches policy, and **as of 7 October the repository meets it**: CI reports 91.18% over 409 tests, and pull requests into `dev` now pass the check that every one of them previously failed. Coverage was 68.59% on 22 September, so this is recent and it can slip back; the gate is worth leaving exactly where it is.
 >
 > **Its deploy job has never executed.** On a `dev` push the build is cancelled; on a pull request it fails the gate and the deploy is skipped. So `ai-app-dev` has never been created and nothing has been deployed by it. The naming is deliberate rather than accidental: `ai-app-<branch>` implements the branch-per-environment model the DevSecOps standard assumes. It is half-built, not wrong, because no API Gateway stage points at it and no production stage exists.
 >
@@ -754,7 +755,7 @@ Including the `source` field, whose purpose is to establish that an organisation
 Eight category prompts tell the model to include "911 for US, 112 for EU, or location-specific" emergency numbers, while the shared instruction block five lines above forbids outputting phone numbers at all. A model that cannot determine the country falls back to one of the two named defaults, which is the cross-border hazard #146 exists to prevent. Emergency Contacts already solves this from a verified dataset with no model on the path; the prompt layer routes around it. See §9.
 
 **R14 — The new fallback chain reaches only one of four services**  
-PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `e1cd34c`.
+PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `96430c6`.
 
 **R5 — Two unowned routes serve year-old code on the shared quota**  
 `predict_categories` and `generate_answer` reach `groqapi`. They are live, authenticated, in this team's namespace, outside this team's deployments, and they consume the same free-tier rate limit the live services depend on.
@@ -789,14 +790,14 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 
 | Source | What it establishes | Date |
 | --- | --- | --- |
-| dev @ e1cd34c | Request and response shapes, error codes, taxonomy counts, transcript bounds, model names and temperatures, contract fields, import structure | 24 Sep 2026 |
+| dev @ 96430c6 | Request and response shapes, error codes, taxonomy counts, transcript bounds, model names and temperatures, contract fields, import structure | 24 Sep 2026 |
 | genai-api OAS 3 export with API Gateway extensions | Every route, method, integration type, integration response mapping, authorizer and target ARN | 8 Sep 2026 |
 | services/emergency_numbers.json | 249 countries, per-service coverage counts, measured after PR #202 | 6 Oct 2026 |
 | Groq console | Free tier, rate limits per model, usage and spend by model, API key inventory | 22 Sep 2026 |
 | Lambda console, predict_category | Handler, memory, runtime, architecture, package size, layers. Timeout raised to 10 s on 24 Sep, after this reading | 22 Sep 2026 |
 | Lambda console, other four functions | Handler, memory, timeout, environment variables. Confirmed unchanged since by the function owner on 24 Sep | 8 Sep 2026 |
 | CloudWatch metrics, 3 months | 278 invocations, duration distribution, error count, success rate, throttles, concurrency. **Covers the period when the timeout was 3 s** | 22 Sep 2026 |
-| GitHub Actions run 34642689502 | Coverage 68.59%, 327 tests passing, the 90% gate failing | 11 Sep 2026 |
+| GitHub Actions run 37576730013 | Coverage 91.18%, 409 tests passing, the 90% gate met | 7 Oct 2026 |
 | Google Gemini deprecation page | `gemini-2.0-flash` shutdown 1 June 2026; `gemini-2.5-flash` no announced shutdown | 22 Sep 2026 |
 | Local merge-tree test run | 327 tests passed with #189 applied to dev; the suite is now 348 | 22 Sep 2026 |
 
@@ -809,4 +810,4 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 
 ---
 
-*Compiled from `saayam-for-all/ai` at `dev` commit `e1cd34c`, the genai-api OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Companion to the Saayam Architecture Survey of 8 September 2026, which covers the platform-wide routing, authorisation and function estate this document assumes.*
+*Compiled from `saayam-for-all/ai` at `dev` commit `96430c6`, the genai-api OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Companion to the Saayam Architecture Survey of 8 September 2026, which covers the platform-wide routing, authorisation and function estate this document assumes.*
