@@ -652,6 +652,20 @@ Both are fetched with decryption enabled. Every client is constructed with its k
 >
 > Three functions still carry Groq and Gemini keys as environment variables. **No code reads them**, verified across every client construction site. They are leftovers from the Parameter Store migration, they sit where anyone holding `lambda:GetFunctionConfiguration` can read them, and they are outside the rotation, so rotating the parameters does not touch them. They should be deleted and the keys rotated.
 
+### Non-credential configuration
+
+Since PR #202 the Emergency Contacts path reads three environment variables, none of them secret. Defaults apply when they are unset, so the service works without any of them being configured.
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| EMERGENCY_CONTACTS_S3_BUCKET | saayam-virginia-public | Bucket holding the emergency dataset |
+| EMERGENCY_CONTACTS_S3_KEY | emergency_contact.json | Object key for the dataset |
+| AWS_REGION | us-east-1 | Region for the S3 client |
+
+> **⚠️ Check for superseded variables on the function**
+>
+> An earlier survey found `EMERGENCY_NUMBERS_BUCKET` and `EMERGENCY_NUMBERS_KEY` set on `emergency_number_api` and read by no code. The new variables use different names, so if the old pair is still present it remains dead, and the new pair may be unset and silently running on defaults. Worth one look at the function's configuration.
+
 ### Models
 
 | Where | Model | Temperature | Note |
@@ -746,7 +760,7 @@ Bandit and flake8 both carry `continue-on-error: true`, so the security and lint
 Both return an empty list, and the client renders both as "General". A total provider outage and a genuinely unclassifiable request produce identical bytes on the wire, and nothing alerts. This is why the August incident ran for weeks before a human noticed. Monitoring that separates the two is a requirement not yet met.
 
 **R3 — Two handlers return raw exception text to the caller**  
-`lambda_function.py` lines 227 and 539 return `{"error": str(e)}` on an unhandled exception, which can carry provider and driver detail outward. A comment at line 589 explains why this was removed from a third handler; two were missed, which is why the claim that individual handlers had been hardened was incomplete.
+`lambda_function.py` lines 237 and 549 return `{"error": str(e)}` on an unhandled exception, which can carry provider and driver detail outward. A comment at line 631 explains why this was removed from a third handler; two were missed, which is why the claim that individual handlers had been hardened was incomplete.
 
 **R4 — Organisation results are generated and presented as real**  
 Including the `source` field, whose purpose is to establish that an organisation exists. Until these are grounded in a verified dataset, any consumer presenting them as contact details is publishing fiction to people in difficulty. No decision has been recorded.
@@ -800,6 +814,10 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 | GitHub Actions run 37576730013 | Coverage 91.18%, 409 tests passing, the 90% gate met | 7 Oct 2026 |
 | Google Gemini deprecation page | `gemini-2.0-flash` shutdown 1 June 2026; `gemini-2.5-flash` no announced shutdown | 22 Sep 2026 |
 | Local merge-tree test run | 327 tests passed with #189 applied to dev; the suite is now 348 | 22 Sep 2026 |
+
+> **⚠️ The oldest input, and what it affects**
+>
+> The API Gateway export dates from 8 September. Everything derived from it, the route list in §6, the integration types, the authorisation surface in §3 and the response envelope behaviour in §7, has not been re-pulled since. Gateway configuration changes rarely and nothing observed since suggests it has, but it is the one input here over a month old. A fresh export of the seven APIs would re-confirm it.
 
 ### Stated as unknown rather than guessed
 
