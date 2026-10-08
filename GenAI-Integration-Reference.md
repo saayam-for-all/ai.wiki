@@ -74,11 +74,11 @@ The current design is the result of eight identifiable shifts. Recorded because 
 
 *One custom domain fronts seven REST APIs. The base path selects the API; the API selects the stage. 209 business routes reach 96 of 200 Lambda functions.*
 
-- **Client** — `webapp (React)`, `mobileapp`, `saayam-org-aggregator, direct invoke`
-- **Edge** — `api.help-for-everyone.org`
-- **Base path → API** — `v1/genai → genai-api`, `v1/request`, `v1/volunteer`, `v1/volunteerorgs`, `v1/ml`, `v1/spatial`, `(none) → Saayam, legacy`
-- **Compute** — `200 Lambda functions`, `17 mock integrations`
-- **Stores** — `Aurora PostgreSQL`, `S3`, `SSM Parameter Store`, `Cognito`
+- **Client**: `webapp (React)`, `mobileapp`, `saayam-org-aggregator, direct invoke`
+- **Edge**: `api.help-for-everyone.org`
+- **Base path → API**: `v1/genai → genai-api`, `v1/request`, `v1/volunteer`, `v1/volunteerorgs`, `v1/ml`, `v1/spatial`, `(none) → Saayam, legacy`
+- **Compute**: `200 Lambda functions`, `17 mock integrations`
+- **Stores**: `Aurora PostgreSQL`, `S3`, `SSM Parameter Store`, `Cognito`
 
 | API | Base path | Stage | Routes | Mock | Owning team |
 | --- | --- | --- | --- | --- | --- |
@@ -189,11 +189,11 @@ Seventeen routes are backed by API Gateway mock integrations returning hardcoded
 
 *GenAI enriches a help request. It does not own one. The Request microservice owns the lifecycle; nothing in GenAI writes to it.*
 
-- **Callers** — `webapp (React,testbranch)`, `saayam-org-aggregator, direct invoke`
-- **Edge** — `api.help-for-everyone.org / v1/genai`
-- **Auth** — `Cognito, 2 user pools`, `no resource policy on any API`
-- **Compute** — `5 Lambda functions, 1 package`, `groqapi (unowned)`
-- **Depends on** — `SSM Parameter Store`, `Groq`, `Google Gemini`, `Aurora PostgreSQL`, `ipinfo.io / Nominatim`
+- **Callers**: `webapp (React,testbranch)`, `saayam-org-aggregator, direct invoke`
+- **Edge**: `api.help-for-everyone.org / v1/genai`
+- **Auth**: `Cognito, 2 user pools`, `no resource policy on any API`
+- **Compute**: `5 Lambda functions, 1 package`, `groqapi (unowned)`
+- **Depends on**: `SSM Parameter Store`, `Groq`, `Google Gemini`, `Aurora PostgreSQL`, `ipinfo.io / Nominatim`
 
 ### Which client is real
 
@@ -387,8 +387,8 @@ Supply **either** `subject` and `description`, **or** `user_id` and `req_id` to 
 
 | Code | Code field | Meaning | Retry? |
 | --- | --- | --- | --- |
-| 400 | — | Body not valid JSON, not an object, empty `description` or `subject`, or neither identifier pair supplied | No |
-| 404 | — | No request found for the given `user_id` and `req_id` | No |
+| 400 | n/a | Body not valid JSON, not an object, empty `description` or `subject`, or neither identifier pair supplied | No |
+| 404 | n/a | No request found for the given `user_id` and `req_id` | No |
 | 500 | REQUEST_STORE_SCHEMA_MISMATCH | The stored row no longer matches the shape the handler expects | **No**, needs a fix |
 | 502 | ANSWER_GENERATION_FAILED | All model providers failed | Yes |
 | 502 | ANSWER_EMPTY | Provider answered with no content | Yes |
@@ -444,9 +444,9 @@ Every object carries all 13 fields in `ORGANIZATION_FIELDS`, always present, emp
 
 | Code | Code field | Meaning |
 | --- | --- | --- |
-| 400 | — | Missing description |
+| 400 | n/a | Missing description |
 | 502 | ORG_SEARCH_UNAVAILABLE | Every configured provider failed. Body carries `"organizations": []` |
-| 500 | — | Unhandled. Body carries `"organizations": []` |
+| 500 | n/a | Unhandled. Body carries `"organizations": []` |
 
 > **⚠️ These results are generated, not looked up**
 >
@@ -674,7 +674,7 @@ Since PR #202 the Emergency Contacts path reads three environment variables, non
 | utils/search_orgs.py | openai/gpt-oss-20b | 0.1 | Organisation search overrides |
 | services/classification_service.py | openai/gpt-oss-20b | **0.8**, top_p 0.3 | Highest in the system, on the one service whose output is constrained JSON |
 | utils/client.py | gemini-2.5-flash | 0.3 | Fallback, GA |
-| config/model_routing.json | gpt-oss-20b → 120b → safeguard-20b → gemini-2.5-flash | — | Classification only, since PR #199. `reasoning_effort` low on every Groq entry |
+| config/model_routing.json | gpt-oss-20b → 120b → safeguard-20b → gemini-2.5-flash | n/a | Classification only, since PR #199. `reasoning_effort` low on every Groq entry |
 
 `reasoning_effort="low"` is set on classification's JSON calls. Without it, `gpt-oss` models combine constrained JSON with a long prompt and return empty content on a substantial proportion of calls, reported by Groq as `json_validate_failed`. This is provider behaviour, not preference, and applies wherever constrained output meets the same model family.
 
@@ -756,46 +756,46 @@ Bandit and flake8 both carry `continue-on-error: true`, so the security and lint
 
 *Everything known and unresolved, ordered by what it would cost if it went wrong. Each is a specific, checkable item rather than a concern.*
 
-**R2 — A failed classification is indistinguishable from an uncategorisable request**  
+**R2: A failed classification is indistinguishable from an uncategorisable request**  
 Both return an empty list, and the client renders both as "General". A total provider outage and a genuinely unclassifiable request produce identical bytes on the wire, and nothing alerts. This is why the August incident ran for weeks before a human noticed. Monitoring that separates the two is a requirement not yet met.
 
-**R3 — Two handlers return raw exception text to the caller**  
+**R3: Two handlers return raw exception text to the caller**  
 `lambda_function.py` lines 237 and 549 return `{"error": str(e)}` on an unhandled exception, which can carry provider and driver detail outward. A comment at line 631 explains why this was removed from a third handler; two were missed, which is why the claim that individual handlers had been hardened was incomplete.
 
-**R4 — Organisation results are generated and presented as real**  
+**R4: Organisation results are generated and presented as real**  
 Including the `source` field, whose purpose is to establish that an organisation exists. Until these are grounded in a verified dataset, any consumer presenting them as contact details is publishing fiction to people in difficulty. No decision has been recorded.
 
-**R13 — Category prompts instruct the model to emit emergency numbers**  
+**R13: Category prompts instruct the model to emit emergency numbers**  
 Eight category prompts tell the model to include "911 for US, 112 for EU, or location-specific" emergency numbers, while the shared instruction block five lines above forbids outputting phone numbers at all. A model that cannot determine the country falls back to one of the two named defaults, which is the cross-border hazard #146 exists to prevent. Emergency Contacts already solves this from a verified dataset with no model on the path; the prompt layer routes around it. See §9.
 
-**R14 — The new fallback chain reaches only one of four services**  
+**R14: The new fallback chain reaches only one of four services**  
 PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `96430c6`.
 
-**R5 — Two unowned routes serve year-old code on the shared quota**  
+**R5: Two unowned routes serve year-old code on the shared quota**  
 `predict_categories` and `generate_answer` reach `groqapi`. They are live, authenticated, in this team's namespace, outside this team's deployments, and they consume the same free-tier rate limit the live services depend on.
 
-**R6 — Subject output language is not specified**  
+**R6: Subject output language is not specified**  
 The form accepts twelve languages and classification handles them. Subject generation does not consistently: the prompt does not name an output language, so the model decides. Whether a subject should match the requester's language or always be English so volunteers can triage is a product decision, not a code one.
 
-**R8 — Generate Answer's timeout exceeds the gateway ceiling**  
+**R8: Generate Answer's timeout exceeds the gateway ceiling**  
 120 seconds configured against API Gateway's 29 second integration limit. Past 29 seconds the caller receives 504 while the function continues running and billing. This is the mechanism behind the hanging More Information dialog. `psycopg2.connect()` also has no `connect_timeout`, so a hung connect holds the function until its own limit.
 
-**R9 — A 429 is not distinguished from any other failure**  
+**R9: A 429 is not distinguished from any other failure**  
 The per-minute token ceiling binds at roughly two concurrent help requests. When it is reached the provider returns 429, and no service tells that apart from an outage, a bad request or an empty answer. The first time real traffic arrives, the symptom will look like a general failure.
 
-**R10 — Crisis line coverage is 5 of 249 countries**  
+**R10: Crisis line coverage is 5 of 249 countries**  
 PR #202 expanded the dataset from 73 countries to 249, but `suicide_helpline` went from 2 entries to 5, so the share fell from 3% to 2%. Nearly every crisis line request still resolves to a general emergency or police number flagged `is_fallback`. Correct under the no-cross-border rule, but it obliges every client to present a fallback as a general emergency line rather than a dedicated helpline, and that obligation is still not written into any client contract. Tracked in issue #146.
 
-**R11 — Plaintext provider keys in Lambda environment variables**  
+**R11: Plaintext provider keys in Lambda environment variables**  
 Read by no code, outside the rotation, readable by anyone with `lambda:GetFunctionConfiguration`. Deleting them is safe; if any matches the live key it must also be rotated, and hiding it now does not un-expose it.
 
-**R12 — Classification depth in production is unexplained**  
+**R12: Classification depth in production is unexplained**  
 Production logs show a single classification log line per invocation where the hierarchical descent should emit one per level, and local runs showed three. Either the descent terminates after one level, or that is not the hierarchical path. A descent that stops early returns a shallower category without erroring, which is the kind of silent degradation this codebase has been bitten by before. Unresolved, and stated rather than guessed at.
 
-**R1 — Classification's retired Gemini fallback. Resolved 26 September**  
+**R1: Classification's retired Gemini fallback. Resolved 26 September**  
 `services/classification_service.py` hardcoded `gemini-2.0-flash`, shut down by Google on 1 June 2026. The next Groq outage does not degrade to Gemini, it degrades to nothing, and an empty category list renders as "General". PR #199 removed it on 26 September. Classification now runs an ordered chain defined in `config/model_routing.json`: `gpt-oss-20b`, then `gpt-oss-120b`, then `gpt-oss-safeguard-20b`, then `gemini-2.5-flash`, which Google lists as current. Kept in the register because the replacement introduced R13 below.
 
-**R7 — Predict Category was hitting its timeout. Resolved 24 September**  
+**R7: Predict Category was hitting its timeout. Resolved 24 September**  
 Maximum duration across three months was exactly 3,000 ms against a 3 second limit, with a worst-interval success rate of 77.78%. Classification makes one model call per taxonomy level, so a three-level descent plus a cold-start Parameter Store fetch did not reliably fit. The timeout is now 10 seconds. Kept in the register because the error and duration figures in §12 predate the change, and because whether the success rate recovers is the test of whether the timeout was the whole cause.
 
 ## §15 Verification log
