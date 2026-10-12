@@ -115,7 +115,11 @@ The deployed web client is the **`test` branch** of the front-end repository, no
 >
 > `predict_categories` and `generate_answer` both target `groqapi`, which is not in the GenAI deploy matrix and was last modified about twelve months ago. It has received none of the 2026 work: not the retired-model migration, not the response contract fix, not the schema introspection, not the follow-up question handling.
 >
-> Those two path names are exactly what the front-end's `main` branch calls. So anything still pointed at `main` is answered by code predating every incident of the last year, behind a valid token, inside the GenAI namespace. **Groq usage attributed to no owner also draws on the same shared rate limit** the live services depend on. Retiring or adopting it is an open decision.
+> Those two path names are what the front-end's `main` branch calls, so anything still pointed at `main` is answered by code predating every incident of the last year, behind a valid token, inside the GenAI namespace.
+>
+> **The deployed client does not call them, but it still carries one.** Checked on the front-end `test` branch: `endpoints.json` defines `GENERATE_ANSWER` as `v1/genai/generate_answer`, and `requestServices.js` exports a `moreInformation()` wrapper for it with a passing unit test. Nothing imports that wrapper. The live More Information flow uses `moreInformationChat()` against `generate_answer_api`, which is the function this team deploys. So the legacy path is one import away from being live rather than live today.
+>
+> **Groq usage attributed to no owner also draws on the same shared rate limit** the live services depend on. Retiring or adopting it is an open decision.
 
 > **⚠️ One route in the GenAI namespace has no authorizer**
 >
@@ -575,7 +579,7 @@ Since PR #202 the Emergency Contacts path reads three environment variables, non
 
 `predict_category` runs Python 3.11 on x86_64 with a 25.2 MB package and no layers. None of the five has a VPC attached, and none sets `SAAYAM_REGION` or `SAAYAM_DB_SCHEMA`, so all default to the Virginia schema.
 
-**Generate Answer's 120 seconds sits behind API Gateway's 29 second integration ceiling**, so anything past 29 seconds returns 504 to the caller while the function keeps running and billing. That one is still open.
+**Generate Answer's 120 seconds sits behind API Gateway's 29 second integration timeout**, so anything past 29 seconds returns 504 to the caller while the function keeps running and billing. 29 seconds is the default quota for REST APIs rather than a fixed limit, and it can be raised on request, so there are two ways out of this rather than one. That one is still open.
 
 Predict Category's timeout was 3 seconds until 24 September and was being reached: its maximum recorded duration across the preceding three months is exactly 3,000 ms, the ceiling rather than a coincidence, alongside a worst-interval success rate of 77.78%. It now runs at 10 seconds, which accommodates a full taxonomy descent plus a cold-start Parameter Store fetch while staying far below the gateway ceiling. Recorded here because the metrics in §9 still cover the period when the limit was 3 seconds.
 
@@ -669,7 +673,7 @@ PR #199 gave classification an ordered, benchmark-backed model chain. `utils/sub
 The form accepts twelve languages and classification handles them. Subject generation does not consistently: the prompt does not name an output language, so the model decides. Whether a subject should match the requester's language or always be English so volunteers can triage is a product decision, not a code one.
 
 **R8: Generate Answer's timeout exceeds the gateway ceiling**  
-120 seconds configured against API Gateway's 29 second integration limit. Past 29 seconds the caller receives 504 while the function continues running and billing. This is the mechanism behind the hanging More Information dialog. `psycopg2.connect()` also has no `connect_timeout`, so a hung connect holds the function until its own limit.
+120 seconds configured against API Gateway's 29 second integration timeout, which is the default REST API quota and can be raised on request. Past that point the caller receives 504 while the function continues running and billing. This is the mechanism behind the hanging More Information dialog. `psycopg2.connect()` also has no `connect_timeout`, so a hung connect holds the function until its own limit.
 
 **R9: A 429 is not distinguished from any other failure**  
 The per-minute token ceiling binds at roughly two concurrent help requests. When it is reached the provider returns 429, and no service tells that apart from an outage, a bad request or an empty answer. The first time real traffic arrives, the symptom will look like a general failure.
