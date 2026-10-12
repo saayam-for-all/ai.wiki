@@ -41,6 +41,7 @@ Four things material to integrators have changed in the sixteen days since. They
 | `predict_category` memory 128 MB → 512 MB | by 22 Sep | Cold start no longer dominates. The survey's zero-headroom finding is resolved |
 | `predict_category` timeout 3 s → 10 s | 24 Sep | The function was reaching its ceiling exactly; it now has headroom for a full taxonomy descent |
 | Token accounting consolidated and logged, PR #189 | 22 Sep | All four model-backed services now emit structured usage. Previously one did, and discarded it |
+| CI/CD pipeline hardening merged, PR #203 | 8 Oct | Bandit became a hard gate and the deploy job's triggers were tightened to `test`, `dev` and `main`. See §10 |
 | MCP evaluation spike merged, PR #205 | 7 Oct | Written go/no-go for issue #161: not now for session or context management. Isolated POC under `mcp_poc/`, outside the deployment package. Coverage reached 91.18% |
 | Emergency numbers moved to S3, PR #202 | 5 Oct | Dataset expanded from 73 countries to 249 and now loads from S3 with the bundled copy as fallback. Test suite 348 to 409 |
 | Automatic model fallback merged, PR #199 | 26 Sep | Removed the retired `gemini-2.0-flash` and moved the model chain into `config/model_routing.json`. Applies to classification only |
@@ -609,7 +610,7 @@ Measured volume is far below both. `predict_category` recorded **278 invocations
 
 ### Test suite
 
-**409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **91.18%**, measured by CI on 7 October. It was 68.59% as recently as 22 September; the tests that arrived with the S3 migration and the MCP spike closed the gap.
+**409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Coverage is **91.18%**, measured by CI on 7 October, counting branches as well as lines. It was 84.27% over 348 tests on 27 September. The tests that arrived with the S3 migration, PR #202, closed the gap on their own; the MCP spike added no test files.
 
 ## §10 Build and deployment
 
@@ -626,13 +627,19 @@ The newer pipeline adds build, Bandit SAST, pytest with coverage, flake8, a code
 
 > **⚠️ Three things about the newer pipeline that matter to anyone reading its red X**
 >
-> **It enforces 90% coverage on `dev` and `main`, which is correct.** That is the organisation's standard, set out in the DevSecOps CI/CD proposal: `test` takes code with no approvals and no coverage bar, `dev` requires two reviews and 90% coverage, and `main` is leads only. The gate matches policy, and **as of 7 October the repository meets it**: CI reports 91.18% over 409 tests, and pull requests into `dev` now pass the check that every one of them previously failed. Coverage was 68.59% on 22 September, so this is recent and it can slip back; the gate is worth leaving exactly where it is.
+> **It enforces 90% coverage on `dev` and `main`, which is correct.** That is the organisation's standard, set out in the DevSecOps CI/CD proposal: `test` takes code with no approvals and no coverage bar, `dev` requires two reviews and 90% coverage, and `main` is leads only. The gate matches policy, and **the repository now meets it**: CI reports 91.18% over 409 tests. The tests that came with PR #202 did that, taking the suite from 348 to 409 and coverage from 84.27% to 91.18%. For context on how recent this is, CI reported 81.79% over 327 tests on 22 September and 84.27% over 348 on 27 September. It can slip back, so the gate is worth leaving exactly where it is.
 >
-> **Its deploy job has never executed.** On a `dev` push the build is cancelled; on a pull request it fails the gate and the deploy is skipped. So `ai-app-dev` has never been created and nothing has been deployed by it. The naming is deliberate rather than accidental: `ai-app-<branch>` implements the branch-per-environment model the DevSecOps standard assumes. It is half-built, not wrong, because no API Gateway stage points at it and no production stage exists.
+> **`ai-app-dev` exists, and this pipeline has deployed to it.** The function predates the pipeline's own run history: the first deploy it ever ran, on 3 September, already found the function in place and applied layer version 3. There have been six successful deploys in total and the dependency layer is now at version 8. Five came from CI validation branches that temporarily added themselves to the deploy trigger and mapped themselves to `dev`; one, on 7 October, was the #205 merge. The naming is deliberate rather than accidental: `ai-app-<branch>` implements the branch-per-environment model the DevSecOps standard assumes. It is half-built rather than wrong, because no API Gateway stage points at it.
 >
-> **Those two facts are connected.** The failing gate is currently the only thing preventing deploys to a function nothing routes to. Fixing the coverage gate without first correcting the target would start shipping to `ai-app-dev`. The target must be fixed first.
+> **What it is running is not `dev`.** The most recent deploy was a validation branch snapshot taken before that branch merged `dev` in, so the code on `ai-app-dev` predates both #202 and #205. Nothing user-facing depends on this: the five live functions are deployed by the older pipeline, which shipped `dev` successfully on 8 October. Whether anything invokes `ai-app-dev` at all is an open question that needs CloudWatch.
 
-Bandit and flake8 both carry `continue-on-error: true`, so the security and lint steps report but cannot fail a build. Action versions are pinned by SHA for one action in one job and floating elsewhere.
+`flake8` carries `continue-on-error: true`, so lint reports but cannot fail a build. Bandit no longer does: PR #203 removed it, making SAST a hard gate. Action versions are pinned by SHA for one action in one job and floating elsewhere.
+
+> **⚠️ `build-and-test` is red on `dev`, and coverage is not the reason**
+>
+> The run for the #203 merge failed at the Bandit step with exit 127, `.venv/bin/python: No such file or directory`, so the deploy was skipped. The virtualenv cache key is built from `steps.setup-python.outputs.pythonLocation`, which resolves to an empty string because `setup-python` publishes that value as an environment variable rather than a step output. The key therefore carries no Python version, and the same cache entry is reused across interpreter versions. When the runner image moved from Python 3.11.16 to 3.11.17, the cached `.venv/bin/python` symlink pointed into a toolcache path that no longer exists. The guard meant to catch a stale cache tests for `.venv/bin/activate`, a plain file that restores intact, so it reported a valid venv and skipped the rebuild.
+>
+> The fix is `${{ env.pythonLocation }}` in the cache key. Testing the guard against `.venv/bin/python` rather than `activate` would stop a bad cache poisoning the job a second time.
 
 **Branch reality:** the newer pipeline treats `test`, `dev` and `main` as environments and maps `main` to a `prod` path. `dev` is current. `test` was last committed to in April 2025 and `main` in December 2025, and `main` still holds the 2024 Flask prototype. Two of the three named environments do not represent the project.
 
