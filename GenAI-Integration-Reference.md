@@ -2,37 +2,36 @@
 
 *Architecture and integration reference · dev @ 96430c6 · 7 October 2026*
 
-The complete Saayam platform architecture and the Generative AI microservice it contains: every API, every route and what each one can do, every GenAI endpoint with its request and response shape, every cross-team contract, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `96430c6`, not from prior documentation. **Supersedes the Saayam Architecture Survey of 8 September and the GenAI Architecture Specification v3.**
+The Generative AI microservice: every endpoint under `v1/genai` with its request and response shape, the model configuration behind each one, the cross-team contracts it has to honour, every credential path and every known gap. Read out of the deployed API definitions, the AWS console, the Groq console and `dev` at commit `96430c6`, not from prior documentation.
 
-| APIs | Platform routes | Lambdas | GenAI methods | No authorizer | GenAI writes |
-| --- | --- | --- | --- | --- | --- |
-| **7** | **209** | **200** | **8** | **33** | **0** |
+**Scope.** This page covers the GenAI API only. Endpoints owned by other teams are documented by those teams.
+
+| GenAI methods | Paths | Functions deployed | Model providers | GenAI writes |
+| --- | --- | --- | --- | --- |
+| **8** | **6** | **5** | **2** | **0** |
 
 ## Contents
 
 - [§1 Scope and method](#1-scope-and-method)
-- [§2 Platform: the routing spine](#2-platform-the-routing-spine)
-- [§3 Platform: authorisation surface](#3-platform-authorisation-surface)
-- [§4 The function estate](#4-the-function-estate)
-- [§5 Where GenAI sits](#5-where-genai-sits)
-- [§6 The GenAI API surface](#6-the-genai-api-surface)
-- [§7 Response envelopes: read this first](#7-response-envelopes-read-this-first)
-- [§8 Endpoint reference](#8-endpoint-reference)
-- [§9 Service internals](#9-service-internals)
-- [§10 Cross-boundary contracts](#10-cross-boundary-contracts)
-- [§11 Configuration and credentials](#11-configuration-and-credentials)
-- [§12 Observability and cost](#12-observability-and-cost)
-- [§13 Build and deployment](#13-build-and-deployment)
-- [§14 Risk register](#14-risk-register)
-- [§15 Verification log](#15-verification-log)
+- [§2 Where GenAI sits](#2-where-genai-sits)
+- [§3 The API surface](#3-the-api-surface)
+- [§4 Response envelopes: read this first](#4-response-envelopes-read-this-first)
+- [§5 Endpoint reference](#5-endpoint-reference)
+- [§6 Service internals](#6-service-internals)
+- [§7 Cross-boundary contracts](#7-cross-boundary-contracts)
+- [§8 Configuration and credentials](#8-configuration-and-credentials)
+- [§9 Observability and cost](#9-observability-and-cost)
+- [§10 Build and deployment](#10-build-and-deployment)
+- [§11 Risk register](#11-risk-register)
+- [§12 Verification log](#12-verification-log)
 
 ## §1 Scope and method
 
 *This document describes what is deployed, not what was intended. Every figure traces to an artefact that can be re-exported and re-checked.*
 
-The Architecture Survey of 8 September mapped the whole platform: seven APIs, 209 routes, 200 Lambda functions. This document goes down one level into the GenAI microservice and adds the thing the survey did not carry, which is the **API reference**: what each endpoint accepts, what it returns, and how it fails.
+This page is the **API reference** for the GenAI microservice: what each endpoint accepts, what it returns, and how it fails. Platform-level routing and authorisation, which GenAI sits inside but does not own, are held in a separate internal document and are not reproduced here.
 
-### What changed since the survey
+### What changed recently
 
 Four things material to integrators have changed in the sixteen days since. They are recorded here rather than silently folded in, so that anyone holding the earlier document knows what is now stale in it.
 
@@ -45,7 +44,7 @@ Four things material to integrators have changed in the sixteen days since. They
 | MCP evaluation spike merged, PR #205 | 7 Oct | Written go/no-go for issue #161: not now for session or context management. Isolated POC under `mcp_poc/`, outside the deployment package. Coverage reached 91.18% |
 | Emergency numbers moved to S3, PR #202 | 5 Oct | Dataset expanded from 73 countries to 249 and now loads from S3 with the bundled copy as fallback. Test suite 348 to 409 |
 | Automatic model fallback merged, PR #199 | 26 Sep | Removed the retired `gemini-2.0-flash` and moved the model chain into `config/model_routing.json`. Applies to classification only |
-| Second CI pipeline merged, PR #187 | 11 Sep | A second deploy path exists alongside the original. See §13 |
+| Second CI pipeline merged, PR #187 | 11 Sep | A second deploy path exists alongside the original. See §10 |
 
 > **⚠️ One survey finding is confirmed worse than recorded**
 >
@@ -70,128 +69,13 @@ The current design is the result of eight identifiable shifts. Recorded because 
 | Follow-up turn hardening, #183 | Fixed the bug where the model re-answered the original description instead of the pending question, and added the transcript bounds |
 | Token consolidation, #159 / PR #189 | One shared counter across all four model-backed services, replacing one service counting and three not |
 
-## §2 Platform architecture: the routing spine
-
-*One custom domain fronts seven REST APIs. The base path selects the API; the API selects the stage. 209 business routes reach 96 of 200 Lambda functions.*
-
-- **Client**: `webapp (React)`, `mobileapp`, `saayam-org-aggregator, direct invoke`
-- **Edge**: `api.help-for-everyone.org`
-- **Base path → API**: `v1/genai → genai-api`, `v1/request`, `v1/volunteer`, `v1/volunteerorgs`, `v1/ml`, `v1/spatial`, `(none) → Saayam, legacy`
-- **Compute**: `200 Lambda functions`, `17 mock integrations`
-- **Stores**: `Aurora PostgreSQL`, `S3`, `SSM Parameter Store`, `Cognito`
-
-| API | Base path | Stage | Routes | Mock | Owning team |
-| --- | --- | --- | --- | --- | --- |
-| Saayam | (none) | saayam | 86 | 7 | Legacy, shared |
-| request-microservice-api | v1/request | dev | 55 | 5 | Request |
-| volunteers-api | v1/volunteer | dev | 40 | 2 | Volunteer |
-| ml-api | v1/ml | dev | 10 | 2 | Data / ML |
-| genai-api | v1/genai | dev | 9 | 0 | **GenAI** |
-| spatial-api | v1/spatial | dev | 6 | 1 | Geospatial |
-| volunteer-orgs-api | v1/volunteerorgs | dev | 3 | 0 | Volunteer orgs |
-
-> **⚠️ The written architecture describes a different system**
->
-> The `devsecops` wiki describes API Gateway feeding a Lambda producer into **MSK**, consumed by microservices on **EKS**, with the frontend on S3 and CloudFront; a second page says the frontend is on Netlify and auth is "TBD". Neither matches the deployed definitions. There is no queue in any request path, the Java services run as Lambda functions, and auth is Cognito. Those pages describe a target state; this document describes what is running.
-
-> **Two client generations are live at once**
->
-> The deployed webapp is the `test` branch, pointing at `api.help-for-everyone.org` and using the six `v1/*` APIs. The `main` branch points at the legacy Saayam API directly and lists 14 endpoints against the deployed client's 50. Reading `main` to understand the platform means reading a system no longer in front of users, which has already caused two reverted pull requests in the GenAI repository.
-
-## §3 Platform authorisation surface
-
-*Of 209 business routes, 172 require a Cognito token, 4 require an IAM signature, and 33 require nothing at all. Those 33 are coded below by what they can do.*
-
-> 🔴 Destructive removes data; not recoverable through the API  ·  🟠 Mutative creates or changes stored state  ·  🟢 Non-affecting reads or generates; changes nothing
-
-> **⚠️ 33 routes accept a request with no Authorization header**
->
-> Several change or remove a help request identified only by path parameters, so knowing or guessing a request id is sufficient. **No API in the account carries a resource policy**, confirmed across all seven, and a resource policy was the one control that could have restricted these by source IP, VPC or principal without appearing in the authorizer configuration. Its absence means these are open as written. This belongs with DevSecOps and Security rather than with documentation.
-
-| Effect | Route | Method | Target |
-| --- | --- | --- | --- |
-| 🔴 Destructive | /dev/requests/v0.0.1/deleteRequest/{requesterId}/{requestId} | DELETE | deleteRequest |
-| 🟠 Mutative | /dev/requests/v0.0.1/updateRequest/{requesterId}/{requestId} | PUT | updateRequest |
-| 🟠 Mutative | /dev/requests/v0.0.1/cancelRequest/{requesterId}/{requestId} | POST | cancelRequest |
-| 🟠 Mutative | /dev/requests/v0.0.1/resumeRequest/{requesterId}/{requestId} | POST | resumeRequest |
-| 🟠 Mutative | /dev/requests/v0.0.1/controller/{requesterId}/{requestId} | PUT | request-java-microservice:3 |
-| 🟠 Mutative | /dev/requests/v0.0.1/controller/{requesterId}/{requestId}/cancel | POST | request-java-microservice:3 |
-| 🟠 Mutative | /dev/requests/v0.0.1/controller/{requesterId} | POST | request-java-microservice:3 |
-| 🟠 Mutative | v1/request/updateRequestWithAdditionalDetails | PUT | updateRequestWithAdditionalDetails:5 |
-| 🟠 Mutative | v1/volunteer/updateVolunteer | PUT | updateVolunteer |
-| 🟠 Mutative | /dev/volunteers/v0.0.1/updateVolunteer | PUT | updateVolunteer |
-| 🟠 Mutative | /dev/volunteers/v0.0.1/update_Volunteer | PUT | volunteerProfilePictureTest |
-| 🟠 Mutative | v1/volunteer/createNewVolunteer | ANY | createNewVolunteer |
-| 🟠 Mutative | v1/volunteer/createUser | POST | createUserVolunteer:dev |
-| 🟠 Mutative | v1/volunteer/volunteercreation | POST | volunteerS3Test |
-| 🟠 Mutative | v1/volunteer/volenteerSaayamUsers | POST | volenteerSaayamUsers |
-| 🟠 Mutative | v1/volunteerorgs/sendContactEmail | POST | contactUsHandler, sends mail |
-| 🟠 Mutative | /dev/requests/v0.0.1/{proxy+} | ANY | proxyTest, catch-all |
-| 🟠 Mutative | /dev/volunteers/v0.0.1/{proxy+} | ANY | createUserVolunteer, catch-all |
-| 🟠 Mutative | v1/spatial/{proxy+} | ANY | geoSpatialAPI, catch-all |
-| 🟢 Non-affecting | v1/volunteer/getUserPreferences/{userId} | GET | getUserPreferences, reads user data |
-| 🟢 Non-affecting | v1/volunteer/findUserByEmailID | GET | userByEmailID, reads user data |
-| 🟢 Non-affecting | /dev/volunteers/v0.0.1/findUserByEmailID | GET | userByEmailID, reads user data |
-| 🟢 Non-affecting | v1/genai/universal_search_api | ANY | **GenAI namespace** |
-| 🟢 Non-affecting | v1/request/userHelpRequests | ANY | target does not exist |
-
-Nine further unauthenticated routes on the legacy Saayam API are test or duplicate endpoints of the same three kinds. All 33 are in the exported definitions.
-
-**The three catch-all `{proxy+}` routes are coded mutative because their effect cannot be bounded from the route definition:** they forward any method and any path to their target, so what they can do is whatever that function does. That is itself the reason to treat them as the most urgent of the 33.
-
-### Transport security
-
-The single custom domain is set to the `TLS_1_0` security policy, so this is the transport setting for the whole platform. TLS 1.0 and 1.1 were deprecated by RFC 8996 in 2021 and every current browser dropped them during 2020, so nothing in normal use negotiates it; the exposure is a scripted or legacy client, or a downgrade. The policy also permits weaker cipher suites than `TLS_1_2`, including the 3DES suites SWEET32 targets. Practical exposure is modest, but it fails any external security scan on sight, and the platform carries health, housing and financial detail about vulnerable people. The fix is one setting. Rank it below the unauthenticated routes: this is posture, those are live access.
-
-### Two identity pools, unevenly accepted
-
-| User pool | Accepted by | Not accepted by |
-| --- | --- | --- |
-| us-east-1_kbJhasUll | All seven APIs | none |
-| us-east-1_hzvIMnDNi | genai, ml, request, spatial, volunteers | volunteer-orgs-api, Saayam |
-
-A member of the second pool is authorised across most of the platform but receives 401 on volunteer organisations and on every legacy route. Whether that is intentional needs an owner's answer.
-
-## §4 The function estate
-
-*200 Lambda functions exist in us-east-1, and none outside it. 96 are reachable through the seven APIs; 105 are not, and one route points at a function that does not exist.*
-
-| In inventory | Referenced by routes | Never referenced | Referenced, missing |
-| --- | --- | --- | --- |
-| **200** | **96** | **105** | **1** |
-
-An unreferenced function is not necessarily dead, because Cognito triggers, EventBridge schedules, S3 notifications and direct invokes do not appear in a route map. Grouping the 105 by naming convention separates the plausible from the abandoned.
-
-| Group | Count | Likely status |
-| --- | --- | --- |
-| Explicit test, mock or backup | 25 | Candidates for deletion |
-| Cognito lifecycle triggers | 14 | Live, invoked by Cognito |
-| Security, audit and ops jobs | 7 | Live, scheduled |
-| Data, IRS and ETL | 6 | Live, scheduled or manual |
-| WebSocket API handlers | 4 | Dead. No WebSocket API exists |
-| Profile, image and S3 | 3 | Unclear |
-| Notifications and meetings | 2 | Live, event driven |
-| Unclassified | 44 | **Needs an owner to triage** |
-
-> **⚠️ A live route points at a function that does not exist**
->
-> `v1/request/userHelpRequests` integrates with a Lambda named `userHelpRequests`, which the console does not hold. The route is configured against a target that is not there, and it is one of the 33 with no authorizer.
-
-### Route-level version pinning has caused code drift
-
-Several integrations point at a numbered Lambda version or a named alias rather than `$LATEST`. Because different routes pin different versions of the same function, two endpoints that look like the same operation run different code, and deploying the function changes neither. `createRequest` is pinned at version 9 on one route, version 1 on another and the `dev` alias on a third; `deleteRequest` at versions 10 and 1 on two routes differing only in path shape.
-
-### Mock integrations serving live paths
-
-Seventeen routes are backed by API Gateway mock integrations returning hardcoded JSON, with no Lambda behind them, on the same stage as everything else. Most announce themselves by name, such as `mockOrgData` and `mockHelpCategories`. `v1/spatial/nearest_volunteers` is worth singling out because its name does not.
-
-## §5 Where GenAI sits
+## §2 Where GenAI sits
 
 *GenAI enriches a help request. It does not own one. The Request microservice owns the lifecycle; nothing in GenAI writes to it.*
 
 - **Callers**: `webapp (React,testbranch)`, `saayam-org-aggregator, direct invoke`
 - **Edge**: `api.help-for-everyone.org / v1/genai`
-- **Auth**: `Cognito, 2 user pools`, `no resource policy on any API`
+- **Auth**: `Cognito bearer token`
 - **Compute**: `5 Lambda functions, 1 package`, `groqapi (unowned)`
 - **Depends on**: `SSM Parameter Store`, `Groq`, `Google Gemini`, `Aurora PostgreSQL`, `ipinfo.io / Nominatim`
 
@@ -203,9 +87,9 @@ The deployed web client is the **`test` branch** of the front-end repository, no
 
 - **Creating a help request:** Predict Category and Generate Subject are called while the form is open. If either fails, the request can still be filed. Classification failure renders as the default category, "General".
 - **Request Details page:** More Information and Emergency Contacts are user-initiated. Neither blocks anything.
-- **Organizations tab:** reached through the Data and ML microservice, not directly. See §10.
+- **Organizations tab:** reached through the Data and ML microservice, not directly. See §7.
 
-## §6 The API surface
+## §3 The API surface
 
 *Eight methods across six paths under `v1/genai`. Five reach functions this team deploys. Three do not.*
 
@@ -234,9 +118,9 @@ The deployed web client is the **`test` branch** of the front-end repository, no
 
 > **⚠️ One route in the GenAI namespace has no authorizer**
 >
-> `universal_search_api` accepts a request with no `Authorization` header. No API in the account carries a resource policy, so nothing else restricts it. It is one of 33 such routes platform-wide, documented in the Architecture Survey, and it is the only one under `v1/genai`. The function is not deployed by this team.
+> `universal_search_api` is configured with no authorizer, and it is the only method under `v1/genai` without one. The function behind it is not deployed by this team. Whether that is intentional is an open question for its owner.
 
-## §7 Response envelopes: read this first
+## §4 Response envelopes: read this first
 
 *The single most common integration mistake against this API is reading the HTTP status code. On four of the five owned endpoints it is always 200.*
 
@@ -254,15 +138,15 @@ This was verified against the deployed definition, not inferred: each of the fou
 
 > **⚠️ What this means in practice**
 >
-> Code of the form `if (res.status === 503) retry()` will never fire against the four non-proxy endpoints. The status codes documented per endpoint in §8 are real and meaningful, but for those four they appear **inside the response body**, and the HTTP layer reports success regardless.
+> Code of the form `if (res.status === 503) retry()` will never fire against the four non-proxy endpoints. The status codes documented per endpoint in §5 are real and meaningful, but for those four they appear **inside the response body**, and the HTTP layer reports success regardless.
 >
 > Emergency Contacts is the exception because it is on proxy integration, which it needs in order to receive the browser geolocation query parameters that non-proxy integration discards.
 
 The split is why `lambda_function.py` carries two response helpers. It is not a style preference: deployed clients read `response.body.field` directly, and the Data and ML team's aggregator reads `body.organizations`. Serialising the non-proxy body to a string turns every one of those reads into `undefined`, in a different repository, with no build-time warning.
 
-## §8 Endpoint reference
+## §5 Endpoint reference
 
-*Request and response shapes read from `lambda_function.py` on `dev` at `96430c6`. Status codes are as the handler sets them; see §7 for which reach the caller.*
+*Request and response shapes read from `lambda_function.py` on `dev` at `96430c6`. Status codes are as the handler sets them; see §4 for which reach the caller.*
 
 ### `POST` `/v1/genai/predict_category_api`
 
@@ -307,7 +191,7 @@ The handler also accepts the payload as the bare event, a JSON string body, or a
 | Code | Body | Meaning |
 | --- | --- | --- |
 | 400 | {"error": "Description is required"} | Missing or empty description |
-| 500 | {"error": "<exception text>"} | Unhandled. **Leaks provider and driver detail to the caller**, see §14 R3 |
+| 500 | {"error": "<exception text>"} | Unhandled. **Leaks provider and driver detail to the caller**, see §11 R3 |
 
 **An empty `categories` array is ambiguous.** It is returned both when no category fits and when the model provider is unavailable. The web client renders both as "General". This is the mechanism of the August 2026 incident.
 
@@ -340,9 +224,9 @@ Produces a short subject line from a request description. Must carry only what t
 | Code | Body | Meaning |
 | --- | --- | --- |
 | 400 | {"error": "Description is required"} | Missing or empty description |
-| 500 | {"error": "<exception text>"} | Unhandled. **Leaks exception text**, see §14 R3 |
+| 500 | {"error": "<exception text>"} | Unhandled. **Leaks exception text**, see §11 R3 |
 
-`max_length` is fixed at 70 characters in the handler and echoed back, so a client need not hardcode it. Output language is currently decided by the model rather than specified, so a non-English description may return an English subject. See §14 R6.
+`max_length` is fixed at 70 characters in the handler and echoed back, so a client need not hardcode it. Output language is currently decided by the model rather than specified, so a non-English description may return an English subject. See §11 R6.
 
 ### `POST` `/v1/genai/generate_answer_api`
 
@@ -409,7 +293,7 @@ The transcript arrives from a browser, so nothing about its shape is guaranteed.
 
 *aws · Cognito*
 
-Returns six organisations relevant to a request, three non-profit and three for-profit. Also invoked directly by the Data and ML microservice; see §10.
+Returns six organisations relevant to a request, three non-profit and three for-profit. Also invoked directly by the Data and ML microservice; see §7.
 
 **Request**
 
@@ -506,9 +390,9 @@ With no parameters at all, the country is resolved from the caller's IP rather t
 
 > **⚠️ The client must honour is_fallback**
 >
-> A number flagged `"is_fallback": true` is the country's general emergency line standing in for a service that is not held for that country. It must be presented as a general emergency number, **never as a dedicated helpline**. Coverage makes this the common case, not an edge case: see §9.
+> A number flagged `"is_fallback": true` is the country's general emergency line standing in for a service that is not held for that country. It must be presented as a general emergency number, **never as a dedicated helpline**. Coverage makes this the common case, not an edge case: see §6.
 
-## §9 Service internals
+## §6 Service internals
 
 *What happens between the request arriving and the response leaving, for the two services whose behaviour is not obvious from their interface.*
 
@@ -584,7 +468,7 @@ The dataset covers **249 countries and territories**. Emergency numbers change p
 
 **Fallback never crosses a border.** Where a country has no entry for the requested service, the resolver falls back to that country's own general line and flags it. A general line now exists for 189 of 249 countries, and where it does not the resolver falls back again to the police number, present for 240, so fallback still succeeds almost everywhere. Before PR #202 a general line existed for only 15 of 73 countries, so most fallbacks resolved to police; that is now the exception rather than the rule. A service not modelled at all returns nothing rather than a substitute; an unresolvable country returns 404. The original defect behind issue #146 showed United States numbers to users in India, and the principle from that ticket is that missing jurisdiction-specific data must not cross international borders.
 
-The practical consequence is stated in §8: a request for a crisis line resolves to a dedicated number in two countries and to the police number, flagged, everywhere else. Closing that gap needs researched, human-verified numbers with citations for each country. It cannot be closed by generation.
+The practical consequence is stated in §5: a request for a crisis line resolves to a dedicated number in two countries and to the police number, flagged, everywhere else. Closing that gap needs researched, human-verified numbers with citations for each country. It cannot be closed by generation.
 
 ### Location resolution cascade
 
@@ -592,7 +476,7 @@ Latitude and longitude via Nominatim reverse geocoding, then zip, city or state 
 
 These external calls permit up to 11 seconds in total (3 seconds on ipinfo, 4 on each of two Nominatim requests) against a 3 second function timeout, so one slow upstream on a location needing lookup exceeds the budget. The common path reads the bundled file and makes no external call at all.
 
-## §10 Cross-boundary contracts
+## §7 Cross-boundary contracts
 
 *Three things cross a repository boundary. Each can be broken from inside this repository with no build-time warning.*
 
@@ -633,7 +517,7 @@ The PostgreSQL driver is imported **inside** `_lookup_request()`, not at module 
 | More Information on Request Details | generate_answer_api |
 | Emergency Contacts on Request Details | emergency_number_api |
 
-## §11 Configuration and credentials
+## §8 Configuration and credentials
 
 *One deployment package, five functions, no layers, no VPC. Credentials come from Parameter Store and nowhere else.*
 
@@ -692,9 +576,9 @@ Since PR #202 the Emergency Contacts path reads three environment variables, non
 
 **Generate Answer's 120 seconds sits behind API Gateway's 29 second integration ceiling**, so anything past 29 seconds returns 504 to the caller while the function keeps running and billing. That one is still open.
 
-Predict Category's timeout was 3 seconds until 24 September and was being reached: its maximum recorded duration across the preceding three months is exactly 3,000 ms, the ceiling rather than a coincidence, alongside a worst-interval success rate of 77.78%. It now runs at 10 seconds, which accommodates a full taxonomy descent plus a cold-start Parameter Store fetch while staying far below the gateway ceiling. Recorded here because the metrics in §12 still cover the period when the limit was 3 seconds.
+Predict Category's timeout was 3 seconds until 24 September and was being reached: its maximum recorded duration across the preceding three months is exactly 3,000 ms, the ceiling rather than a coincidence, alongside a worst-interval success rate of 77.78%. It now runs at 10 seconds, which accommodates a full taxonomy descent plus a cold-start Parameter Store fetch while staying far below the gateway ceiling. Recorded here because the metrics in §9 still cover the period when the limit was 3 seconds.
 
-## §12 Observability and cost
+## §9 Observability and cost
 
 *Since 22 September every model call is counted. Before that, one service of four counted and discarded the result.*
 
@@ -727,7 +611,7 @@ Measured volume is far below both. `predict_category` recorded **278 invocations
 
 **409 tests**, hermetic, with an autouse fixture that fails any unmarked test opening a URL. Markers: `unit`, `contract`, `dataset`, `integration`, and `needs_network` which is excluded from the default run and from CI. Line coverage is **91.18%**, measured by CI on 7 October. It was 68.59% as recently as 22 September; the tests that arrived with the S3 migration and the MCP spike closed the gap.
 
-## §13 Build and deployment
+## §10 Build and deployment
 
 *Two pipelines now exist. One deploys the five functions. The other has never completed a run.*
 
@@ -752,7 +636,7 @@ Bandit and flake8 both carry `continue-on-error: true`, so the security and lint
 
 **Branch reality:** the newer pipeline treats `test`, `dev` and `main` as environments and maps `main` to a `prod` path. `dev` is current. `test` was last committed to in April 2025 and `main` in December 2025, and `main` still holds the 2024 Flask prototype. Two of the three named environments do not represent the project.
 
-## §14 Risk register
+## §11 Risk register
 
 *Everything known and unresolved, ordered by what it would cost if it went wrong. Each is a specific, checkable item rather than a concern.*
 
@@ -766,7 +650,7 @@ Both return an empty list, and the client renders both as "General". A total pro
 Including the `source` field, whose purpose is to establish that an organisation exists. Until these are grounded in a verified dataset, any consumer presenting them as contact details is publishing fiction to people in difficulty. No decision has been recorded.
 
 **R13: Category prompts instruct the model to emit emergency numbers**  
-Eight category prompts tell the model to include "911 for US, 112 for EU, or location-specific" emergency numbers, while the shared instruction block five lines above forbids outputting phone numbers at all. A model that cannot determine the country falls back to one of the two named defaults, which is the cross-border hazard #146 exists to prevent. Emergency Contacts already solves this from a verified dataset with no model on the path; the prompt layer routes around it. See §9.
+Eight category prompts tell the model to include "911 for US, 112 for EU, or location-specific" emergency numbers, while the shared instruction block five lines above forbids outputting phone numbers at all. A model that cannot determine the country falls back to one of the two named defaults, which is the cross-border hazard #146 exists to prevent. Emergency Contacts already solves this from a verified dataset with no model on the path; the prompt layer routes around it. See §6.
 
 **R14: The new fallback chain reaches only one of four services**  
 PR #199 gave classification an ordered, benchmark-backed model chain. `utils/subject_generator.py`, `utils/__init__.py` and `utils/search_orgs.py` still use the original two-step Groq to Gemini pair. Issue #193's acceptance criteria require the chain to be "used by classification, subject generation, answer generation and organisation search", so three of the four remain on the older path with no benchmarked fallback order. Verified on `dev` at `96430c6`.
@@ -796,9 +680,9 @@ Production logs show a single classification log line per invocation where the h
 `services/classification_service.py` hardcoded `gemini-2.0-flash`, shut down by Google on 1 June 2026. The next Groq outage does not degrade to Gemini, it degrades to nothing, and an empty category list renders as "General". PR #199 removed it on 26 September. Classification now runs an ordered chain defined in `config/model_routing.json`: `gpt-oss-20b`, then `gpt-oss-120b`, then `gpt-oss-safeguard-20b`, then `gemini-2.5-flash`, which Google lists as current. Kept in the register because the replacement introduced R13 below.
 
 **R7: Predict Category was hitting its timeout. Resolved 24 September**  
-Maximum duration across three months was exactly 3,000 ms against a 3 second limit, with a worst-interval success rate of 77.78%. Classification makes one model call per taxonomy level, so a three-level descent plus a cold-start Parameter Store fetch did not reliably fit. The timeout is now 10 seconds. Kept in the register because the error and duration figures in §12 predate the change, and because whether the success rate recovers is the test of whether the timeout was the whole cause.
+Maximum duration across three months was exactly 3,000 ms against a 3 second limit, with a worst-interval success rate of 77.78%. Classification makes one model call per taxonomy level, so a three-level descent plus a cold-start Parameter Store fetch did not reliably fit. The timeout is now 10 seconds. Kept in the register because the error and duration figures in §9 predate the change, and because whether the success rate recovers is the test of whether the timeout was the whole cause.
 
-## §15 Verification log
+## §12 Verification log
 
 *What each claim rests on, so that anything here can be re-checked rather than trusted.*
 
@@ -817,15 +701,15 @@ Maximum duration across three months was exactly 3,000 ms against a 3 second lim
 
 > **⚠️ The oldest input, and what it affects**
 >
-> The API Gateway export dates from 8 September. Everything derived from it, the route list in §6, the integration types, the authorisation surface in §3 and the response envelope behaviour in §7, has not been re-pulled since. Gateway configuration changes rarely and nothing observed since suggests it has, but it is the one input here over a month old. A fresh export of the seven APIs would re-confirm it.
+> The API Gateway export dates from 8 September. Everything derived from it, the route list in §3, the integration types and the response envelope behaviour in §4, has not been re-pulled since. Gateway configuration changes rarely and nothing observed since suggests it has, but it is the one input here over a month old. A fresh export of `genai-api` would re-confirm it.
 
 ### Stated as unknown rather than guessed
 
 - **Classification depth in production**, R12. Cause not established.
-- **Whether a WAF web ACL is attached.** Resource policies are confirmed absent on all seven APIs. A WAF ACL is the only remaining control that would not appear in these exports. It does rate limiting and filtering, not authentication, so it would not make the unauthenticated route authenticated.
+- **Whether a WAF web ACL is attached** in front of `genai-api`. It would not appear in these exports. A WAF does rate limiting and filtering, not authentication, so it would not change the authorizer position on `universal_search_api` either way.
 - **Infrastructure cost.** Model spend is currently zero on the free tier, so AWS is the entire bill. Cost Explorer access was not available; Lambda, API Gateway, CloudWatch and S3 figures need someone with billing permissions.
 - **Whether the plaintext environment keys match the live key.** Evidence suggests they are revoked: a key taken from that source did not authenticate, and the Groq console shows one key in existence.
 
 ---
 
-*Compiled from `saayam-for-all/ai` at `dev` commit `96430c6`, the genai-api OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Companion to the Saayam Architecture Survey of 8 September 2026, which covers the platform-wide routing, authorisation and function estate this document assumes.*
+*Compiled from `saayam-for-all/ai` at `dev` commit `96430c6`, the `genai-api` OpenAPI 3 export with API Gateway extensions, the AWS Lambda and CloudWatch consoles, the Groq console, and GitHub Actions run history. Figures are reproducible from those sources. Platform-level architecture is held internally by the GenAI team and is available to Saayam teams on request.*
