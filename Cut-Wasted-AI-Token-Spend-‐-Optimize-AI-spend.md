@@ -1,25 +1,110 @@
-Programmatically optimizing LLM token consumption involves managing input context, reducing output verbosity, leveraging caching layers, and implementing smart model routing. [[1](https://neuraltrust.ai/blog/ai-token-optimization-guide)] (https://neuraltrust.ai/blog/ai-token-optimization-guide)
+Token spend is not currently a bill, it is a capacity question. This page records the general practices for reducing token consumption, and what Saayam actually does against each one, so that the load testing work has a baseline to aim at.
 
-1. Context & Data Preparation
+Audited against the `ai` repository at `dev` commit `271a402`, 18 October 2026.
 
-• Eliminate Structural Redundancy: Switch from verbose formats like nested JSON to schema-aware formats (such as CSV or compact custom representations), which can cut data preparation overhead by 40% to 50%. [[1](https://thenewstack.io/a-guide-to-token-efficient-data-prep-for-llm-workloads/)] (https://thenewstack.io/a-guide-to-token-efficient-data-prep-for-llm-workloads/)
-• Trim System Prompts & Memory Files: Keep persistent instructions, rules, and markdown context files (such as CLAUDE.md or system prompts) under strict token limits (e.g., < 5,000 tokens) using progressive disclosure patterns. Remove pleasantries, filler, and repetitive instructions. [[1](https://www.youtube.com/watch?v=biTcvfmfikk&t=115)] (https://www.youtube.com/watch?v=biTcvfmfikk&t=115), [[2](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg), [[3](https://www.youtube.com/watch?v=XB6iJvrLFmE)] (https://www.youtube.com/watch?v=XB6iJvrLFmE)
-• Pre-process and Aggregate: Use local scripts or lightweight extraction tools (like Firecrawl for web scraping or local regex/parsers) to clean and filter raw data before sending it into the context window. [[1](https://www.youtube.com/watch?v=XB6iJvrLFmE)] (https://www.youtube.com/watch?v=XB6iJvrLFmE)
+## Start here: the constraint is capacity, not cost
 
-2. Prompt & Output Engineering
+Model spend today is zero, because the Groq account is on the free tier. Token
+consumption is therefore not currently a bill. It is a rate limit, and that
+changes what the load testing exercise is actually measuring.
 
-• Enforce Strict Schemas: Use native provider features for structured outputs (JSON schemas) to eliminate model "rambling" and cut output tokens by 30% to 50% on extraction or coding tasks. [[1](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg)
-• Control Output Length: Explicitly set max_tokens per request, tune temperature lower to reduce unnecessary elaboration, and design prompt instructions to ask for concise, direct answers ("caveman mode"). [[1](https://www.youtube.com/watch?v=R1na--yxl1s&t=1)] (https://www.youtube.com/watch?v=R1na--yxl1s&t=1), [[2](https://www.linkedin.com/posts/reyhanmerekar_efficient-token-management-is-crucial-when-activity-7302678664213659648-NdIx)] (https://www.linkedin.com/posts/reyhanmerekar_efficient-token-management-is-crucial-when-activity-7302678664213659648-NdIx)
-• Count Tokens Programmatically: Do not estimate token counts from character lengths. Use local tokenizers like tiktoken for OpenAI models, Anthropic's /v[1](https://www.firecrawl.dev/blog/llm-token-optimization)/messages/count_tokens endpoint, or Gemini's countTokens method before dispatching payloads. [1] (https://www.firecrawl.dev/blog/llm-token-optimization)
+**Tokens bind before request counts do.** The free tier caps tokens per minute
+and per day as well as requests, and the token caps are reached first. The
+practical ceiling is low enough that it is reachable well before the user
+numbers being discussed. Current measured volume is far below it:
+`predict_category` recorded 278 invocations over three months, about three a
+day, with zero throttles.
 
-3. Caching & Request Management
+Two things follow for load testing at 100, 1,000 and 10,000 users:
 
-• Activate Provider Prompt Caching: Order your system prompts and static context at the beginning of the request so providers can hit prefix caches (offering up to a 50% discount on OpenAI and a 90% discount on Anthropic cached reads). [[1](https://www.youtube.com/watch?v=4x4nM0uPmg0)] (https://www.youtube.com/watch?v=4x4nM0uPmg0), [[2](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg)
-• Implement Semantic Caching: Set up an intermediate caching layer (using Redis, Cloudflare AI Gateway, or semantic vector search with a cosine similarity threshold of ≥ 0.8) to serve repetitive or identical queries without hitting the LLM API. [[1](https://www.linkedin.com/posts/reyhanmerekar_efficient-token-management-is-crucial-when-activity-7302678664213659648-NdIx)] (https://www.linkedin.com/posts/reyhanmerekar_efficient-token-management-is-crucial-when-activity-730[2](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)67866421[3](https://www.youtube.com/watch?v=4x4nM0uPmg0)659648-NdIx), [2] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg), [3] (https://www.youtube.com/watch?v=4x4nM0uPmg0)
-• Leverage Batch APIs: For non-real-time or asynchronous workloads (such as nightly data processing or large-scale classification that can wait up to 24 hours), route requests through provider Batch APIs for a ~50% discount. [[1](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg)
+1. **Past a certain point the test stops measuring token efficiency and starts
+   measuring behaviour at a provider limit.** The useful output is how the
+   system degrades, not what it costs. The GenAI services are designed to be
+   non-blocking, so a help request can still be filed when they fail, and the
+   test should confirm that this holds under load.
+2. **A paid tier changes the question** from whether the service works to what
+   it costs. At that point everything below determines the size of the bill.
 
-4. Model Cascading & Routing
+The exact limits, and what they translate to in help requests per minute and
+per day, are recorded in the GenAI Integration Reference rather than repeated
+here. Two caveats on them: they were read from the Groq console on 22
+September and should be re-checked before anyone plans against them, and our
+measured per-request token figure was an upper bound because of a
+double-counting defect in the LangChain usage extractor. That was fixed in PR
+#212 and merged on 14 October, so **the baseline needs regenerating before it
+is used for any projection**.
 
-• Match Models to Complexity: Avoid using expensive flagship models (e.g., Claude Opus or GPT-4/o-level tiers) for routine tasks like basic formatting, classification, or simple JSON extraction. Route those to smaller, cheaper models (e.g., Haiku, GPT-5-mini, or open-weight models) and reserve frontier models strictly for complex reasoning.
-• Monitor and Track Granular Metrics: Log usage fields per request—such as input_tokens, output_tokens, cache_creation_input_tokens, and cache_read_input_tokens—tagged by feature and task ID using observability tools like Langfuse, Helicone, or custom telemetry. [[1](https://www.youtube.com/watch?v=55eswN_pz8s&t=27)] (https://www.youtube.com/watch?v=55eswN_pz8s&t=[2](https://www.youtube.com/watch?v=Wzjz_B0Tnzg)7), [2] (https://www.youtube.com/watch?v=Wzjz_B0Tnzg), [[3](https://www.youtube.com/watch?v=biTcvfmfikk&t=115)] (https://www.youtube.com/watch?v=biTcvfmfikk&t=115), [[4](https://www.firecrawl.dev/blog/llm-token-optimization)] (https://www.firecrawl.dev/blog/llm-token-optimization)
-If you share which LLM provider you are using (e.g., OpenAI, Anthropic, Gemini) and what kind of application you are building (e.g., RAG chatbot, automated code agent, data pipeline), I can help you draft a specific implementation architecture or code pattern.
+## 1. Context and data preparation
+
+**Eliminate structural redundancy.** Prefer compact representations over deeply nested JSON when passing data into a prompt.
+
+> **Saayam: partly done already.** The classification taxonomy goes to the model as plain text lists rather than nested JSON.
+
+**Trim system prompts and static context.** Keep persistent instructions under a strict budget and remove filler and repeated instructions.
+
+> **Saayam: not measured.** The repository holds about 104 KB of prompt and taxonomy source: `utils/prompts.py` 24 KB, `utils/categories.py` 32 KB, `utils/prompts_no_hallucination_reviewed.py` 43 KB, `utils/predict_category_list.py` 5 KB. Only a fraction reaches the wire on any one request, but nobody has measured which fraction. We have the tooling to answer this.
+
+**Pre-process and narrow before sending.** Filter and aggregate raw data before it enters the context window.
+
+> **Saayam: done, by design.** Classification walks the taxonomy one level at a time, sending only that level's candidates rather than all 80 categories at once.
+
+## 2. Prompt and output engineering
+
+**Enforce strict schemas.** Use native structured output so the model cannot ramble.
+
+> **Saayam: classification only.** `services/classification_service.py` sets `response_format={"type": "json_object"}`. Subject generation, answer generation and organisation search do not, and organisation search returns a fixed 13 field contract that would benefit from it.
+
+**Control output length.** Set `max_tokens` per request, keep temperature low, and ask for concise answers.
+
+> **Saayam: the one clear gap.** There is **no `max_tokens` anywhere** in `utils/client.py`, `utils/__init__.py`, `utils/subject_generator.py`, `utils/search_orgs.py` or `services/classification_service.py`. Temperature is low (0.3 on the shared Groq client) and `reasoning_effort` is pinned to `low` since PR #212, both of which help. But nothing caps output length, and Generate Answer is our longest-output service. This is the cheapest available improvement.
+
+**Count tokens programmatically.** Do not estimate from character counts. Use the provider's own counting.
+
+> **Saayam: done, and done well.** `utils/token_usage.py` extracts prompt, completion and total per call, tagged by provider and model, and writes a structured log. `docs/metrics/TOKEN_BASELINE.md` and `token_baseline.json` hold the measured baseline. This is the practice that is hardest to retrofit and we already have it.
+
+## 3. Caching and request management
+
+**Provider prompt caching.** Put static context at the front of the request so the provider can serve a cached prefix.
+
+> **Saayam: not attempted, and likely the best return available.** Secondary sources indicate Groq caches automatically and bills cached input at half rate, which would make this a matter of prompt ordering rather than new infrastructure. **This needs confirming against the GroqCloud documentation before we rely on it.** Our prompts put the taxonomy and instructions before the user's description already, which is the right shape.
+
+**Semantic caching.** An intermediate cache that serves repeated or near-identical queries without calling the model.
+
+> **Saayam: none.** Worth considering for `predict_category`, where many help requests are short and similar.
+
+**Batch APIs.** Route non-urgent work through a provider batch endpoint for a discount.
+
+> **Saayam: not applicable today.** All four services are synchronous and user-facing. Batch windows run from hours to days.
+
+## 4. Model cascading and routing
+
+**Match the model to the task.** Do not use a frontier model for classification or formatting.
+
+> **Saayam: done.** The primary model is `openai/gpt-oss-20b`, a small model, with `gpt-oss-120b` only as a fallback. The chain is defined in `config/model_routing.json`. Reasoning effort is pinned low on every Groq entry.
+
+**Track granular metrics per request.** Log input and output tokens tagged by feature so spend can be attributed.
+
+> **Saayam: done.** Covered by `utils/token_usage.py` above. What is missing is a dashboard over it rather than the data itself.
+
+## What to do next
+
+In the order I would take them:
+
+1. **Set `max_tokens` on every call.** The only outright gap, and the smallest change. Generate Answer first.
+2. **Regenerate the token baseline** now that PR #212 is merged, so projections rest on a corrected figure.
+3. **Confirm Groq's caching and batch behaviour** against the official documentation rather than secondary sources, and order prompts to suit.
+4. **Make rate-limit responses distinguishable from other failures.** Tracked as R9 in the GenAI Integration Reference. Worth doing before load testing so the results are readable.
+5. **Extend JSON mode** to organisation search, which has a fixed output contract.
+6. **Decide on the Groq tier.** Everything above is capacity management. If projected volume exceeds the free tier, the answer is a paid tier, and these practices then determine the size of the bill rather than whether the service works.
+
+## Sources
+
+General practice:
+
+- [A guide to token-efficient data prep for LLM workloads](https://thenewstack.io/a-guide-to-token-efficient-data-prep-for-llm-workloads/)
+- [AI token optimization guide](https://neuraltrust.ai/blog/ai-token-optimization-guide)
+- [LLM token optimization](https://www.firecrawl.dev/blog/llm-token-optimization)
+
+Provider documentation should be the authority for any pricing or caching claim, since third-party figures go stale quickly. For token counting, the relevant endpoints are Anthropic's `/v1/messages/count_tokens` and Gemini's `countTokens`.
+
+Saayam specifics on this page come from the `ai` repository at `271a402`, the Groq console reading of 22 September 2026, and the GenAI Integration Reference.
