@@ -123,3 +123,11 @@ The following are recorded intentions, not current behaviour.
 | Grounding generated output in served request history | Stated from the outset. No service reads historical served requests today |
 | Grounding organisation results in a verified dataset | Organisation results are generated rather than looked up. Until this is closed, results are not to be presented as verified contact details |
 | Automatic invocation when no volunteer is matched | The trigger described by `Gen_Text_When_No_Volunteer` |
+
+## Research Stacks
+
+Research into techniques that could strengthen the GenAI services, tracked under issue [#197](https://github.com/saayam-for-all/ai/issues/197). Each stack has its own page with a definition, the mechanism, and a finding.
+
+| Stack | Page |
+| --- | --- |
+| 1 | [Agentic Memory](https://github.com/saayam-for-all/ai/wiki/Agentic-Memory) |
