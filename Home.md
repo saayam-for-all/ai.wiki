@@ -131,3 +131,4 @@ Research into techniques that could strengthen the GenAI services, tracked under
 | Stack | Page |
 | --- | --- |
 | 1 | [Agentic Memory](https://github.com/saayam-for-all/ai/wiki/Agentic-Memory) |
+| 3 | [Grounded Retrieval and GraphRAG](https://github.com/saayam-for-all/ai/wiki/Grounded-Retrieval-and-GraphRAG) |
